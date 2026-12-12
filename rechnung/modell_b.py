@@ -25,11 +25,12 @@ BIP_KOPF = BIP / KOEPFE * 1000
 
 # Staatsbilanz eines Durchschnittskindes, IW-Report 43/2026, Abb. 5-5 und Tab. 5-2, Euro.
 # Verteilung auf die Altersjahre innerhalb einer Phase: gleichmäßig, Annahme.
-KIND = [(-20_000, 0, 0), (-164_500, 0, 17), (-320_600, 0, 21), (1_221_500, 22, 65), (-414_500, 66, 84)]
-KIND_ALLGEMEIN = (-218_800, 0, 84)
+KIND = [(-20_000, 0, 0), (-164_500, 0, 17), (-320_600, 0, 21), (1_221_500, 22, 66), (-414_500, 67, 80)]
+KIND_ALLGEMEIN = (-218_800, 0, 80)
+LEBEN = 81  # Jahre, Rente ab 67, IW S. 13
 
 # Staatsausgaben, die eher mit der Kopfzahl wachsen (IW-Report 43/2026: 218.800 Euro je Leben), in % des BIP 2025
-JE_KOPF = 218_800 / 85 / BIP_KOPF * 100
+JE_KOPF = 218_800 / LEBEN / BIP_KOPF * 100
 
 # Integration: Beschäftigungsquote Juni 2026 (IAB-Zuwanderungsmonitor), Lohn relativ, SGB-II-Quote Mai 2026
 INTEGRATION = {
@@ -39,9 +40,6 @@ INTEGRATION = {
 }
 LOHN_SPANNE = (-0.1, 0.0, 0.1)  # Annahme, Vorschlag aus der Gegenprüfung
 SGB2_JE_KOPF = (46.65 + 6.788) / 5.316378 * 1000  # Euro je Jahr, Drs. 21/6855
-# Schutzsuchende 2015, Anteil in Arbeit nach Jahren (IAB 17/2025); 2 und 4 interpoliert, danach konstant
-ASYL_PFAD = {1: 6, 2: 18, 3: 30, 4: 35, 5: 40, 6: 48, 7: 56, 8: 61, 9: 64}
-ASYL_LEISTUNG, ASYL_ABGABEN = 13_871, 15_208  # Euro je Jahr, massnahmen.md Abschnitt 5
 
 
 def lies(name):
@@ -109,7 +107,7 @@ def kind_jahr(alter, allgemein=False):
 def kind_ausgleich(allgemein=False):
     """Alter, in dem die aufsummierte Bilanz eines Kindes erstmals nicht mehr negativ ist."""
     s = 0.0
-    for a in range(85):
+    for a in range(LEBEN):
         s += kind_jahr(a, allgemein)
         if a > 21 and s >= 0:
             return a
@@ -121,24 +119,11 @@ def geburten(zusatz, kosten_mrd, ende=2070, start=2028, basis=640_000):
     je_geburt = kosten_mrd * 1e9 / basis
     summe, pfad = 0.0, {}
     for jahr in range(start, ende + 1):
-        ertrag = sum(zusatz * kind_jahr(jahr - g) for g in range(start, jahr + 1) if jahr - g < 85)
+        ertrag = sum(zusatz * kind_jahr(jahr - g) for g in range(start, jahr + 1) if jahr - g < LEBEN)
         saldo = ertrag - (basis + zusatz) * je_geburt
         summe += saldo
         pfad[jahr] = (saldo / 1e9, summe / 1e9)
     return pfad
-
-
-def asyl_ausgleich(lohn=1.0, leistung=1.0):
-    """Jahre bis zum laufenden und zum aufsummierten Ausgleich, nur Leistungen gegen Abgaben aus Arbeit."""
-    s, laufend = 0.0, None
-    for j in range(1, 60):
-        q = ASYL_PFAD.get(j, 64) / 100
-        fluss = q * ASYL_ABGABEN * lohn - (1 - q) * ASYL_LEISTUNG * leistung
-        laufend = laufend or (j if fluss >= 0 else None)
-        s += fluss
-        if s >= 0:
-            return laufend, j
-    return laufend, None
 
 
 def rechne():
@@ -186,9 +171,8 @@ def rechne():
         "zuwanderung": {v: {i: {j: sorted(zuwanderung(bev, alpha, basis, v, j, w, r, k, x) for r in (1.0, 0.5) for k in (False, True) for x in LOHN_SPANNE)
                                 for j in range(2030, 2071, 5)}
                             for i, w in INTEGRATION.items()} for v in ("G2L2W0", "G2L2W1", "G2L2W3")},
-        "asyl": asyl_ausgleich(), "asyl_spanne": [asyl_ausgleich(a, b) for a in (0.8, 1.0, 1.2) for b in (0.8, 1.0, 1.2)], "asyl_schwelle": ASYL_LEISTUNG / (ASYL_LEISTUNG + ASYL_ABGABEN),
         "kind": {"bilanz": kind, "bilanz_allgemein": kind + KIND_ALLGEMEIN[0], "alter": kind_ausgleich(), "alter_allgemein": kind_ausgleich(True),
-                 "pfad": [sum(kind_jahr(a) for a in range(n + 1)) for n in range(85)]},
+                 "pfad": [sum(kind_jahr(a) for a in range(n + 1)) for n in range(LEBEN)]},
         "geburten": {"kosten": kosten, "je_geburt": je_geburt, "schwelle": {l: [schwelle(l), schwelle(l, True)] for l in mg.LESARTEN},
                      "kosten_je_zusatz": {x: kosten * 1e9 * (1 + x / 100) / (640_000 * x / 100) for x in (2, 5, 10, 20)},
                      "pfade": {x: geburten(640_000 * x / 100, kosten) for x in (0, 5, 10, 20, 50)}},
@@ -216,7 +200,6 @@ def main():
     for v, d in e["zuwanderung"].items():
         for i, r in d.items():
             print(v, i, {j: [round(x, 1) for x in r[j]] for j in (2030, 2040, 2050, 2070)})
-    print("Asyl", e["asyl"], e["asyl_schwelle"], e["asyl_spanne"])
     print({k: v for k, v in e["kind"].items() if k != "pfad"})
     g = e["geburten"]
     print({k: v for k, v in g.items() if k != "pfade"})

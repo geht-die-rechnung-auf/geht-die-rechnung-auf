@@ -160,28 +160,112 @@
   "the economist Bernd Raffelhüschen</a> as a burden."
  ],
  [
-  "Wann Geflüchtete mehr einzahlen, als sie bekommen",
-  "When refugees pay in more than they receive"
+  "aria-label=\"Menschen von 20 bis 66 je Person ab 67: 2025 sind es 3,0. Bis 2070 sinkt der Wert mit Zuwanderung auf 2,0, ohne auf 1,6.\"",
+  "aria-label=\"People aged 20 to 66 for each person aged 67 or over: 3.0 in 2025. By 2070 this falls to 2.0 with immigration and to 1.6 without.\""
  ],
  [
-  "bis die Abgaben eines Jahres die Leistungen decken",
-  "until the taxes and contributions of one year cover the benefits"
+  "Mit Zuwanderung heißt: Jedes Jahr kommen rund 250.000 Menschen mehr, als gehen. Das bremst die Alterung, hält sie aber nicht auf. Der Staatskasse hilft es nur, wenn die Menschen auch arbeiten.",
+  "With immigration means: each year about 250,000 more people arrive than leave. This slows down ageing but does not stop it. It only helps public finances if these people also work."
  ],
  [
-  "bis auch die Kosten der ersten Jahre ausgeglichen sind",
-  "until the costs of the first years are also made up"
+  "Geflüchtete: erst ein Minus, dann meist ein Plus, im Alter wieder Kosten",
+  "Refugees: first a minus, then mostly a plus, costs again in old age"
  ],
  [
-  "Wenn sie so schnell Arbeit finden wie die Geflüchteten von 2015 (",
-  "If they find work as fast as the refugees of 2015 ("
+  "Wer hier geboren wird, kostet zuerst Kita und Schule. Wer mit 27 flieht und herkommt, kostet zuerst Unterkunft und Sprachkurs. Ohne Straßen, Polizei und Verwaltung sind beide mit rund 40 ausgeglichen, wenn Geflüchtete bei Arbeit und Lohn weiter aufholen. Danach zählt, wie viel jemand verdient.",
+  "Someone born here first costs childcare and school. Someone who flees and arrives at 27 first costs housing and a language course. Without roads, police and administration, both break even at about 40 if refugees keep catching up in work and pay. After that, what counts is how much a person earns."
  ],
  [
-  "Institut für Arbeitsmarkt- und Berufsforschung (IAB), Kurzbericht 17/2025</a>). Die Spanne gilt, wenn Löhne und Leistungen um bis zu 20 % abweichen. Das ist eine Annahme. Nur Sozialleistungen gegen Abgaben aus Arbeit. Kinder, Schule, Integrationskurse und spätere Renten fehlen.",
-  "Institute for Employment Research (IAB), short report 17/2025</a>). The range applies if pay and benefits differ by up to 20%. This is an assumption. Only social benefits are set against taxes and contributions from work. Children, school, integration courses and later pensions are missing."
+  "Nur die Person</button>",
+  "Only the person</button>"
  ],
  [
-  "${D.asyl[k][0]} bis ${D.asyl[k][1]} Jahre",
-  "${D.asyl[k][0]} to ${D.asyl[k][1]} years"
+  "Mit Straßen, Polizei, Verwaltung</button>",
+  "With roads, police, administration</button>"
+ ],
+ [
+  "aria-label=\"Aufsummierte Staatsbilanz über das Leben: ein hier geborenes Durchschnittskind und drei mögliche Verläufe für Geflüchtete, die mit 27 kommen. Die Werte stehen in der Tabelle darunter.\"",
+  "aria-label=\"Cumulative balance for the state over a lifetime: an average child born here and three possible paths for refugees who arrive at 27. The values are in the table below.\""
+ ],
+ [
+  "<th>Am Lebensende rund</th><th>Nur die Person</th><th>Mit Straßen usw.</th>",
+  "<th>At the end of life, about</th><th>Only the person</th><th>With roads etc.</th>"
+ ],
+ [
+  "Eigene Rechnung in Preisen von 2025. Die Linien zeigen den jeweils niedrigeren Wert. Die ersten 9 Jahre stützen sich vor allem auf Daten der Geflüchteten von 2015 (",
+  "Our own calculation in 2025 prices. The lines show the lower value in each case. The first 9 years are based mainly on data for the refugees of 2015 ("
+ ],
+ [
+  "Institut für Arbeitsmarkt- und Berufsforschung (IAB), Kurzbericht 17/2025</a>). Danach sind es Annahmen. Nach den Daten liegt ein Verlauf zwischen den beiden unteren am nächsten. Alle Verläufe gelten für ein Leben von 81 Jahren. Im Durchschnitt zahlten sie nach 7 bis 9 Jahren im Jahr mehr ein, als sie kosteten. Männer waren früher so weit, Frauen nach 9 Jahren noch nicht. Es fehlen die ersten Monate nach der Ankunft, ihre Kinder, nachgezogene Angehörige und alle, die wieder wegziehen.",
+  "Institute for Employment Research (IAB), short report 17/2025</a>). After that, they are assumptions. The data point most to a path between the two lower ones. All paths assume a life of 81 years. On average, after 7 to 9 years they paid in more per year than they cost. Men reached this point earlier; women had not reached it after 9 years. The first months after arrival, their children, relatives who joined them later and everyone who moves away again are missing."
+ ],
+ [
+  "Was ihre Arbeit wert ist, zeigt die Kurve nicht",
+  "The curve does not show what their work is worth"
+ ],
+ [
+  "Wer Krankenhäuser putzt oder Pakete bringt, verdient wenig und zahlt deshalb wenig ein. Gebraucht wird die Arbeit trotzdem. Das gilt für alle, egal woher sie kommen.",
+  "People who clean hospitals or deliver parcels earn little and therefore pay in little. Their work is needed all the same. This is true for everyone, wherever they come from."
+ ],
+ [
+  "<b>Einen Teil kann man grob schätzen:</b> Auf 100 Euro Lohn kommen in Deutschland rund ",
+  "<b>One part can be roughly estimated:</b> For every 100 euros of pay, Germany collects about "
+ ],
+ [
+  " Euro Gewerbe- und Körperschaftsteuer. Für einen Geflüchteten wären das rechnerisch ",
+  " euros of trade and corporation tax. For one refugee that would be "
+ ],
+ [
+  " Euro im Arbeitsleben, zusätzlich zur Tabelle. Gewinne entstehen auch durch Maschinen und Geld. Andere Steuern auf Gewinne fehlen.",
+  " euros over the working life, on top of the table. Machines and capital also create profits. Other taxes on profits are missing."
+ ],
+ [
+  "'Hier geboren, Durchschnitt'",
+  "'Born here, average'"
+ ],
+ [
+  "'Geflüchtet, holt auf wie Einheimische mit Berufsabschluss'",
+  "'Refugee, catches up with locals who have a vocational qualification'"
+ ],
+ [
+  "'Geflüchtet, holt auf wie Einheimische ohne Abschluss'",
+  "'Refugee, catches up with locals without a qualification'"
+ ],
+ [
+  "'Geflüchtet, bleibt auf dem Stand nach 9 Jahren'",
+  "'Refugee, stays at the level reached after 9 years'"
+ ],
+ [
+  "p.map(zt))].join(' bis ')+' €'",
+  "p.map(zt))].join(' to ')+' €'"
+ ],
+ [
+  "v/5e3)*5e3)).join(' bis ')",
+  "v/5e3)*5e3)).join(' to ')"
+ ],
+ [
+  "+n(v)+' Tsd.'",
+  "+n(v)+'k'"
+ ],
+ [
+  "[v,v||'Geburt']",
+  "[v,v||'Birth']"
+ ],
+ [
+  "hier geboren</text>",
+  "born here</text>"
+ ],
+ [
+  "'kommt mit 27':'geflüchtet, kommt mit 27'",
+  "'arrives at 27':'refugee, arrives at 27'"
+ ],
+ [
+  "kl?'mit':'mit Zuwanderung'",
+  "kl?'with':'with immigration'"
+ ],
+ [
+  "kl?'ohne':'ohne Zuwanderung'",
+  "kl?'without':'without immigration'"
  ],
  [
   "Wie gerechnet wurde",
@@ -256,8 +340,8 @@
   "'at 40: evens out':'evens out at about 40'"
  ],
  [
-  "'65: +716.000':'mit 65: 716.000 im Plus'",
-  "'at 65: +716,000':'at 65: 716,000 above zero'"
+  "'66: +716.000':'mit 66: 716.000 im Plus'",
+  "'at 66: +716,000':'at 66: 716,000 above zero'"
  ],
  [
   ">302.000 €</text>",
@@ -274,5 +358,9 @@
  [
   "${n(v,1)} %</text>",
   "${n(v,1)}%</text>"
+ ],
+ [
+  "In der Rechnung bis 2070, nicht in der Lebenskurve:",
+  "In the calculation up to 2070, not in the life curve:"
  ]
 ]

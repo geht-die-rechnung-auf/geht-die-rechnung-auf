@@ -30,7 +30,7 @@ python3 -I alles_rechnen.py
 
 Das Skript rechnet alles neu, führt die Tests aus und baut die Website. Bei gleichen Eingaben kommt dasselbe heraus, auch beim Zufall, denn die Startwerte sind fest.
 
-Ablauf: `massnahmen.csv` und `korrekturen.csv` ergeben die geprüfte Maßnahmentabelle. Daraus rechnet `modell_a.py` die Staatskasse bis 2036 und `modell_b.py` Alterung, Rente, Geburten und Zuwanderung bis 2070. Danach bauen drei Skripte die Seiten.
+Ablauf: `massnahmen.csv` und `korrekturen.csv` ergeben die geprüfte Maßnahmentabelle. Daraus rechnet `modell_a.py` die Staatskasse bis 2036 und `modell_b.py` Alterung, Rente, Geburten und Zuwanderung bis 2070. `modell_c.py` rechnet das Leben eines Geflüchteten von der Ankunft bis zum Ende. Danach bauen drei Skripte die Seiten.
 
 ## Wichtigste Annahmen
 - Wo das Programm offen ist, gibt es drei Rechnungen: mit niedrigen, mittleren und hohen Kosten.
@@ -40,7 +40,7 @@ Ablauf: `massnahmen.csv` und `korrekturen.csv` ergeben die geprüfte Maßnahment
 - Niemand steuert gegen.
 
 ## Stand der Prüfung
-Recherche, Rechnung und Texte sind mit Hilfe von künstlicher Intelligenz (KI) entstanden. Die Maßnahmentabelle und beide Modelle hat ein zweiter KI-Prüfer nachgerechnet, seine Berichte liegen in `recherche/`. Die Befunde sind eingearbeitet. Auch die Verteilung der Programmkosten, die Zuwanderung und der Artikel sind inzwischen gegengeprüft. Eine Prüfung durch Fachleute gab es nicht.
+Recherche, Rechnung und Texte sind mit Hilfe von künstlicher Intelligenz (KI) entstanden. Die Maßnahmentabelle und alle drei Modelle hat ein zweiter KI-Prüfer nachgerechnet, seine Berichte liegen in `recherche/`. Die Befunde sind eingearbeitet. Auch die Verteilung der Programmkosten, die Zuwanderung und der Artikel sind inzwischen gegengeprüft. Eine Prüfung durch Fachleute gab es nicht.
 
 ## Mitmachen
 Der Weg steht in [CONTRIBUTING.md](CONTRIBUTING.md). Kurz: Jede Zahl braucht ein wörtliches Zitat mit Fundstelle, jemand anderes prüft sie, und der Inhaber gibt sie frei. Eine weitere Partei ist besonders willkommen.

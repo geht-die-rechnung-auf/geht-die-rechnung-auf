@@ -8,7 +8,7 @@ from pathlib import Path
 WURZEL = Path(__file__).resolve().parent
 WEBSITE = "afd-2025"  # Die Seitenvorlagen sind bisher nur für dieses Programm geschrieben
 MODELLE = ["massnahmen_geprueft.py", "modell_a.py", "modell_b.py"]
-SEITENBAU = ["test_modell_a.py", "test_modell_b.py", "seite_bauen.py", "seite_b_bauen.py", "artikel_bauen.py", "englisch.py"]
+SEITENBAU = ["test_modell_a.py", "test_modell_b.py", "test_modell_c.py", "seite_bauen.py", "seite_b_bauen.py", "artikel_bauen.py", "englisch.py"]
 SEITEN = {"artikel.html": "index.html", "artikel.en.html": "en/index.html", "klartext.html": "klartext.html"}
 for s in ("staatsrechnung", "generationen", "programm"):
     SEITEN.update({f"{s}.html": f"{s}.html", f"{s}.en.html": f"en/{s}.html"})
