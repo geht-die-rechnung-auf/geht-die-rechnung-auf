@@ -97,7 +97,7 @@ def main():
         "Euro je Einwohner": luecke / einwohner * 1000,
         "Einsparung je 100 Euro Kosten": 100 * spart / kostet,
         "Vorschaubild: Kosten": kostet, "Vorschaubild: Einsparungen": spart,
-        "Klartext: Euro je 100 Euro Lohn": 100 * luecke / LOHNSUMME,
+        "Klartext: Euro im Monat bei 3.000 Euro brutto": 3000 * luecke / LOHNSUMME,
         "Klartext: Asyl und Bürgergeld": wirkung["Zuwanderung"] + wirkung["Bürgergeld"],
         "Lücke 10 %": v["luecke_2036"]["thema"]["0.1"],
         "Lücke 90 %": v["luecke_2036"]["thema"]["0.9"],
