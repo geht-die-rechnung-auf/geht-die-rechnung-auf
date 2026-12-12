@@ -22,7 +22,7 @@ BESCHREIBUNG = {  # steht unter dem Titel, wenn jemand den Link teilt
            "staatsrechnung.html": "Alle 40 Vorhaben mit Rechnung und Quelle: was sie 2036 kosten und was sie sparen.",
            "generationen.html": "Kinder, Renten, Zuwanderung: Was das Programm bis 2070 für den Staat bedeutet.",
            "programm.html": "Die wichtigsten Forderungen im Original, in einfacher Sprache erklärt und geprüft.",
-           "klartext.html": "Das AfD-Wahlprogramm auf einem Kassenzettel. Und wie viel das von deinem Lohn wäre."},
+           "klartext.html": "Das AfD-Wahlprogramm auf einem Kassenzettel. Und wie viel weniger Lohn das für dich wäre."},
     "en": {"index.html": "Germany’s public finances up to 2036, with every calculation open to check. Found a mistake? Take part.",
            "staatsrechnung.html": "All 40 plans with calculation and source: what they cost and what they save in 2036.",
            "generationen.html": "Children, pensions, immigration: what the programme means for the state up to 2070.",
