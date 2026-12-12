@@ -1,5 +1,5 @@
 # Was noch offen ist
-Diese Liste ist eine Einladung. Jede gelöste Aufgabe macht die Rechnung besser, egal in welche Richtung sich das Ergebnis verschiebt.
+Diese Liste ist eine Einladung. Jede gelöste Aufgabe macht die Rechnung besser, egal in welche Richtung sich das Ergebnis verschiebt. Einige Aufgaben sind als [Issue](https://github.com/geht-die-rechnung-auf/geht-die-rechnung-auf/issues) ausführlicher beschrieben. Dort kannst du auch sagen, dass du eine übernimmst.
 
 ## Zuerst wichtig
 - [ ] **Steuerstufen:** Posten T05 mit einem echten Steuermodell rechnen. Bisher ist es eine vereinfachte Tarifrechnung, siehe `recherche/tarif_verschiebung.py`.
