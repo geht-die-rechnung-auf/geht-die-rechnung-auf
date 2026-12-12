@@ -5,83 +5,83 @@
  ],
  [
   "Staatsrechnung zum AfD-Programm</title>",
-  "The AfD programme and public finances: calculation up to 2036</title>"
+  "The AfD manifesto: what it costs up to 2036</title>"
  ],
  [
   "Deutschland als Haushaltsrechnung: Einnahmen, Ausgaben, Schulden und Zinsen, gegengerechnet mit dem AfD-Wahlprogramm 2025. Umschalter für niedrige, mittlere und hohe Kosten, aufklappbare Posten mit Seitenzahl und Quelle, Schuldenverlauf bis 2036 mit Streubereich und Liste der nicht bezifferbaren Forderungen. Ähnlich einem Faktencheck oder Haushaltsrechner.",
-  "Germany as a household budget: income, spending, debt and interest, set against the AfD 2025 election programme. Switch between low, medium and high cost calculations, open up single plans with page number and source, see the path of debt up to 2036 with a range of outcomes, and a list of demands without a figure. Similar to a fact check or a budget calculator."
+  "Germany’s income, spending, debt and interest, set against the AfD’s 2025 manifesto. Switch between a low, central and high estimate, open up each pledge with page number and source, see how debt develops up to 2036, and read the list of pledges without a figure."
  ],
  [
   "Dem AfD-Programm fehlen rund <span id=\"h\"></span> Milliarden Euro im Jahr",
-  "The AfD programme leaves a shortfall of about <span id=\"h\"></span> billion euros a year"
+  "The AfD manifesto leaves a gap of about €<span id=\"h\"></span> billion a year"
  ],
  [
-  "So viel mehr gibt der Staat 2036 aus oder nimmt er weniger ein, wenn das Programm der Alternative für Deutschland (AfD) umgesetzt wird. Das kommt zum Minus dazu, das Deutschland ohnehin hat. Gerechnet ist, als wäre die Wirtschaft so groß wie 2025. ",
-  "In 2036 the state would spend this much more, or take in this much less, if the programme of the Alternative für Deutschland (AfD, Alternative for Germany) is carried out. This comes on top of the deficit Germany already has. The sums assume the economy is as big as in 2025. "
+  "So viel mehr würde der Staat 2036 ausgeben oder weniger einnehmen, wenn das Programm der Alternative für Deutschland (AfD) umgesetzt wird, und zwar zusätzlich zu dem Minus, das er ohnehin macht. Alle Beträge sind so gerechnet, als wäre die Wirtschaft so groß wie 2025. ",
+  "This is how much more the state would spend, or how much less it would take in, in 2036 if the manifesto of the Alternative für Deutschland (AfD, Alternative for Germany) were put into practice. It comes on top of the deficit the state is running anyway. All amounts assume an economy the size it was in 2025. "
  ],
  [
-  "Je nach Rechnung sind es ${n(runde(D.l.guenstig.luecke))} bis ${n(runde(D.l.unguenstig.luecke))} Milliarden.",
-  "Depending on the calculation, it is between ${n(runde(D.l.guenstig.luecke))} and ${n(runde(D.l.unguenstig.luecke))} billion."
+  "Je nach Annahmen sind es ${n(runde(D.l.guenstig.luecke))} bis ${n(runde(D.l.unguenstig.luecke))} Milliarden.",
+  "Depending on the assumptions, the gap is anything from €${n(runde(D.l.guenstig.luecke))} billion to €${n(runde(D.l.unguenstig.luecke))} billion."
  ],
  [
   "aria-label=\"Rechnung wählen\"",
-  "aria-label=\"Choose a calculation\""
+  "aria-label=\"Choose an estimate\""
  ],
  [
   "Niedrige Kosten</button>",
-  "Low costs</button>"
+  "Low estimate</button>"
  ],
  [
   "Mittlere Kosten</button>",
-  "Medium costs</button>"
+  "Central estimate</button>"
  ],
  [
   "Hohe Kosten</button>",
-  "High costs</button>"
+  "High estimate</button>"
  ],
  [
-  "Das Programm nennt oft keine Zahl. Deshalb gibt es drei Rechnungen. Bei niedrigen Kosten fehlt der Staatskasse am wenigsten Geld, bei hohen Kosten am meisten. Ein Beispiel: Bekommen nur deutsche Kinder die Willkommensprämie von 20.000 Euro, oder alle? Die Auswahl gilt für die ganze Seite.",
-  "The programme often gives no figure. So there are three calculations. With low costs, the least money is missing. With high costs, the most money is missing. One example: do only German children get the welcome bonus of 20,000 euros, or all children? Your choice applies to the whole page."
+  "Weil das Programm oft keine Zahl nennt, haben wir mit niedrigen, mittleren und hohen Kosten gerechnet. Es macht zum Beispiel einen Unterschied, ob nur deutsche Kinder die Willkommensprämie von 20.000 Euro bekommen oder alle. Mit den Knöpfen stellst du die ganze Seite um.",
+  "Because the manifesto often gives no figure, we made a low, a central and a high estimate. It makes a difference, for example, whether only German children get the €20,000 welcome bonus or all children do. The buttons change the whole page."
  ],
  [
-  "Die Schulden steigen ohnehin. Mit dem Programm steigen sie schneller.",
-  "Debt is rising anyway. With the programme it rises faster."
+  "Die Schulden steigen ohnehin, mit dem Programm aber schneller",
+  "Debt is rising anyway, but faster with the AfD’s plans"
  ],
  [
-  "Schulden des Staates in Prozent der Wirtschaftsleistung, wenn niemand etwas dagegen tut. Die Wirtschaftsleistung ist alles, was in Deutschland in einem Jahr erwirtschaftet wird. Die Flächen zeigen, wo 80 von 100 Varianten liegen. Eine Variante ist eine Rechnung mit zufällig gezogenen Werten für Wachstum, Zins und Lage der Staatskasse. Es gibt 10.000 davon. Tippen oder fahren Sie über das Diagramm, um ein Jahr zu sehen.",
-  "State debt as a percentage of economic output, if nobody acts against it. Economic output is everything Germany produces in a year. The shaded areas show where 80 out of 100 versions lie. A version is one calculation with randomly drawn values for growth, interest and the state of public finances. There are 10,000 of them. Tap or move over the chart to see a year."
+  "Schulden in Prozent der Wirtschaftsleistung, also von allem, was Deutschland in einem Jahr erwirtschaftet, wenn niemand etwas dagegen tut. Wir haben 10.000 Varianten mit zufällig gezogenen Werten für Wachstum, Zinsen und die Lage der Staatskasse gerechnet. In den farbigen Flächen liegen 80 von 100 davon. Tippe auf das Diagramm oder fahre darüber, um ein einzelnes Jahr zu sehen.",
+  "Debt as a percentage of economic output, meaning everything Germany produces in a year, if nobody does anything about it. We ran 10,000 scenarios with random values for growth, interest rates and the state of public finances. The shaded areas cover 80 out of 100 of them. Tap the chart or move over it to see a single year."
  ],
  [
   "aria-label=\"Schulden in Prozent der Wirtschaftsleistung, 2026 bis 2036, mit und ohne Programm. Die Werte stehen in der Tabelle darunter.\"",
-  "aria-label=\"Debt as a percentage of economic output, 2026 to 2036, with and without the programme. The figures are in the table below.\""
+  "aria-label=\"Debt as a percentage of economic output, 2026 to 2036, with and without the AfD’s plans. The figures are in the table below.\""
  ],
  [
   "<summary>Werte als Tabelle</summary>",
-  "<summary>Figures as a table</summary>"
+  "<summary>Show as a table</summary>"
  ],
  [
-  "Deutschland heute: Auf 100 Euro Einnahmen kommen 106 Euro Ausgaben",
-  "Germany today: for every 100 euros coming in, 106 euros go out"
+  "Schon heute gibt der Staat 106 Euro aus, wenn er 100 einnimmt",
+  "The state already spends €106 for every €100 it takes in"
  ],
  [
   "<b>2.138 Mrd.</b>Einnahmen 2025",
-  "<b>2,138 bn</b>Income in 2025"
+  "<b>€2,138 bn</b>Revenue in 2025"
  ],
  [
   "<b>2.270 Mrd.</b>Ausgaben 2025",
-  "<b>2,270 bn</b>Spending in 2025"
+  "<b>€2,270 bn</b>Spending in 2025"
  ],
  [
   "<b>132 Mrd.</b>Minus, also neue Schulden",
-  "<b>132 bn</b>Deficit, which means new debt"
+  "<b>€132 bn</b>Deficit, in other words new debt"
  ],
  [
   "<b>2.846 Mrd.</b>Schulden gesamt, 62,8 % der Wirtschaftsleistung",
-  "<b>2,846 bn</b>Total debt, 62.8% of economic output"
+  "<b>€2,846 bn</b>Total debt, 62.8% of economic output"
  ],
  [
   "<b>49 Mrd.</b>Zinsen im Jahr, 2030 voraussichtlich 112",
-  "<b>49 bn</b>Interest per year, expected to be 112 in 2030"
+  "<b>€49 bn</b>Interest per year, expected to reach 112 in 2030"
  ],
  [
   "Woher das Geld kommt, 2025",
@@ -92,16 +92,16 @@
   "Where it goes, 2024"
  ],
  [
-  "Milliarden (Mrd.) Euro, Bund, Länder, Gemeinden und Sozialversicherung zusammen. Für 2025 gibt es die Ausgaben nach Bereichen noch nicht.",
-  "Billion (bn) euros. The federal government (Bund), the 16 states (Länder), local councils and the social insurance funds (pensions, health, unemployment) together. Spending by area is not yet available for 2025."
+  "In Milliarden (Mrd.) Euro, für Bund, Länder, Gemeinden und Sozialversicherung zusammen. Wofür das Geld 2025 ausgegeben wurde, ist noch nicht veröffentlicht, deshalb stammt die Aufteilung der Ausgaben von 2024.",
+  "In billion (bn) euros, for the federal government, the 16 states, local councils and the social insurance funds (pensions, health, unemployment) together. The breakdown of spending for 2025 has not been published yet, so the one shown here is from 2024."
  ],
  [
   "Was das Programm 2036 kostet und spart",
-  "What the programme costs and saves in 2036"
+  "What the manifesto costs and saves in 2036"
  ],
  [
-  "Mrd. Euro im Jahr. Minus kostet den Staat Geld, Plus entlastet ihn. Tippen Sie auf eine Zeile für die einzelnen Vorhaben mit Quelle. Wo nichts anderes steht, stammt die Schätzung vom Deutschen Institut für Wirtschaftsforschung (DIW).",
-  "Billion euros a year. A minus costs the state money. A plus relieves it. Tap a row to see the single plans with their source. Unless stated otherwise, the estimate comes from the German Institute for Economic Research (DIW)."
+  "In Mrd. Euro im Jahr. Ein Minus kostet den Staat Geld, ein Plus bringt ihm welches. Tippe auf eine Zeile, dann siehst du die einzelnen Forderungen mit Quelle. Wo nichts anderes steht, kommt die Schätzung vom Deutschen Institut für Wirtschaftsforschung (DIW).",
+  "In billion euros a year. A minus costs the state money, a plus brings some in. Tap a row to see the individual pledges and their sources. Unless stated otherwise, the estimates come from the German Institute for Economic Research (DIW)."
  ],
  [
   "<h3>Kostet</h3>",
@@ -109,55 +109,55 @@
  ],
  [
   "Spart oder kommt zurück",
-  "Saves or comes back"
+  "Saves or brings money back"
  ],
  [
-  "Wie sich der Fehlbetrag ausgleichen ließe",
-  "How the shortfall could be made up"
+  "Woher das fehlende Geld kommen könnte",
+  "Where the missing money could come from"
  ],
  [
   "<h3 style=\"margin-top:0\">Kürzen</h3>",
-  "<h3 style=\"margin-top:0\">Cut spending</h3>"
+  "<h3 style=\"margin-top:0\">Spending cuts</h3>"
  ],
  [
-  "Auch dann steigt der Schuldenstand weiter, so wie ohne das Programm.",
-  "Even then debt keeps rising, as it does without the programme."
+  "Auch dann steigen die Schulden weiter, so wie ohne das Programm.",
+  "Even then debt would keep rising, just as it does without the AfD’s plans."
  ],
  [
   "<h3 style=\"margin-top:0\">Schulden machen</h3>",
-  "<h3 style=\"margin-top:0\">Borrow</h3>"
+  "<h3 style=\"margin-top:0\">Borrowing</h3>"
  ],
  [
-  "Das ist keine Vorhersage. Schuldenbremse, EU-Regeln und Geldgeber würden wohl vorher Grenzen setzen.",
-  "This is not a forecast. The debt brake (a rule in the constitution that limits new state debt), EU rules and lenders would probably set limits first."
+  "Eine Vorhersage ist das nicht, denn wahrscheinlich würden Schuldenbremse, EU-Regeln und Geldgeber schon vorher Grenzen setzen.",
+  "This is not a forecast, because the debt brake (the constitutional limit on new borrowing), EU rules and lenders would probably step in first."
  ],
  [
-  "Nur für die Rente gibt es einen dritten Weg: höhere Rentenbeiträge. Dann zahlen Beschäftigte und Arbeitgeber. In der Rechnung mit mittleren Kosten fehlen dem Staat dann noch <b id=\"re\"></b> Mrd. Euro im Jahr.",
-  "Only for pensions is there a third way: higher pension contributions. Then workers and employers pay. In the medium cost calculation, the state would still be short by <b id=\"re\"></b> billion euros a year."
+  "Für die Rente gibt es noch einen dritten Weg, nämlich höhere Rentenbeiträge. Dann bezahlen Beschäftigte und Arbeitgeber, und dem Staat fehlen bei mittleren Kosten noch <b id=\"re\"></b> Mrd. Euro im Jahr.",
+  "For pensions there is a third option: higher contributions. Workers and employers would then pay, and in the central estimate the state would still be short by <b id=\"re\"></b> billion a year."
  ],
  [
-  "Mindestens 37 Vorhaben des Programms stehen nicht in der Summe",
-  "At least 37 plans in the programme are not in the total"
+  "Mindestens 37 Forderungen fehlen in der Summe",
+  "At least 37 pledges are missing from the total"
  ],
  [
-  "Dafür fand sich weder im Programm noch anderswo eine Zahl, auf die man sich verlassen kann. Sie fehlen deshalb in der Summe, obwohl sie Geld kosten oder sparen würden. 18 kosten, 9 sparen, bei 10 ist unklar, ob sie kosten oder sparen. <b>Der tatsächliche Fehlbetrag kann dadurch größer oder kleiner sein.</b>",
-  "For these we found no figure we can rely on, neither in the programme nor elsewhere. So they are missing from the total, although they would cost or save money. 18 would cost money, 9 would save money, and for 10 it is unclear whether they cost or save. <b>The real shortfall can therefore be larger or smaller.</b>"
+  "Für diese Forderungen haben wir weder im Programm noch anderswo eine verlässliche Zahl gefunden. 18 davon würden Geld kosten und 9 würden welches sparen, bei 10 ist beides möglich. <b>Das Loch kann in Wirklichkeit also größer oder kleiner sein.</b>",
+  "For these pledges we found no reliable figure, either in the manifesto or anywhere else. Of these, 18 would cost money and 9 would save some, while 10 could go either way. <b>The real gap could therefore be larger or smaller.</b>"
  ],
  [
-  "In Klammern: Seite im Programm. Die größten Unbekannten sind der Austritt aus dem Euro, der Umbau der EU, die Kernkraft, die Pflege und die langfristige Wirkung der Zuwanderung.",
-  "In brackets: page in the programme. The biggest unknowns are leaving the euro, rebuilding the EU, nuclear power, long-term care and the long-term effect of immigration."
+  "In Klammern steht die Seite im Programm. Die größten Unbekannten sind der Austritt aus dem Euro, der Umbau der EU, die Kernkraft, die Pflege und die langfristige Wirkung der Zuwanderung.",
+  "Page numbers in the manifesto are in brackets. The biggest unknowns are leaving the euro, rebuilding the EU, nuclear power, long-term care and the long-term effect of immigration."
  ],
  [
-  "Zuwanderung: Wie viele arbeiten, ist sehr unterschiedlich",
-  "Immigration: how many people work varies a lot"
+  "Zuwanderung: Wie viele arbeiten, hängt stark von der Gruppe ab",
+  "Immigration: how many work differs widely between groups"
  ],
  [
   "Geflüchtete von 2015: So viele arbeiten",
-  "Refugees of 2015: how many work"
+  "Refugees who came in 2015: share in work"
  ],
  [
-  "Nach 8 Jahren: Männer 73 %, Frauen 31 %. Quelle: ",
-  "After 8 years: men 73%, women 31%. Source: "
+  "Nach 8 Jahren arbeiten 73 % der Männer und 31 % der Frauen. Quelle: ",
+  "After 8 years, 73% of the men and 31% of the women are in work. Source: "
  ],
  [
   "Institut für Arbeitsmarkt- und Berufsforschung (IAB), Kurzbericht 17/2025</a>",
@@ -165,131 +165,131 @@
  ],
  [
   "So viele im Erwerbsalter arbeiten, Juni 2026",
-  "How many of working age work, June 2026"
+  "Share of working-age people in work, June 2026"
  ],
  [
-  "Ohne Selbständige. Asylherkunftsländer sind Länder, aus denen viele Asylsuchende kommen, etwa Syrien und Afghanistan. Quelle: Bundesagentur für Arbeit.",
-  "Without self-employed people. Asylum countries of origin are countries that many asylum seekers come from, such as Syria and Afghanistan. Source: Federal Employment Agency (Bundesagentur für Arbeit)."
+  "Selbständige sind nicht mitgezählt. Als Asylherkunftsländer gelten Länder, aus denen viele Asylsuchende kommen, etwa Syrien und Afghanistan. Quelle: Bundesagentur für Arbeit.",
+  "Self-employed people are not counted. “Asylum countries of origin” are countries many asylum seekers come from, such as Syria and Afghanistan. Source: Federal Employment Agency."
  ],
  [
-  "Der Bund gab 2025 rund 24,8 Mrd. Euro für Flucht und Migration aus. Wie viel Eingebürgerte einzahlen, war nicht zu finden. Das fehlt hier.",
-  "In 2025 the federal government spent about 24.8 billion euros on refugees and migration. We could not find how much naturalised citizens pay in. This is missing here."
+  "Für Flucht und Migration gab der Bund 2025 rund 24,8 Mrd. Euro aus. Wie viel Eingebürgerte einzahlen, konnten wir nicht herausfinden, deshalb fehlt das hier.",
+  "The federal government spent about €24.8 billion on refugees and migration in 2025. We could not find out how much naturalised citizens pay in, so that is missing here."
  ],
  [
-  "Ob Zuwanderung dem Staat langfristig nützt, ist umstritten. ",
-  "Whether immigration helps the state in the long run is disputed. "
+  "Ob Zuwanderung dem Staat auf lange Sicht nützt, ist umstritten. ",
+  "Whether immigration benefits the state in the long run is disputed. "
  ],
  [
-  "Der Ökonom Martin Werding</a> errechnet: 200.000 Zuwanderer mehr im Jahr entlasten den Staat um rund 104 Mrd. Euro jährlich. Die Kosten für Geflüchtete rechnet er nicht gesondert. ",
-  "The economist Martin Werding</a> calculates this: 200,000 more immigrants a year relieve the state by about 104 billion euros a year. He does not count the costs for refugees separately. "
+  "Der Ökonom Martin Werding</a> kommt zu dem Ergebnis, dass 200.000 Zuwanderer mehr im Jahr den Staat um rund 104 Mrd. Euro jährlich entlasten. Was Geflüchtete kosten, rechnet er dabei nicht gesondert. ",
+  "The economist Martin Werding</a> finds that 200,000 more immigrants a year would leave the state about €104 billion a year better off. He does not work out the cost of refugees separately. "
  ],
  [
-  "Der Ökonom Bernd Raffelhüschen</a> kommt mit anderer Methode auf eine Belastung.",
-  "The economist Bernd Raffelhüschen</a> uses a different method and finds a burden."
+  "Der Ökonom Bernd Raffelhüschen</a> rechnet anders und sieht eine Belastung.",
+  "The economist Bernd Raffelhüschen</a> uses a different method and sees a burden."
  ],
  [
-  "Bürgergeld: Rund 13 von 100 Euro kostet die Verwaltung",
-  "Bürgergeld (basic income support): about 13 of every 100 euros go on administration"
+  "Beim Bürgergeld gehen rund 13 von 100 Euro in die Verwaltung",
+  "Bürgergeld (basic income support): about €13 of every €100 goes on administration"
  ],
  [
   "<b>46,7 Mrd.</b>Leistungen für Haushalte 2025",
-  "<b>46.7 bn</b>Benefits for households in 2025"
+  "<b>€46.7 bn</b>Benefits paid to households in 2025"
  ],
  [
   "<b>6,8 Mrd.</b>Verwaltung, nur Anteil des Bundes",
-  "<b>6.8 bn</b>Administration, federal share only"
+  "<b>€6.8 bn</b>Administration, federal share only"
  ],
  [
   "<b>2.359 Euro</b>Verwaltung je Haushalt im Jahr",
-  "<b>2,359 euros</b>Administration per household per year"
+  "<b>€2,359</b>Administration per household per year"
  ],
  [
   "<b>5,3 Mio.</b>Menschen mit Leistungen",
   "<b>5.3 million</b>People receiving benefits"
  ],
  [
-  "Das Programm will Bürgergeld für Ausländer erst nach 10 Arbeitsjahren. Deshalb hier ein Blick auf die heutigen Kosten.",
-  "The programme wants foreigners to get Bürgergeld only after 10 years of work. So here is a look at today’s costs."
+  "Ausländer sollen nach dem Programm erst nach 10 Arbeitsjahren Bürgergeld bekommen. Hier steht, was das Bürgergeld heute für alle Empfänger zusammen kostet, Deutsche und Ausländer.",
+  "Under the manifesto, foreigners would only get Bürgergeld after 10 years of work. These figures show what it costs today for all recipients, German and foreign."
  ],
  [
-  "Verwaltung heißt hier vor allem Personal und Miete der Jobcenter (",
-  "Administration here means mainly staff and rent of the job centres, the local offices that pay Bürgergeld and help people find work ("
+  "Mit Verwaltung sind vor allem Personal und Miete der Jobcenter gemeint (",
+  "Administration mainly means staff and rent for the job centres, the local offices that pay Bürgergeld and help people find work ("
  ],
  [
-  "Deutscher Gewerkschaftsbund</a>). Dazu gehören auch Beratung und Vermittlung in Arbeit. Wie viel davon auf reine Verwaltungsarbeit entfällt, nennt die Quelle nicht.",
-  "German Trade Union Confederation</a>). It also includes advice and help to find work. The source does not say how much of this is pure administration."
+  "Deutscher Gewerkschaftsbund</a>), die auch beraten und Arbeit vermitteln. Wie viel davon reine Verwaltungsarbeit ist, geht aus der Quelle nicht hervor.",
+  "German Trade Union Confederation</a>). How much of this is pure paperwork is not clear from the source."
  ],
  [
   "Quelle: <a href=\"https://dserver.bundestag.de/btd/21/068/2106855.pdf\">Bundestags-Drucksache 21/6855</a>",
-  "Source: <a href=\"https://dserver.bundestag.de/btd/21/068/2106855.pdf\">Bundestag document 21/6855</a> (the Bundestag is Germany’s parliament)"
+  "Source: <a href=\"https://dserver.bundestag.de/btd/21/068/2106855.pdf\">document 21/6855 of the Bundestag</a>, Germany’s parliament"
  ],
  [
-  "Wie gerechnet wurde",
-  "How we calculated"
+  "So haben wir gerechnet",
+  "How we worked it out"
  ],
  [
-  "<summary>Grundannahmen</summary>",
-  "<summary>Basic assumptions</summary>"
+  "<summary>Was wir angenommen haben</summary>",
+  "<summary>What we assumed</summary>"
  ],
  [
-  "Bis 2030 gilt die amtliche Vorausschau des Stabilitätsrats, in dem Bund und Länder ihre Haushalte überwachen (",
-  "Up to 2030 we use the official outlook of the Stability Council (Stabilitätsrat). In this council, the federal government and the states monitor their budgets ("
+  "Bis 2030 folgen wir der amtlichen Vorausschau des Stabilitätsrats, in dem Bund und Länder ihre Haushalte überwachen (",
+  "Up to 2030 we follow the official outlook of the Stability Council, in which the federal government and the states monitor their budgets ("
  ],
  [
-  "Drucksache 21/9010</a>). Danach bleibt das Minus ohne Zinsen im Verhältnis zur Wirtschaftsleistung so groß wie 2030. Das ist eine Annahme.",
-  "document 21/9010</a>). After that, the deficit without interest stays as large relative to economic output as in 2030. This is an assumption."
+  "Drucksache 21/9010</a>). Für die Zeit danach nehmen wir an, dass das Minus ohne Zinsen im Verhältnis zur Wirtschaftsleistung so groß bleibt wie 2030.",
+  "document 21/9010</a>). After that we assume that the deficit before interest stays as large, relative to economic output, as in 2030."
  ],
  [
-  "Die Wirtschaft wächst ab 2031 um 3 % im Jahr, Preissteigerung eingerechnet. Neue Schulden kosten 3,3 % Zinsen, so viel wie Bundesanleihen im November 2026.",
-  "From 2031 the economy grows by 3% a year, including price rises. New debt costs 3.3% interest, the same as federal government bonds in November 2026."
+  "Ab 2031 wächst die Wirtschaft um 3 % im Jahr, Preissteigerung eingerechnet. Für neue Schulden zahlt der Staat 3,3 % Zinsen, so viel wie für Bundesanleihen im November 2026.",
+  "From 2031 the economy grows by 3% a year, including inflation. New debt costs 3.3% interest, the rate on German government bonds in November 2026."
  ],
  [
-  "18 % der Steuersenkungen kommen durch mehr Arbeit und Wachstum zurück (DIW). Weiteres Wachstum durch das Programm ist nicht eingerechnet. Mögliche Schäden durch einen Euro-Austritt oder den Umbau der EU auch nicht.",
-  "18% of the tax cuts come back through more work and growth (DIW). Further growth from the programme is not included. Possible harm from leaving the euro or rebuilding the EU is not included either."
+  "Von den Steuersenkungen kommen 18 % wieder herein, weil mehr gearbeitet und investiert wird (DIW). Weiteres Wachstum durch das Programm haben wir nicht eingerechnet, mögliche Schäden durch einen Euro-Austritt oder den Umbau der EU aber auch nicht.",
+  "Tax cuts win back 18% of their cost because people work more and firms invest more (DIW). We have not included any further growth from the manifesto, but nor have we included possible damage from leaving the euro or rebuilding the EU."
  ],
  [
-  "Mit mehr Schulden steigt der Zins leicht. Wie stark, ist eine Annahme.",
-  "With more debt the interest rate rises slightly. How much is an assumption."
+  "Mit höheren Schulden steigt auch der Zins leicht. Wie stark, mussten wir annehmen.",
+  "As debt rises, so does the interest rate, slightly. How much is our assumption."
  ],
  [
-  "Die Flächen im Diagramm beruhen auf den Schwankungen von Wachstum, Zins und Lage der Staatskasse seit 1996. Sie zeigen nicht, wie unsicher die Kosten des Programms sind. Dafür gibt es die drei Rechnungen.",
-  "The shaded areas in the chart are based on how growth, interest and public finances have varied since 1996. They do not show how uncertain the costs of the programme are. That is what the three calculations are for."
+  "Die Flächen im Diagramm beruhen darauf, wie stark Wachstum, Zinsen und Staatskasse seit 1996 geschwankt haben. Wie unsicher die Kosten des Programms selbst sind, siehst du daran nicht, dafür gibt es die Knöpfe für niedrige, mittlere und hohe Kosten.",
+  "The shaded areas in the chart are based on how much growth, interest rates and public finances have varied since 1996. They don’t show how uncertain the cost of the manifesto itself is. That is what the low, central and high estimates are for."
  ],
  [
-  "<summary>Was passiert, wenn eine Annahme falsch ist?</summary>",
-  "<summary>What happens if an assumption is wrong?</summary>"
+  "<summary>Und wenn eine Annahme nicht stimmt?</summary>",
+  "<summary>What if an assumption is wrong?</summary>"
  ],
  [
-  "Schulden 2036 in Prozent der Wirtschaftsleistung, Rechnung mit mittleren Kosten.",
-  "Debt in 2036 as a percentage of economic output, medium cost calculation."
+  "Schulden 2036 in Prozent der Wirtschaftsleistung bei mittleren Kosten.",
+  "Debt in 2036 as a percentage of economic output, central estimate."
  ],
  [
-  "<summary>Was belegt ist und was nicht</summary>",
-  "<summary>What is backed by evidence and what is not</summary>"
+  "<summary>Was gut belegt ist und was nicht</summary>",
+  "<summary>What is well supported and what isn’t</summary>"
  ],
  [
-  "Gut belegt: die meisten Steuersenkungen und die heutigen Staatsfinanzen.",
-  "Well backed by evidence: most of the tax cuts and today’s public finances."
+  "Gut belegt sind die meisten Steuersenkungen und die heutigen Zahlen zur Staatskasse.",
+  "Most of the tax cuts and today’s figures on public finances are well supported by evidence."
  ],
  [
-  "Auf Annahmen gebaut: Rente, Betreuungsgehalt (Geld für Eltern, die ihr Kind unter 3 selbst betreuen), Wehrpflicht, höhere Steuerstufen, EU-Beitrag, Entwicklungshilfe und Zuwanderung.",
-  "Built on assumptions: pensions, childcare salary (money for parents who look after their own child under 3), military service, shifted tax bands, EU contribution, development aid and immigration."
+  "Auf Annahmen beruhen die Zahlen zu Rente, Betreuungsgehalt (Geld für Eltern, die ihr Kind unter 3 selbst betreuen), Wehrpflicht, nach oben verschobenen Steuerstufen, EU-Beitrag, Entwicklungshilfe und Zuwanderung.",
+  "The figures for pensions, the childcare salary (money for parents who look after a child under 3 themselves), military service, higher income thresholds for the tax bands, the EU contribution, development aid and immigration rest on assumptions."
  ],
  [
-  "Geburten und Renten wirken über Jahrzehnte. Das zeigt die Seite <a href=\"generationen.html\">Die Zukunft</a>.",
-  "Births and pensions have effects over decades. The page <a href=\"generationen.html\">The future</a> shows this."
+  "Geburten und Renten wirken über Jahrzehnte, mehr dazu steht auf der Seite <a href=\"generationen.html\">Die Zukunft</a>.",
+  "Births and pensions have effects that last for decades. There is more on this under <a href=\"generationen.html\">The future</a>."
  ],
  [
-  "In der Rechnung ohne Programm steigen die Kosten der Alterung ab 2031 nicht weiter. Sie ist deshalb eher zu optimistisch.",
-  "In the calculation without the programme, the costs of ageing do not rise further after 2031. So it is probably too optimistic."
+  "Ohne das Programm gerechnet, steigen die Kosten der Alterung bei uns ab 2031 nicht weiter. Das ist eher zu optimistisch.",
+  "In our calculation without the AfD’s plans, the cost of ageing stops rising from 2031. That is probably too optimistic."
  ],
  [
-  "Alle Vorhaben wachsen mit der Wirtschaftsleistung. Blieben die Eurobeträge fest, wäre der Fehlbetrag kleiner.",
-  "All plans grow with economic output. If the euro amounts stayed fixed, the shortfall would be smaller."
+  "Alle Forderungen wachsen in unserer Rechnung mit der Wirtschaftsleistung mit. Blieben die Beträge in Euro gleich, wäre das Loch kleiner.",
+  "In our calculation, the cost of every pledge grows along with economic output. If the amounts in euros stayed the same, the gap would be smaller."
  ],
  [
   "Stand 12. Dezember 2026. Grundlage: Wahlprogramm der AfD zur Bundestagswahl 2025. Staatsfinanzen: Eurostat, das Statistikamt der EU.",
-  "As of 12 December 2026. Basis: the AfD’s election programme for the 2025 Bundestag election. Public finances: Eurostat, the statistics office of the EU."
+  "As of 12 December 2026. Based on the AfD’s manifesto for the 2025 federal election. Figures on public finances come from Eurostat, the EU’s statistics office."
  ],
  [
   "'de-DE'",
@@ -309,7 +309,7 @@
  ],
  [
   "[['kostet','Kostet'],['spart','Spart'],['offen','Unklar, ob Kosten oder Ersparnis']]",
-  "[['kostet','Costs'],['spart','Saves'],['offen','Unclear whether it costs or saves']]"
+  "[['kostet','Costs'],['spart','Saves'],['offen','Could go either way']]"
  ],
  [
   "<small>(S. ${E(s)})</small>",
@@ -317,7 +317,7 @@
  ],
  [
   "'Unsere Rechnung'",
-  "'Our calculation'"
+  "'Our estimate'"
  ],
  [
   "<th>Annahme</th>",
@@ -325,7 +325,7 @@
  ],
  [
   "<th>Ohne Programm</th><th>Mit Programm</th>",
-  "<th>Without the programme</th><th>With the programme</th>"
+  "<th>Without the AfD’s plans</th><th>With them</th>"
  ],
  [
   "<th>Jahr</th>",
@@ -333,11 +333,11 @@
  ],
  [
   "'rund '+n(",
-  "'about '+n("
+  "'about €'+n("
  ],
  [
   "'Programm Seite '+E(x[1])+'. '",
-  "'Programme, p. '+E(x[1])+'. '"
+  "'Manifesto, p. '+E(x[1])+'. '"
  ],
  [
   "<small>Quelle: ${q(x[3])}</small>",
@@ -348,16 +348,16 @@
   "<span>More revenue through growth</span>"
  ],
  [
-  "Menschen arbeiten mehr, Firmen investieren mehr.<small>Laut DIW holen Steuersenkungen so 18 % ihrer Kosten wieder herein.</small>",
-  "People work more, firms invest more.<small>According to DIW, tax cuts win back 18% of their cost this way.</small>"
+  "Wenn die Steuern sinken, wird mehr gearbeitet und investiert.<small>Laut DIW holen Steuersenkungen so 18 % ihrer Kosten wieder herein.</small>",
+  "When taxes fall, people work more and firms invest more.<small>According to DIW, tax cuts win back 18% of their cost this way.</small>"
  ],
  [
-  "`Zusammen fehlen ${n(d.luecke)} Mrd. Euro. Manche Vorhaben wachsen nach 2036 weiter, vor allem die Rente. Gelten alle voll, kosten sie ${n(d.endausbau)} Mrd. Euro. Nicht enthalten sind mehr Einnahmen durch Wachstum und die Kosten der weiteren Alterung.`",
-  "`Together, ${n(d.luecke)} billion euros are missing. Some plans keep growing after 2036, above all pensions. Once all of them apply in full, they cost ${n(d.endausbau)} billion euros. Not included are extra revenue from growth and the costs of further ageing.`"
+  "`Zusammen fehlen ${n(d.luecke)} Mrd. Euro. Manche Forderungen werden nach 2036 noch teurer, vor allem die Rente. Wenn alle voll wirken, kosten sie ${n(d.endausbau)} Mrd. Euro, wobei weder die Mehreinnahmen durch Wachstum noch die weitere Alterung eingerechnet sind.`",
+  "`Together this leaves a gap of €${n(d.luecke)} billion. Some pledges get more expensive after 2036, above all pensions. Once everything is fully in place, the cost is €${n(d.endausbau)} billion, not counting extra revenue from growth or the cost of further ageing.`"
  ],
  [
-  "`Jedes Jahr müssten weitere <b>${n(runde(d.luecke))} Mrd. Euro</b> wegfallen. ",
-  "`Every year, another <b>${n(runde(d.luecke))} billion euros</b> would have to be cut. "
+  "`Der Staat müsste dauerhaft <b>${n(runde(d.luecke))} Mrd. Euro im Jahr</b> weniger ausgeben. ",
+  "`The state would have to spend <b>€${n(runde(d.luecke))} billion a year</b> less, permanently. "
  ],
  [
   "'Das ist etwas mehr':'Das ist mehr'",
@@ -365,11 +365,11 @@
  ],
  [
   ", als der ganze Staat für ${E(d.vergleich[0])} ausgibt (${n(d.vergleich[1])} Mrd. im Jahr 2024).`",
-  " than the whole state spends on ${E(d.vergleich[0]).toLowerCase()} (${n(d.vergleich[1])} billion in 2024).`"
+  " than all levels of government together spend on ${E(d.vergleich[0]).toLowerCase()} (€${n(d.vergleich[1])} billion in 2024).`"
  ],
  [
-  "`2036 lägen die Schulden bei <b>${pz(d.quote)}</b> der Wirtschaftsleistung statt bei ${pz(D.g.quote)}. Die Zinsen lägen bei <b>${n(d.zinsen*100,1)} %</b> der Wirtschaftsleistung statt bei ${n(D.g.zinsen*100,1)} %. Heute sind es 1,1 %.`",
-  "`In 2036 debt would be <b>${pz(d.quote)}</b> of economic output instead of ${pz(D.g.quote)}. Interest payments would be <b>${n(d.zinsen*100,1)}%</b> of economic output instead of ${n(D.g.zinsen*100,1)}%. Today it is 1.1%.`"
+  "`2036 lägen die Schulden bei <b>${pz(d.quote)}</b> der Wirtschaftsleistung, ohne das Programm wären es ${pz(D.g.quote)}. Die Zinsen würden auf <b>${n(d.zinsen*100,1)} %</b> der Wirtschaftsleistung steigen statt auf ${n(D.g.zinsen*100,1)} %. Heute sind es 1,1 %.`",
+  "`In 2036, debt would stand at <b>${pz(d.quote)}</b> of economic output, compared with ${pz(D.g.quote)} without the AfD’s plans. Interest payments would rise to <b>${n(d.zinsen*100,1)}%</b> of economic output instead of ${n(D.g.zinsen*100,1)}%. Today the figure is 1.1%.`"
  ],
  [
   "${v*100} %</text>",
@@ -377,14 +377,14 @@
  ],
  [
   "y=\"${yp+17}\">Programm</text>",
-  "y=\"${yp+17}\">${w<560?'with':'with programme'}</text>"
+  "y=\"${yp+17}\">${w<560?'with':'with AfD plans'}</text>"
  ],
  [
   "${w<560?'ohne Progr.':'ohne Programm'}",
-  "${w<560?'without':'without programme'}"
+  "${w<560?'without':'without AfD plans'}"
  ],
  [
   "<b>${2026+J}:</b> mit Programm ${pz(d.pfad[J])} (80 von 100 Varianten: ${pz(d.fach['0.1'][J])} bis ${pz(d.fach['0.9'][J])}), ohne Programm ${pz(D.g.pfad[J])} (${pz(D.g.fach['0.1'][J])} bis ${pz(D.g.fach['0.9'][J])})",
-  "<b>${2026+J}:</b> with programme ${pz(d.pfad[J])} (80 out of 100 versions: ${pz(d.fach['0.1'][J])} to ${pz(d.fach['0.9'][J])}), without programme ${pz(D.g.pfad[J])} (${pz(D.g.fach['0.1'][J])} to ${pz(D.g.fach['0.9'][J])})"
+  "<b>${2026+J}:</b> with the AfD’s plans ${pz(d.pfad[J])} (80 out of 100 scenarios: ${pz(d.fach['0.1'][J])} to ${pz(d.fach['0.9'][J])}), without them ${pz(D.g.pfad[J])} (${pz(D.g.fach['0.1'][J])} to ${pz(D.g.fach['0.9'][J])})"
  ]
 ]
