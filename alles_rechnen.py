@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rechnet alles neu, testet und baut die Website. Aufruf: python3 alles_rechnen.py"""
+"""Rechnet alles neu, testet und baut die Website. Aufruf: python3 -I alles_rechnen.py"""
 import os
 import subprocess
 import sys
@@ -16,8 +16,8 @@ for s in ("staatsrechnung", "generationen", "programm"):
 schritte = [(o.name, s) for o in sorted((WURZEL / "parteien").iterdir()) if o.is_dir() for s in MODELLE]
 for partei, s in schritte + [(WEBSITE, s) for s in SEITENBAU]:
     print("==", partei, s, flush=True)
-    r = subprocess.run([sys.executable, s], cwd=WURZEL / "rechnung", stdout=subprocess.DEVNULL,
-                       env={**os.environ, "PYTHONDONTWRITEBYTECODE": "1", "PARTEI": partei})
+    r = subprocess.run([sys.executable, "-IB", s], cwd=WURZEL / "rechnung", stdout=subprocess.DEVNULL,
+                       env={**os.environ, "PARTEI": partei})
     if r.returncode:
         sys.exit(f"Abbruch bei {s}, Meldung siehe oben.")
 for quelle, ziel in SEITEN.items():

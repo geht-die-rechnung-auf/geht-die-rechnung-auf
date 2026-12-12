@@ -1,3 +1,4 @@
 #!/bin/sh
-# Einmal einschalten: git config core.hooksPath .githooks
-exec python3 "$(git rev-parse --show-toplevel)/pruefen.py" --schnell
+# Einmal einschalten: cp .githooks/pre-commit .git/hooks/
+# Nie core.hooksPath auf diesen Ordner setzen: Sonst kann ein fremder Vorschlag beim Auschecken Code starten.
+exec python3 -I "$(git rev-parse --show-toplevel)/pruefen.py" --schnell

@@ -1,32 +1,43 @@
 #!/usr/bin/env python3
-"""Fester Prüfer ohne KI. Gleiche Eingabe, gleiches Urteil.
+"""Fester Prüfer ohne KI. Gleiche Eingabe, gleiches Urteil. Fremde Vorschläge nur mit beitrag.py prüfen.
 
-  python3 pruefen.py --schnell          Tabellen und Belege, unter einer Sekunde (Hook)
-  python3 pruefen.py                    dazu Neurechnung, Tests, Vergleich mit main
-  python3 pruefen.py --quellen          dazu: jede Quelle laden und das Zitat darin suchen (braucht Internet)
-  python3 pruefen.py --basis origin/main   Vergleichsstand wählen
+  python3 -I pruefen.py --schnell          Tabellen und Belege, unter einer Sekunde (Hook)
+  python3 -I pruefen.py                    dazu Neurechnung, Tests, Vergleich mit main
+  python3 -I pruefen.py --quellen          dazu: jede Quelle laden und das Zitat darin suchen (braucht Internet)
+  python3 -I pruefen.py --basis origin/main   Vergleichsstand wählen
 
 Rückgabe 0: alles in Ordnung. Rückgabe 2: Fehler. Der Bericht steht auch in pruefbericht.md."""
 import argparse
 import csv
 import hashlib
 import html
+import http.client
 import io
+import ipaddress
 import json
 import re
 import shutil
+import socket
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.parse
 import urllib.request
 import zipfile
+import zlib
 from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parent
 LESARTEN = ("guenstig", "mittel", "unguenstig")
 STATUS = ("entwurf", "gegengeprueft", "strittig")
 ARTEN = ("zitiert", "hergeleitet", "modell", "annahme")
-SCHUTZ = ("rechnung/", "test_pruefen.py", "AGENTS.md", "gemeinsam/", ".github/", ".claude/", ".githooks/", "pruefen.py", "alles_rechnen.py", "METHODE.md")
+SCHUTZ = ("rechnung/", "test_pruefen.py", "AGENTS.md", "gemeinsam/", ".github/", ".claude/", ".githooks/", "pruefen.py", "beitrag.py", "alles_rechnen.py", "METHODE.md", "docs/", "recherche/")
+SEITEN = ("index", "staatsrechnung", "generationen", "programm")
+WEBSITE = {".nojekyll", "_redirects", *(f"{s}.html" for s in SEITEN), *(f"en/{s}.html" for s in SEITEN)}  # nur das darf online
+UMLEITUNG = "/mitmachen https://github.com/geht-die-rechnung-auf/geht-die-rechnung-auf 302\n"
+ADRESSE = re.compile(r"https://[^\s\"'<>\\]+")
+MAX_BYTES, MAX_SEKUNDEN = 60_000_000, 180
 PRIVAT = re.compile(r"/Users/|/home/[a-z]|/private/tmp|C:\\\\Users|claude\.ai/artifact|BEGIN [A-Z ]*PRIVATE KEY|ghp_[A-Za-z0-9]{20}")
 fehler, hinweise, bericht = [], [], []
 
@@ -70,6 +81,9 @@ def pruefe_tabellen(ordner):
     ids, quellen_ids = doppelt(posten, f"{n}/posten.csv"), doppelt(quellen, f"{n}/quellen.csv")
     doppelt(massnahmen, f"{n}/massnahmen.csv")
     doppelt(korrekturen, f"{n}/korrekturen.csv")
+    for z in quellen:
+        if z["url"] and not ADRESSE.fullmatch(z["url"]):
+            fehler.append(f"{n}/quellen.csv {z['id']}: Die Adresse muss mit https:// beginnen und darf keine Sonderzeichen enthalten.")
     for z in massnahmen:
         if z["klasse"] not in ("A", "B", "C", "V"):  # V: Verschiebung zwischen Bund, Ländern und Kommunen, Summe null
             fehler.append(f"{n}/massnahmen.csv {z['id']}: Klasse fehlt oder ist unbekannt.")
@@ -182,6 +196,69 @@ def glatt(text):
     return re.sub(r"[\s\u00a0\u202f„“”\"'‚‘’»«]+", " ", text).strip().lower()
 
 
+def oeffentlich(url):
+    """Nur https und nur Rechner im Internet, nie das eigene Netz."""
+    teile = urllib.parse.urlsplit(url)
+    if teile.scheme != "https" or not teile.hostname:
+        raise ValueError("Nur https-Adressen sind erlaubt")
+    for a in socket.getaddrinfo(teile.hostname, teile.port or 443, type=socket.SOCK_STREAM):
+        if not ipaddress.ip_address(a[4][0].split("%")[0]).is_global:
+            raise ValueError("Adresse liegt nicht im öffentlichen Internet")
+
+
+class Umleitung(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        oeffentlich(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def lade(url):
+    oeffentlich(url)
+    ende, teile, menge = time.monotonic() + MAX_SEKUNDEN, [], 0
+    anfrage = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Zitatpruefung)"})
+    with urllib.request.build_opener(Umleitung).open(anfrage, timeout=60) as r:
+        while teil := r.read1(1 << 16):
+            teile.append(teil)
+            menge += len(teil)
+            if menge > MAX_BYTES or time.monotonic() > ende:
+                raise ValueError("Quelle ist zu groß oder zu langsam")
+    return b"".join(teile)
+
+
+def als_text(inhalt):
+    if inhalt[:5] == b"%PDF-":
+        if not shutil.which("pdftotext"):
+            raise ValueError("pdftotext fehlt, Paket poppler")
+        with tempfile.TemporaryDirectory() as t:
+            (Path(t) / "q.pdf").write_bytes(inhalt)
+            return subprocess.run(["pdftotext", "q.pdf", "-"], cwd=t, capture_output=True, timeout=120).stdout.decode("utf-8", "replace")
+    if inhalt[:2] == b"PK":  # Excel-Datei
+        teile, rest = [], MAX_BYTES
+        with zipfile.ZipFile(io.BytesIO(inhalt)) as x:
+            for n in x.namelist():
+                if n.endswith("sharedStrings.xml") or "/worksheets/sheet" in n:
+                    with x.open(n) as f:
+                        teile.append(f.read(rest + 1))
+                    rest -= len(teile[-1])
+                    if rest < 0:
+                        raise ValueError("Excel-Datei ist entpackt zu groß")
+        return re.sub(r"<[^>]+>", " ", b" ".join(teile).decode("utf-8", "replace"))
+    return re.sub(r"<(script|style).*?</\1>|<[^>]+>", " ", inhalt.decode("utf-8", "replace"), flags=re.S)
+
+
+def pruefe_website():
+    """In docs/ liegt nur, was online gehen darf. Alles andere könnte Cloudflare als Code ausführen."""
+    da = {d.relative_to(WURZEL / "docs").as_posix() for d in (WURZEL / "docs").rglob("*") if (d.is_file() or d.is_symlink()) and d.name != ".DS_Store"}
+    for d in sorted(da - WEBSITE):
+        fehler.append(f"docs/{d}: gehört nicht zur Website.")
+    for d in sorted(WEBSITE - da):
+        fehler.append(f"docs/{d}: fehlt.")
+    if any(d.is_symlink() for d in (WURZEL / "docs").rglob("*")):
+        fehler.append("docs/: Verweise auf andere Dateien sind nicht erlaubt.")
+    if "_redirects" in da and (WURZEL / "docs/_redirects").read_text(encoding="utf-8") != UMLEITUNG:
+        fehler.append("docs/_redirects: Die Umleitung wurde geändert.")
+
+
 def pruefe_quellen(ordner):
     quellen = {z["id"]: z for z in lies(ordner / "quellen.csv")}
     gruppen = {}
@@ -190,30 +267,14 @@ def pruefe_quellen(ordner):
             gruppen.setdefault(z["quelle_id"], []).append(z)
     for q, belege in gruppen.items():
         url = quellen[q]["url"]
-        if not url.startswith("https://"):
+        if not ADRESSE.fullmatch(url):
             fehler.append(f"{ordner.name} {q}: Ohne https-Adresse lässt sich das Zitat nicht prüfen.")
             continue
         try:
-            anfrage = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Zitatpruefung)"})
-            with urllib.request.urlopen(anfrage, timeout=60) as r:
-                inhalt = r.read(60_000_000)
-        except OSError as e:
-            hinweise.append(f"{ordner.name} {q}: nicht abrufbar ({type(e).__name__}). Zitat von Hand prüfen: {url}")
+            seiten = glatt(als_text(lade(url)))
+        except (OSError, ValueError, RuntimeError, NotImplementedError, zipfile.BadZipFile, zlib.error, http.client.HTTPException, subprocess.SubprocessError) as e:
+            hinweise.append(f"{ordner.name} {q}: nicht lesbar ({type(e).__name__}: {str(e)[:120]}). Zitat von Hand prüfen: {url}")
             continue
-        if inhalt[:5] == b"%PDF-":
-            if not shutil.which("pdftotext"):
-                hinweise.append(f"{ordner.name} {q}: pdftotext fehlt (Paket poppler). PDF nicht geprüft.")
-                continue
-            with tempfile.TemporaryDirectory() as t:
-                (Path(t) / "q.pdf").write_bytes(inhalt)
-                text = subprocess.run(["pdftotext", "q.pdf", "-"], cwd=t, capture_output=True, timeout=120).stdout.decode("utf-8", "replace")
-        elif inhalt[:2] == b"PK":  # Excel-Datei
-            with zipfile.ZipFile(io.BytesIO(inhalt)) as x:
-                text = " ".join(x.read(n).decode("utf-8", "replace") for n in x.namelist() if n.endswith("sharedStrings.xml") or "/worksheets/sheet" in n)
-            text = re.sub(r"<[^>]+>", " ", text)
-        else:
-            text = re.sub(r"<(script|style).*?</\1>|<[^>]+>", " ", inhalt.decode("utf-8", "replace"), flags=re.S)
-        seiten = glatt(text)
         for z in belege:
             if glatt(z["zitat"]) in seiten:
                 bericht.append(f"- {z['id']}: Zitat wörtlich gefunden in {q}.")
@@ -240,16 +301,19 @@ def gerundet(text):
     return re.sub(r"-?\d+\.\d{5,}", lambda m: f"{float(m[0]):.4f}", text)
 
 
-def rechne_neu():
+def rechne_neu(beitrag):
     dateien = [*(WURZEL / "docs").rglob("*.html"), *(WURZEL / "parteien").glob("*/massnahmen_geprueft.csv")]
     vorher = {d: gerundet(d.read_text(encoding="utf-8")) if d.exists() else "" for d in dateien}
-    r = subprocess.run([sys.executable, "alles_rechnen.py"], cwd=WURZEL, capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "-I", "alles_rechnen.py"], cwd=WURZEL, capture_output=True, text=True)
     if r.returncode:
         fehler.append("Rechnung oder Tests schlagen fehl:\n" + (r.stdout + r.stderr)[-1500:])
         return
     for d, alt in vorher.items():
         if gerundet(d.read_text(encoding="utf-8")) != alt:
-            fehler.append(f"{d.relative_to(WURZEL)} passte nicht zur Rechnung. Jetzt neu gebaut, bitte mit einchecken.")
+            if beitrag:
+                hinweise.append(f"{d.relative_to(WURZEL)} ändert sich durch den Vorschlag. Nach dem Übernehmen neu bauen.")
+            else:
+                fehler.append(f"{d.relative_to(WURZEL)} passte nicht zur Rechnung. Jetzt neu gebaut, bitte mit einchecken.")
 
 
 def vergleiche(ordner, basis, neu, gedeckt):
@@ -280,13 +344,15 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--schnell", action="store_true")
     p.add_argument("--quellen", action="store_true")
+    p.add_argument("--beitrag", action="store_true", help="nur Tabellen kommen aus dem Vorschlag, gesetzt von beitrag.py")
     p.add_argument("--basis", default="main")
     a = p.parse_args()
     ordner = sorted(o for o in (WURZEL / "parteien").iterdir() if o.is_dir())
     stand = {o: pruefe_tabellen(o) for o in ordner}
     pruefe_englisch()
+    pruefe_website()
     if not a.schnell:
-        rechne_neu()
+        rechne_neu(a.beitrag)
         for o, (werte, gedeckt) in stand.items():  # auch bei Fehlern: Die Wirkung soll immer sichtbar sein
             vergleiche(o, a.basis, werte, gedeckt)
     if a.quellen:

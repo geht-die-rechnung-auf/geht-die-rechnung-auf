@@ -1,6 +1,9 @@
-"""Aufruf: python3 test_modell_b.py"""
+"""Aufruf: python3 -I test_modell_b.py"""
+import sys
 import unittest
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import modell_b as m
 
 E = m.rechne()

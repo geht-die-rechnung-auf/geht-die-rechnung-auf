@@ -1,7 +1,10 @@
-"""Aufruf: python3 test_modell_a.py"""
+"""Aufruf: python3 -I test_modell_a.py"""
 import random
+import sys
 import unittest
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import massnahmen_geprueft as mg
 import modell_a as m
 

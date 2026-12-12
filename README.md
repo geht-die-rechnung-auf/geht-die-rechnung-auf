@@ -18,13 +18,14 @@ Das ist keine Vorhersage und keine Wahlempfehlung. Es ist eine Rechnung mit offe
 | `METHODE.md` | Die Regeln, gleich für jede Partei |
 | `AUFGABEN.md` | Was noch niemand gerechnet hat |
 | `pruefen.py` | Fester Prüfer ohne künstliche Intelligenz |
+| `beitrag.py` | Prüft fremde Vorschläge, ohne Code daraus auszuführen |
 | `AGENTS.md`, `.claude/agents/` | Regeln und Aufträge für KI-Helfer |
 
 ## Selbst nachrechnen
 Es braucht nur Python ab Version 3.9, keine weiteren Pakete.
 
 ```bash
-python3 alles_rechnen.py
+python3 -I alles_rechnen.py
 ```
 
 Das Skript rechnet alles neu, führt die Tests aus und baut die Website. Bei gleichen Eingaben kommt dasselbe heraus, auch beim Zufall, denn die Startwerte sind fest.
