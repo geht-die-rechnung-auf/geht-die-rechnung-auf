@@ -3,45 +3,30 @@
 <title>Viel drin. Nur der Kassenzettel fehlt.</title>
 <!--STIL-->
 <style>
-article{padding-top:30px}.ni{font:600 15px/1.4 var(--s);text-align:center;border:1.5px solid var(--ink);padding:9px 14px;margin-bottom:30px}h1{margin-top:0}ol{padding-left:24px}li{margin-bottom:10px}
+article{padding-top:30px}.ni{font:600 15px/1.4 var(--s);text-align:center;border:1.5px solid var(--ink);padding:9px 14px;margin-bottom:30px}h1{margin-top:0}
 .bon{font:16px/1.5 ui-monospace,Menlo,Consolas,monospace;background:#fff;padding:26px 24px 34px;max-width:430px!important;margin:34px auto 20px;--z:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/18px 100%;-webkit-mask:var(--z);mask:var(--z)}
 .bon h2{font:700 24px ui-monospace,Menlo,Consolas,monospace;text-align:center;margin:0 0 4px}.bon p{font-size:13px;text-align:center;color:var(--mu);margin:0 0 14px}.bon div{display:flex;justify-content:space-between;gap:14px}.bon .g{color:#2F5A49}.bon .l{color:var(--mu)}.bon .su{border-top:2px dashed var(--ink);margin-top:12px;padding-top:12px;font-size:27px;font-weight:700;color:var(--ko)}.bon .za{font-size:20px;font-weight:700;margin-bottom:16px}.bon b{white-space:nowrap}
 .kette{font:600 17px/1.35 var(--s);list-style:none;padding:0;margin:22px auto;display:flex;gap:30px}.kette li{flex:1;background:var(--b2);padding:14px 12px;margin:0;position:relative;display:flex;align-items:center;justify-content:center;text-align:center}.kette li+li::before{content:"→";position:absolute;left:-25px;font-size:22px;color:var(--ko)}.kette li:last-child{background:var(--ko);color:#fff}
-.v{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px auto;font-family:var(--s);line-height:1.35}.v>div{background:#fff;padding:18px}.v h3{font:600 17px/1.3 var(--s);margin:0 0 12px}.v p{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0 10px;margin:0;padding:7px 0;border-top:1px solid var(--li);font-size:15px;color:var(--mu)}.v p b{color:var(--ink);font-size:17px}.v .e b{font-size:34px}.v .e{display:block;color:var(--ink);font-weight:600}.v .e b{display:block}.v em{display:block;font-style:normal;font-weight:600;font-size:15px;color:var(--ko)}
+.lohn{background:var(--ko);color:#fff;text-align:center;padding:24px 20px;margin:22px auto;font:500 19px/1.4 var(--s)}.lohn p{margin:0}.lohn>b{display:block;font-size:72px;line-height:1.15}
 .kl{font:14px/1.5 var(--s);color:var(--mu)}
-@media(max-width:640px){.kette{flex-direction:column;gap:28px}.kette li+li::before{content:"↓";left:0;right:0;top:-29px}.v{gap:8px}.v>div{padding:12px}.v .e b{font-size:27px}.v p b{font-size:16px}}
+@media(max-width:640px){.kette{flex-direction:column;gap:28px}.kette li+li::before{content:"↓";left:0;right:0;top:-29px}.lohn>b{font-size:58px}}
 </style></head><body><!--KOPF--><article>
 <p class="ni">Diese Seite ist nicht von der AfD. Wir rechnen ihr Wahlprogramm nach.</p>
 <h1>Viel drin. Nur der Kassenzettel fehlt.</h1>
 <p class="vo">Weniger Steuern. Mehr Rente. Mehr Geld für Familien. Das kannst du gut finden. Wir fragen nur: Wer bezahlt das?</p>
 <div class="bon"><h2>Kassenzettel</h2><p>AfD-Wahlprogramm 2025, Wirkung im Jahr 2036<br>Milliarden Euro</p>{{kostet}}<div class="l"><span>Rundung</span><b>{{rundung}}</b></div><div class="g"><span>Gespart bei:</span></div>{{spart}}<div class="su"><span>Noch offen</span><b>214</b></div><div class="za"><span>Bezahlt mit</span><b>?</b></div><p>Mittlere Rechnung. Je nach Annahme 79 bis 379.<br>Umtausch nach der Wahl schwierig.</p></div>
 
-<h2>Und was bleibt dir vom Lohn?</h2>
-<p>Das Programm senkt deine Steuern. Die höhere Rente kostet aber Geld. Zahlen Beschäftigte und Arbeitgeber sie über Beiträge, fehlen 2036 immer noch 123 Milliarden im Jahr. Die AfD will die Schuldenbremse einhalten. Leiht sich der Staat das Geld trotzdem, kann das passieren:</p>
-<ol class="kette"><li>123 Milliarden fehlen</li><li>Der Staat macht neue Schulden</li><li>Das kann die Preise antreiben</li><li>Dein Lohn ist weniger wert</li></ol>
-<p>Ein Beispiel: Die Preise sind nach zehn Jahren um 5 Prozent höher, der Lohn ist gleich geblieben.</p>
-<div class="v">{{lohn}}</div>
-<p>Warum trifft es den Spitzenverdiener weniger? Seine Steuer sinkt viel stärker. Und über 8.450 Euro Monatslohn (2026) steigt sein Rentenbeitrag nicht weiter. Bei 3.000 Euro ist das Plus vor der Inflation so klein, dass auch ein Minus daraus werden kann.</p>
-<p class="pq">Wer viel verdient, hat viel öfter Haus und Aktien. Wer nur vom Lohn lebt, spürt höhere Preise sofort.</p>
-<p class="kl">Beispiel für Alleinstehende ohne Kinder. Die 5 Prozent sind keine Vorhersage. Studien zu anderen Schuldenpaketen kommen meist auf weniger. Steigt der Lohn mit, ist der Verlust kleiner.</p>
-<details><summary>Was fehlt, und woher wissen wir das?</summary><p>Nicht eingerechnet: ein Zuschlag auf die Einkommensteuer, den das Programm als Ersatz für die Grundsteuer plant (Seite 58). Auch niedrigere Abgaben auf Energie, Wohnen und Rundfunk fehlen hier. Wer mehr einzahlt, bekommt später mehr Rente.</p><p>Schulden und Preise: <a href="https://www.diw.de/documents/publikationen/73/diw_01.c.940091.de/diw_aktuell_111.pdf">Deutsches Institut für Wirtschaftsforschung</a> und <a href="https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2996~5e4df9c08d.en.pdf">Europäische Zentralbank</a>. Ein eigenes Zuhause haben 73 von 100 Haushalten im obersten Zehntel der Einkommen und 22 von 100 im untersten Fünftel. Bei Aktien sind es 37 und 10: <a href="https://publikationen.bundesbank.de/caas/v1/media/955520/data/7762dca998c0022f922d212407bff0b4">Bundesbank, Befragung 2023</a>. Rentenbeitrag: <a href="https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260915-kuerzungen-bundeszuschuesse.html">Deutsche Rentenversicherung</a>.</p></details>
+<h2>Wie viel ist das von deinem Lohn?</h2>
+<div class="lohn"><p>Von 100 Euro Lohn</p><b>10 Euro</b><p>Bei 3.000 Euro brutto sind das <strong>300 Euro. Jeden Monat.</strong></p></div>
+<p>So groß ist das Loch, umgelegt auf alle Löhne in Deutschland.</p>
+
+<h2>„Dann macht der Staat halt Schulden.“</h2>
+<ol class="kette"><li>214 Milliarden fehlen</li><li>Der Staat macht neue Schulden</li><li>Die Preise können steigen</li><li>Dein Lohn ist weniger wert</li></ol>
+<p>Die AfD will die Schuldenbremse übrigens nicht lockern. Steht auf Seite 54.</p>
 
 <h2>„Dann sparen wir halt bei den Ausländern.“</h2>
-<p>Ist schon abgezogen. Asyl und Bürgergeld bringen rund 10 Milliarden. Alle Einsparungen zusammen bringen 59. Das Programm kostet 273.</p>
+<p>Ist schon abgezogen. Das bringt rund 10 Milliarden. Das Programm kostet 273.</p>
 
-<h2>„Na und? Dann fehlt halt Geld.“</h2>
-<p>Neue Schulden will die AfD nicht. Sie will die Schuldenbremse nicht lockern (Seite 54). Dann bleiben drei Wege. Man kann sie auch mischen:</p>
-<ol><li><b>Kürzen.</b> 214 Milliarden sind mehr, als der ganze Staat für Bildung ausgibt. Was genau wegfällt, sagt das Programm nur zum Teil.</li>
-<li><b>Mehr verlangen.</b> Also höhere Steuern oder Beiträge. Das geht von deinem Geld ab.</li>
-<li><b>Weniger halten als versprochen.</b> Dann kommt die höhere Rente später. Oder sie fällt kleiner aus.</li></ol>
-<p class="pq">„Fehlt halt“ heißt: Irgendwer zahlt oder bekommt weniger.</p>
-
-<h2>„Die anderen sind auch nicht besser.“</h2>
-<p>Kann sein. Andere Parteien haben wir noch nicht gerechnet. Schon 2025 gab der Staat mehr aus, als er einnahm. Auf 100 Euro Einnahmen kamen 106 Euro Ausgaben. Mit dem Programm wird dieses Loch größer.</p>
-
-<h2>„Stimmt das überhaupt?“</h2>
-<p>Es ist eine Schätzung. Mindestens 37 Vorhaben haben keine verlässliche Zahl. Die fehlen in der Rechnung. Es kann also mehr oder weniger werden. Glaub uns nicht einfach. <a href="index.html">Lies den ganzen Artikel</a> oder <a href="https://geht-die-rechnung-auf.pages.dev/mitmachen">rechne selbst nach</a>.</p>
-
-<h2>Jetzt du</h2>
-<p>Welchen Weg würdest du nehmen? Und welchen nimmt die AfD? Frag sie ruhig. Frag die anderen Parteien genauso.</p>
+<p class="pq">Frag die AfD: Wer bezahlt das?</p>
+<p class="kl">Das ist eine Schätzung, keine Rechnung an dich. Auch Rentner und Firmen zahlen Steuern. Die Steuersenkung, die du selbst bekommst, ist hier nicht gegengerechnet. Andere Parteien haben wir noch nicht gerechnet. <a href="index.html">Zum ganzen Artikel</a>. Löhne 2025: <a href="https://www.statistik.sachsen.de/download/presse-2026/mi_statistik-sachsen-052-2026_vgr_bruttoloehne_bruttogehaelter_2025.pdf">Statistisches Landesamt Sachsen</a>.</p>
 </article></body></html>

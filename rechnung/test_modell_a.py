@@ -5,7 +5,6 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import lohn  # noqa: E402
 import massnahmen_geprueft as mg
 import modell_a as m
 
@@ -66,11 +65,6 @@ class Modell(unittest.TestCase):
         # Prüfer: rund 92 Mrd. (88 bis 104) im Jahr 2036
         w = -sum(mg.wert(p, "mittel", 10) for p in mg.baue() if p["rolle"] == "rente")
         self.assertAlmostEqual(w, 92, delta=1.5)
-
-    def test_netto_wie_amtliche_tabelle(self):
-        # Prüfer: Programmablauf 2026 des Finanzministeriums, Steuerklasse I ohne Kinder
-        self.assertAlmostEqual(lohn.netto(3000), 2054.4, delta=1)
-        self.assertAlmostEqual(lohn.netto(20000), 11247.7, delta=1)
 
     def test_schocks_im_mittel_null(self):
         quelle, rho = m.schockquelle(m.lies("daten_historie.csv"))

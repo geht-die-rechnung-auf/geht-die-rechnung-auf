@@ -12,11 +12,12 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import lohn  # noqa: E402
 import modell_a as m  # noqa: E402
 from englisch import kopf  # noqa: E402
 from pfade import CODE, WURZEL, pfad  # noqa: E402
 from seite_bauen import offen  # noqa: E402
+
+LOHNSUMME = 80 / 0.039  # Mrd. Euro, alle Bruttolöhne 2025: Sachsen knapp 80, das sind 3,9 % (Statistisches Landesamt Sachsen, 1.4.2026)
 
 
 def mit_daten(html, daten):
@@ -48,23 +49,12 @@ def englisch(vorlage, daten):
 
 def klartext(artikel, daten, rundung):
     """Die Seite in sehr einfacher Sprache. Gestaltung kommt aus dem Artikel, Zahlen aus der Rechnung."""
-    def euro(x):
-        return f"{x:,.0f} €".replace(",", ".")
-
     def zeile(n, w, art=""):
         return f'<div{art}><span>{n}</span><b>{w}</b></div>'
 
-    def karte(z):
-        prozent = f"{100 * (1 - z['wert'] / z['heute']):.1f}".replace(".", ",")
-        return (f'<div><h3>{euro(z["brutto"])} brutto</h3><p>Netto heute <b>{euro(z["heute"])}</b></p><p>Steuer sinkt <b>+{euro(z["steuer"])}</b></p>'
-                f'<p>Netto mit mehr Rentenbeitrag <b>{euro(z["danach"])}</b></p><p class="e">Noch so viel wert wie <b>{euro(z["wert"])}</b></p><em>{prozent} % weniger</em></div>')
-    zeilen = lohn.rechne()["zeilen"]
-    if not zeilen[0]["wert"] / zeilen[0]["heute"] < zeilen[1]["wert"] / zeilen[1]["heute"] < 1:
-        sys.exit("Klartext: Der Vergleich der Löhne passt nicht mehr zum Text.")
     html = (CODE / "klartext_vorlage.html").read_text(encoding="utf-8")
     teile = {"<!--STIL-->": re.search(r"<style>.*?</style>", artikel, re.S)[0], "{{kostet}}": "".join(zeile(n, w) for n, w in daten["kostet"]),
-             "{{rundung}}": f"{rundung:+d}".replace("-", "−"), "{{spart}}": "".join(zeile(n, f"−{w}", ' class="g"') for n, w in daten["spart"]),
-             "{{lohn}}": "".join(karte(z) for z in zeilen)}
+             "{{rundung}}": f"{rundung:+d}".replace("-", "−"), "{{spart}}": "".join(zeile(n, f"−{w}", ' class="g"') for n, w in daten["spart"])}
     for k, w in teile.items():
         if html.count(k) != 1:
             sys.exit(f"klartext_vorlage.html: {k} muss genau einmal vorkommen.")
@@ -107,6 +97,7 @@ def main():
         "Euro je Einwohner": luecke / einwohner * 1000,
         "Einsparung je 100 Euro Kosten": 100 * spart / kostet,
         "Vorschaubild: Kosten": kostet, "Vorschaubild: Einsparungen": spart,
+        "Klartext: Euro je 100 Euro Lohn": 100 * luecke / LOHNSUMME,
         "Klartext: Asyl und Bürgergeld": wirkung["Zuwanderung"] + wirkung["Bürgergeld"],
         "Lücke 10 %": v["luecke_2036"]["thema"]["0.1"],
         "Lücke 90 %": v["luecke_2036"]["thema"]["0.9"],
