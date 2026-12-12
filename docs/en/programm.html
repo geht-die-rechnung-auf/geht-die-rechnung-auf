@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AfD programmes in plain language</title>
+<style>
+:root{color-scheme:light;
+  --bg:#F8F4EC;--b2:#EFE9DC;--ink:#1D1B18;--mu:#5C564E;--li:#D8D0C2;
+  --ok:#2F5A49;--ok-bg:#E0E8DD;--warn:#76500F;--warn-bg:#F1E5C8;--bad:#943521;--bad-bg:#F3DDD4;--open:#4A5D68;--open-bg:#E3E6E4;
+  --f-display:Newsreader,Georgia,serif;--s:"IBM Plex Sans",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--s)}
+.wrap{max-width:860px;margin:0 auto;padding:20px 20px 72px}
+h1{font:500 clamp(35px,5.4vw,50px)/1.08 var(--f-display);letter-spacing:-.015em;margin:26px 0 18px;text-wrap:balance}
+.lead{font:20px/1.5 "Source Serif 4",Georgia,serif;margin:0 0 20px;max-width:65ch}
+.note{background:var(--b2);border-left:2px solid var(--ink);padding:12px 14px;font-size:.95rem;margin:0 0 20px}
+.note b{font-weight:650}
+.seg{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.seg button,.chips button{font:inherit;cursor:pointer;border:1px solid var(--li);background:none;color:var(--ink);border-radius:3px;font-size:15px;padding:8px 16px;min-height:44px}
+.seg button{font-weight:500;border:1.5px solid var(--ink)}
+.seg button[aria-pressed="true"],.chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.chips button{padding:6px 12px;min-height:44px;font-size:.92rem}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.progmeta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;color:var(--mu);font-size:.92rem;margin:0 0 16px}
+.count{margin-left:auto}
+.card{border-top:1px solid var(--li)}
+.card>button{all:unset;box-sizing:border-box;display:block;width:100%;padding:14px 0;cursor:pointer}
+.card>button:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
+.card .row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.card .topic{font-size:.8rem;color:var(--mu);letter-spacing:.02em;margin-bottom:2px}
+.card .title{font-family:var(--f-display);font-size:22px;font-weight:500;line-height:1.25}
+.card .sum{color:var(--mu);margin-top:3px;font-size:.98rem}
+.chev{flex:none;margin-top:4px;width:18px;height:18px;transition:transform .15s}
+.card[data-open="true"] .chev{transform:rotate(180deg)}
+.body{display:none;padding:2px 0 16px}
+.card[data-open="true"] .body{display:block}
+.body h3{font-size:15px;color:var(--mu);margin:16px 0 6px}
+.body p{margin:0 0 8px}
+blockquote{margin:0 0 8px;background:var(--b2);border-left:2px solid var(--ink);padding:9px 12px;font:18px/1.5 "Source Serif 4",Georgia,serif}
+blockquote cite{display:block;font-family:var(--s);font-style:normal;font-size:.85rem;color:var(--mu);margin-top:4px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:0 0 10px}
+.chk>div{min-width:0}
+.pill{flex:none;display:inline-flex;align-items:center;gap:5px;font-size:.78rem;font-weight:650;padding:3px 9px;border-radius:3px;white-space:nowrap}
+.pill svg{width:12px;height:12px}
+.s-ok{color:var(--ok);background:var(--ok-bg)} .s-warn{color:var(--warn);background:var(--warn-bg)} .s-bad{color:var(--bad);background:var(--bad-bg)} .s-open{color:var(--open);background:var(--open-bg)}
+.src{font-size:.85rem;color:var(--mu)}
+.gap{background:var(--open-bg);padding:9px 12px;font-size:.95rem}
+abbr{text-decoration:underline dotted;cursor:help}
+footer{margin-top:32px;border-top:1px solid var(--li);padding-top:16px;color:var(--mu);font-size:.9rem}
+footer h2{font-size:1rem;color:var(--ink);margin:0 0 6px}
+footer p{margin:0 0 8px;max-width:70ch}
+.legend{display:flex;gap:8px 12px;flex-wrap:wrap;margin:0 0 16px;font-size:.88rem;color:var(--mu);align-items:center}
+@media (prefers-reduced-motion:reduce){.chev{transition:none}}
+</style>
+</head>
+<body>
+<style>
+html{scroll-padding-top:76px}
+.kopf{position:sticky;top:0;z-index:9;background:var(--bg);font:500 15px "IBM Plex Sans",Arial,sans-serif;border-bottom:1px solid var(--li)}.kopf>div{max-width:860px;margin:auto;padding:6px 20px;display:flex;justify-content:space-between}
+.kopf nav{display:flex;margin-left:-10px}.kopf nav+nav{margin:0 -10px 0 0}.kopf nav>*{padding:0 10px;min-height:44px;display:flex;align-items:center;white-space:nowrap;color:var(--mu);text-decoration:none}
+.kopf i{font-style:normal}.kopf u{display:none;text-decoration:none}.kopf a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}.kopf nav>b{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px var(--ink)}.kopf .mit{color:#A8422D;font-weight:600}.kopf a:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
+@media(max-width:840px){html{scroll-padding-top:100px}.kopf>div{flex-direction:column-reverse;padding:0 20px}.kopf nav+nav{margin:0 -10px}.kopf .mit{margin-right:auto}.kopf nav:first-child{justify-content:space-between;margin-right:-10px}.kopf i{display:none}.kopf u{display:inline}}
+.fuss{font:500 15px "IBM Plex Sans",Arial,sans-serif;border-top:1px solid var(--li)}.fuss p{max-width:860px;margin:auto;padding:14px 20px 28px}.fuss a{display:inline-flex;align-items:center;min-height:44px;color:var(--mu);text-underline-offset:4px}.fuss a:hover{color:var(--ink)}
+</style><header class="kopf"><div><nav aria-label="Pages"><a href="index.html">Article</a><a href="staatsrechnung.html"><i>Calculation to 2036</i><u>To 2036</u></a><a href="generationen.html"><i>Calculation to 2070</i><u>To 2070</u></a><b aria-current="page">Statements</b></nav><nav aria-label="Take part and language"><a class="mit" href="index.html#mitmachen">Take part</a><a href="../programm.html" lang="de" hreflang="de">Deutsch</a><b aria-current="true">English</b></nav></div></header>
+<div class="wrap">
+  <h1>AfD programmes in plain language</h1>
+  <p class="lead">The main demands from two programmes of the <abbr title="Alternative für Deutschland (Alternative for Germany), a political party">AfD</abbr>. Open a card to see where the demand is in the programme, a short quote and a check of the claims. The quotes are our own translation. In the programmes they are in German. The party programme (Grundsatzprogramm, 2016) sets out the party’s basic positions. The election programme (Wahlprogramm, 2025) was written for the 2025 federal election.</p>
+
+  <div class="note" id="status"></div>
+
+  <div class="seg" role="group" aria-label="Choose a programme">
+    <button type="button" data-prog="w" aria-pressed="true">Election programme 2025</button>
+    <button type="button" data-prog="g" aria-pressed="false">Party programme 2016</button>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Choose a topic"></div>
+  <div class="progmeta"><span id="meta"></span><span class="count" id="count"></span></div>
+  <div class="legend" aria-label="What the labels mean">
+    <span>Result of the check:</span>
+    <span class="pill s-ok">✓ supported</span><span class="pill s-warn">◐ partly supported</span><span class="pill s-bad">✕ false</span><span class="pill s-open">? unclear</span>
+  </div>
+
+  <div id="list"></div>
+
+  <footer>
+    <h2>How this page was made</h2>
+    <p>Two computer systems with artificial intelligence (AI) each read both programmes as a PDF and wrote a report. A third then checked page numbers, figures and legal statements in the original sources: statistical offices, laws, court rulings. The quotes here were taken once more directly from the PDFs. The PDFs are in German, so we translated the quotes ourselves.</p>
+    <p>Page numbers in the election programme are the printed page numbers (PDF page minus 1). In the party programme, the printed page and the PDF page are the same.</p>
+    <p>This is not legal advice. Legal assessments are opinions. Where no law and no court ruling supports them, the card says “unclear”. The party programme of 2016 is older than the election programme. The election programme goes further in some places, for example on minarets: it demands a ban.</p>
+    <p>German terms used in the cards. Grundgesetz (GG), the Basic Law: Germany’s constitution. Bundestag: Germany’s parliament. Bundesverfassungsgericht: the Federal Constitutional Court, the highest court for questions about the constitution. EuGH: the Court of Justice of the European Union (CJEU). Bundeswehr: the German armed forces. Art. means article.</p>
+  </footer>
+</div>
+
+<script>
+const ICON={ok:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
+ warn:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1a5 5 0 100 10V1z" fill="currentColor"/><circle cx="6" cy="6" r="4.5" fill="none" stroke="currentColor"/></svg>',
+ bad:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
+ open:'<span aria-hidden="true">?</span>'};
+const LABEL={ok:'supported',warn:'partly supported',bad:'false',open:'unclear'};
+
+const PROGS={
+ w:{name:'Election programme 2025',
+    meta:'“Zeit für Deutschland” (Time for Germany), adopted in Riesa on 11 and 12 January 2025, 177 PDF pages.',
+    status:'<b>State of the checks:</b> The programme was read in full and the report was then cross-checked. Result: reliable, with limits. Quotes and page numbers match the PDF word for word. The limits are given in the cards. Legal assessments remain assessments. Where no law and no court ruling supports them, the card says “unclear”.'},
+ g:{name:'Party programme 2016',
+    meta:'“Programm für Deutschland” (Programme for Germany), adopted in Stuttgart on 30 April and 1 May 2016, 96 pages (PDF from 2023).',
+    status:'<b>State of the checks:</b> The programme was read in full and the report was then cross-checked. Result: reliable, with limits. All page numbers in the sample are correct. The limits are already given in the cards.'}
+};
+
+const TOPICS=['Migration','Money and taxes','Energy and climate','Europe and foreign policy','Family and social policy','Law and democracy','Religion'];
+
+const CARDS=[
+/* ============ ELECTION PROGRAMME 2025 ============ */
+{p:'w',t:'Migration',h:'Asylum procedures should take place abroad',
+ s:'People who seek protection should apply outside Germany.',
+ e:'Today, people apply for asylum in the country where they arrive. The AfD wants to change this. Applications should no longer be made and examined in Germany, but in other countries. The programme does not say where.',
+ q:[{t:'We will work to ensure that asylum procedures and applications for subsidiary protection are in future made and processed outside Germany',p:'p. 103'}],
+ c:[{k:'warn',t:'The right to asylum is in the Grundgesetz (Basic Law, Germany’s constitution), Art. 16a. Changing it needs a two-thirds majority. In 1996 the Bundesverfassungsgericht (Federal Constitutional Court) held that Art. 79 para. 3 does not stop the basic right to asylum from being removed. There are also rules that bind Germany: the Geneva Refugee Convention (it bans sending people back to danger), the European Convention on Human Rights and the EU Charter of Fundamental Rights. Whether a procedure in countries outside the EU would fit with them depends on how exactly it is set up. That is not yet clear.',src:'BVerfGE 94, 49 (para. 210), ruling of the Federal Constitutional Court'}],
+ g:'Not stated: which countries, how many people, and at what cost.'},
+
+{p:'w',t:'Migration',h:'Leaving the EU’s common asylum policy',
+ s:'Germany should no longer take part, using an “opt-out” (exemption rule), as Denmark does.',
+ e:'The EU has common asylum rules, the Common European Asylum System (in German: GEAS). The AfD calls them a failure. Germany should no longer take part in the common policy, like Denmark.',
+ q:[{t:'Instead, we will, as Denmark does, no longer take part in the EU’s common policy on asylum, subsidiary protection and temporary protection, through an “opt-out”.',p:'p. 102'}],
+ c:[{k:'ok',t:'Denmark’s special position is set out in EU treaty law (Protocol No. 22). Germany has no such opt-out. It would need a treaty change that all states agree to, or leaving the EU. Putting “public security” above EU asylum rules does not help. In 2020 the Court of Justice of the European Union (CJEU) ruled that Art. 72 of the Treaty on the Functioning of the EU must be read narrowly. It is not a general reservation.',src:'CJEU, joined cases C-715/17, C-718/17, C-719/17'}],
+ g:'The programme names no way and no timetable for reaching the opt-out.'},
+
+{p:'w',t:'Migration',h:'“Remigration” is the name for the policy of returns',
+ s:'Deport people who must leave, withdraw protection, offenders first.',
+ e:'By “remigration” the programme means a list of measures: firmly deport people with no right to stay, end protection when the reason for fleeing is gone, and return foreign offenders first. The programme claims that this is possible under current law or with changes to the law that fit the constitution.',
+ q:[{t:'Our catalogue of measures to reverse this state failure on migration is called remigration and includes the following measures, which already match the current legal position or can at any rate be put into effect through changes to the law in line with the constitution',p:'p. 101'}],
+ c:[{k:'ok',t:'The sentence “current legal position or changes in line with the constitution” stands only before the five measures of this catalogue on p. 101. Opt-out, reform of the Geneva Refugee Convention and rebuilding the basic right to asylum are in other sections (p. 102 and 103) and need changes in law. The two should not be mixed up.',src:'Cross-check of the election programme report'}],
+ g:'Not stated: costs, detention places, timetable, whether the countries of origin are willing to take people back.'},
+
+{p:'w',t:'Migration',h:'Citizenship as before 1990',
+ s:'A person is German by birth only if at least one parent is German.',
+ e:'Today a child born in Germany can become German under certain conditions, even if the parents are not. This would end. The state would then decide case by case whether to grant citizenship.',
+ q:[{t:'return to the legal position that existed until 1990, that is, acquiring German citizenship by birth as the child of at least one German parent, and as a discretionary decision in the interest of the community',p:'p. 110'}],
+ c:[{k:'open',t:'The Bundestag (Germany’s parliament) can change citizenship law with an ordinary law. Taking German citizenship away from someone again is allowed under Art. 16 of the Basic Law only within narrow limits. The text does not say whether the programme means people who have already been given citizenship.'}],
+ g:'Open: does the rule also apply to people who have already been given citizenship?'},
+
+{p:'w',t:'Money and taxes',h:'Much less income tax',
+ s:'The tax-free allowance should rise to 15,000 euros.',
+ e:'Up to this amount, a person pays no income tax. It is called the Grundfreibetrag (tax-free allowance). The AfD wants to raise it a lot and let it rise with prices. Also planned are lower company taxes and the end of the Solidaritätszuschlag (solidarity surcharge), an extra charge on income tax.',
+ q:[{t:'The basic income tax allowance is to be raised to 15,000 euros; the previous link to social assistance rules will be dropped.',p:'p. 58'}],
+ c:[{k:'ok',t:'The programme gives no total cost and does not say how to pay for it. The Institut der deutschen Wirtschaft Köln (IW, German Economic Institute) calculates that the tax cuts in the programme cost 181 billion euros a year. That is just under 20% of tax revenue. The Deutsches Institut für Wirtschaftsforschung (DIW, German Institute for Economic Research) arrives at 181.2 billion euros, but counts the property tax differently. Both figures therefore show only roughly how big the sum is. The Zentrum für Europäische Wirtschaftsforschung (ZEW, Centre for European Economic Research) gives 97 billion euros. This cannot be compared, because it leaves out, for example, value added tax and the CO2 price. These figures are calculations by others, not statements of the programme.',src:'IW Köln (18 Feb 2025), DIW (10 Feb 2025), ZEW'}],
+ g:'Not stated: tax rates, tax bands, the size of the surcharge for local authorities.'},
+
+{p:'w',t:'Money and taxes',h:'Debt brake stays, with no exception',
+ s:'No new debt, even if taxes fall at the same time.',
+ e:'The Schuldenbremse (debt brake) in the Basic Law limits new state debt. The AfD does not want to loosen it. It says Germany has no problem with income, but a problem with spending.',
+ q:[{t:'The AfD firmly rejects any softening of the debt brake.',p:'p. 54'}],
+ c:[{k:'open',t:'At the same time the programme promises big tax cuts and many new kinds of spending: higher pensions, a childcare salary, 20,000 euros per newborn, the Bundeswehr (German armed forces), civil protection. The programme contains no calculation of how this adds up.'}],
+ g:'Not stated: overall financing. The programme names only some savings plans, for example the EU contributions of just under 30 billion euros (2023). These are to fall “drastically”.'},
+
+{p:'w',t:'Money and taxes',h:'Abolish inheritance tax and wealth tax',
+ s:'Both taxes should be dropped completely.',
+ e:'The wealth tax has not been collected for years. Inheritance tax brings the state money when wealth is passed on after a death. The AfD wants to scrap both.',
+ q:[{t:'The AfD wants to abolish the wealth tax, which is currently suspended, and the inheritance tax.',p:'p. 60'}],
+ c:[{k:'ok',t:'The programme calls the yield “only marginal”. According to the Statistisches Bundesamt (Federal Statistical Office), 8.5 billion euros of inheritance tax were assessed in 2024, and 13.3 billion euros together with gift tax. Both are assessed amounts, not money that actually reached the treasury.',src:'Destatis (Federal Statistical Office), press release 320/2025'}],
+ g:'Not stated: replacement for the lost income.'},
+
+{p:'w',t:'Money and taxes',h:'Out of the euro',
+ s:'Germany should leave the euro system and get its own currency.',
+ e:'The programme wants to leave the euro currency. Germany would get its own currency, possibly alongside the euro. The gold of the Bundesbank (Germany’s central bank) is to be brought back to Germany.',
+ q:[{t:'Germany must leave the euro system',p:'p. 61'}],
+ c:[{k:'open',t:'The programme admits that the change brings burdens. It claims they are smaller than the lasting costs of the euro. There is no calculation for this. An older study (Bertelsmann Stiftung and Prognos, 2013) sees lower growth after leaving than after staying. It has been criticised for its method and is only a rough guide, not a forecast for this programme.',src:'Bertelsmann Stiftung, Policy Brief 2013/01'}],
+ g:'Not stated: timetable, cost of the change, way to negotiate it.'},
+
+{p:'w',t:'Energy and climate',h:'No further expansion of wind power',
+ s:'Wind turbines: stop to expansion. Nuclear power and coal: back or for longer.',
+ e:'The AfD wants no new wind turbines. Coal power stations should run longer, nuclear power stations should go back into use and new ones should be built. Renewable energy should manage without priority and without support.',
+ q:[{t:'Preventing ever higher grid charges through a stop to wind energy expansion',p:'p. 13'}],
+ c:[{k:'warn',t:'The programme promises “openness to all technologies” and at the same time rules out wind, agro-photovoltaics (solar panels on farmland), hydrogen and battery storage. It rejects subsidies, but wants new nuclear power stations financed by the state. It gives no costs for this.'}],
+ g:'Not stated: costs of building new nuclear power stations, of coal, and of repairing the Nord Stream pipelines.'},
+
+{p:'w',t:'Energy and climate',h:'Human influence on the climate “unresolved”, exit from Paris',
+ s:'No climate policy, leaving the Paris Agreement.',
+ e:'The programme says it is not clear how much people contribute to climate change. It therefore rejects any policy justified by climate protection and wants to leave the Paris climate agreement.',
+ q:[{t:'The question of the human share in this is scientifically unresolved.',p:'p. 77'},{t:'We also want to leave the Paris climate agreement.',p:'p. 79'}],
+ c:[{k:'open',t:'The statement was not compared with the reports of the Intergovernmental Panel on Climate Change (IPCC, the world climate council). In 2021 the Federal Constitutional Court stressed that Art. 20a of the Basic Law obliges the state to protect the climate. A policy that rejects every climate measure is in tension with this. The EU itself is a party to the Paris Agreement. It is legally unclear whether Germany could leave the Paris Agreement alone, without leaving the EU.'}],
+ g:'Not stated: what Art. 20a of the Basic Law means for this policy.'},
+
+{p:'w',t:'Europe and foreign policy',h:'Lift sanctions on Russia at once',
+ s:'Restore trade with Russia, repair Nord Stream.',
+ e:'The programme wants to end the economic sanctions on Russia at once, repair the Nord Stream gas pipelines and expand relations with the Eurasian Economic Union.',
+ q:[{t:'Restoring undisturbed trade with Russia includes the immediate lifting of the economic sanctions on Russia and the repair of the Nord Stream pipelines.',p:'p. 92'}],
+ c:[{k:'open',t:'The EU decides the sanctions together. Germany cannot lift them alone. This section contains no statement on Russia’s responsibility for the war in Ukraine.'}],
+ g:'Missing: position on Russia’s role in the war against Ukraine.'},
+
+{p:'w',t:'Europe and foreign policy',h:'From the EU to a “League of European Nations”',
+ s:'Less EU: only the market, border protection and shared culture.',
+ e:'The AfD wants to rebuild the EU into a loose league of nation states. It should have only a few tasks, above all the common market. At the start, Germany should no longer be the “paymaster” (the country that pays for the others).',
+ q:[{t:'We therefore aim for a “League of European Nations”, a newly founded European economic and interest community in which the sovereignty of the member states is preserved',p:'p. 140'}],
+ c:[{k:'open',t:'Rebuilding the EU needs a treaty change that all member states agree to, or leaving it. The programme does not literally demand leaving the EU. The IW Köln puts the cost of leaving the EU at about 690 billion euros over five years. Whether this figure fits the programme is open.',src:'IW Köln 2024, not checked against the original'}],
+ g:'Not stated: timetable and negotiating strategy.'},
+
+{p:'w',t:'Europe and foreign policy',h:'Compulsory military service returns',
+ s:'Only for German citizens, with a substitute service.',
+ e:'All young people should again serve in the Bundeswehr or in a substitute service. Service in the armed forces should stay reserved for German citizens.',
+ q:[{t:'That is why we want to bring back compulsory military service.',p:'p. 88'}],
+ c:[{k:'open',t:'The programme says the Bundeswehr should be “well funded”, but gives no amount. The exact form of compulsory military service is not in the text.'}],
+ g:'Not stated: costs, age, treatment of women.'},
+
+{p:'w',t:'Family and social policy',h:'Raise pensions significantly',
+ s:'Aim: pensions as high as the Western European average.',
+ e:'Pensions should rise, in steps, up to the level of Western European countries. For this the programme names “a good 70%” of final take-home pay.',
+ q:[{t:'Our more distant goal is to reach, in several steps, the average pension level of the Western European countries',p:'p. 17'}],
+ c:[{k:'bad',t:'The programme cites Eurostat for “53%” in Germany and “a good 70%” as the Western European average. This is not what Eurostat says. There, Germany stands at 49%, Austria at 56% and the EU average at 59 to 60%. The 53% fits better with another figure from the OECD (Organisation for Economic Co-operation and Development, a group of industrial countries). We could not retrieve that figure.',src:'Eurostat, dataset ilc_pnp3 (retrieved 12 December 2026)'},{k:'open',t:'Income falls because of the tax cuts, and spending rises. The programme does not say how to pay for it.'}],
+ g:'Not stated: contribution rate (what workers and employers pay into the pension scheme), timetable, total cost.'},
+
+{p:'w',t:'Family and social policy',h:'20,000 euros for every newborn and a childcare salary',
+ s:'Money for parents who have children and look after them at home.',
+ e:'Parents should get 20,000 euros for every newborn child, as a bonus or as a credit to pension contributions. In addition there is a childcare salary until the third birthday. It should be about as high as the previous take-home pay.',
+ q:[{t:'a welcome bonus of 20,000 euros for newborn babies, provided that pension contributions of the same amount have already been paid in',p:'p. 20'},{t:'The childcare salary for parents or grandparents should be roughly equal to the average take-home pay before the birth of the first child.',p:'p. 148'}],
+ c:[{k:'ok',t:'The conditions are the same in both places (p. 20 and p. 147): they concern pension contributions of the same amount, and the benefit is paid from tax money. The words “bonus” and “repayment” mean the same money. It remains open who exactly gets it.',src:'Cross-check, programme text p. 20 and p. 147'},{k:'open',t:'The programme does not give the total cost.'}],
+ g:'Not stated: costs and who exactly can receive it.'},
+
+{p:'w',t:'Law and democracy',h:'Age of criminal responsibility from 12',
+ s:'Even twelve-year-olds should be criminally responsible.',
+ e:'Today children under 14 are not criminally responsible. The AfD wants to lower the limit to 12 years.',
+ q:[{t:'Lowering the age of criminal responsibility to 12 years',p:'p. 118'}],
+ c:[{k:'ok',t:'The UN Committee on the Rights of the Child recommends a minimum age of 14 and expressly advises against lowering it. The recommendation is not binding.',src:'UN Committee on the Rights of the Child, General Comment No. 24, para. 22'}],
+ g:''},
+
+{p:'w',t:'Law and democracy',h:'Referendums as in Switzerland',
+ s:'The people should also vote on changes to the constitution.',
+ e:'Citizens should be able to vote on laws at federal level. The Basic Law should no longer be changeable without the people’s consent.',
+ q:[{t:'We also call for referendums on the Swiss model for Germany.',p:'p. 130'}],
+ c:[{k:'ok',t:'At federal level the Basic Law provides for referendums only in special cases. Introducing them needs a change to the Basic Law with a two-thirds majority. One limit remains: Art. 79 para. 3 (human dignity, democracy, rule of law). The programme names this limit itself.',src:'Art. 79 of the Basic Law (GG)'}],
+ g:'Not stated: how minorities are protected in votes.'},
+
+{p:'w',t:'Religion',h:'Ban the building of minarets and the muezzin’s call',
+ s:'The election programme goes further here than the party programme of 2016.',
+ e:'The programme wants to ban the building of minarets and the call to prayer. It also wants bans on the burqa and niqab and a headscarf ban in public institutions, above all schools. At the same time it affirms freedom of religion.',
+ q:[{t:'The building of minarets and the muezzin’s call are to be prohibited.',p:'p. 124'}],
+ c:[{k:'ok',t:'A ban on minarets interferes with freedom of religion (Art. 4 of the Basic Law). The state may not simply restrict it by law. That is possible only if other rights from the constitution require it. Whether a ban would stand up in court is not settled. Our AI checker thinks it very doubtful.',src:'Art. 4 of the Basic Law (GG)'},{k:'ok',t:'Comparison with 2016: the party programme says only that the AfD “rejects” it. The election programme demands a ban. Both wordings stand word for word in the PDFs.'}],
+ g:''},
+
+/* ============ PARTY PROGRAMME 2016 ============ */
+{p:'g',t:'Law and democracy',h:'Referendums on the Swiss model',
+ s:'The people should be able to decide on laws, including on money.',
+ e:'The AfD wants citizens to vote on laws of parliament and to propose laws themselves. For the party this is not negotiable, not even in a coalition.',
+ q:[{t:'Votes on financial questions are expressly allowed.',p:'p. 9'}],
+ c:[{k:'ok',t:'In the Basic Law, referendums at federal level are provided only for special cases. Introducing them needs a two-thirds majority. The limit in Art. 79 para. 3 (human dignity, democracy, rule of law) remains.',src:'Art. 79 of the Basic Law (GG)'}],
+ g:'Not stated: how the basic rights of minorities are protected in votes.'},
+
+{p:'g',t:'Law and democracy',h:'Public prosecutors should no longer receive instructions',
+ s:'An EU court ruling from 2019 supports this demand.',
+ e:'Today ministers of justice can give instructions to public prosecutors. The AfD wants prosecutors to work independently, and judges to depend less on parties.',
+ q:[{t:'Public prosecutors free of instructions, independent judges and audit offices at a distance from the parties',p:'p. 25'}],
+ c:[{k:'ok',t:'In 2019 the Court of Justice of the European Union ruled that German public prosecutors’ offices may not issue a European arrest warrant, because they can be given instructions. This tends to support the demand.',src:'CJEU, rulings C-508/18 and C-82/19 PPU'}],
+ g:''},
+
+{p:'g',t:'Money and taxes',h:'End the “euro experiment”',
+ s:'End the euro in an orderly way, or hold a referendum on staying in.',
+ e:'The programme wants to end the euro. If the Bundestag does not go along, the people should vote on whether to stay. It also wants to wind down the rescue funds for euro countries.',
+ q:[{t:'We demand that the EURO experiment be ended in an orderly way.',p:'p. 18'}],
+ c:[{k:'open',t:'The programme claims that the euro rescue breaks the EU treaties (Art. 123 and 125). This was not checked. There is an older study on the cost of leaving, by Bertelsmann and Prognos (2013). It has been criticised for its method.',src:'Bertelsmann Stiftung, Policy Brief 2013/01'}],
+ g:'Not stated: cost of leaving.'},
+
+{p:'g',t:'Money and taxes',h:'Scrap taxes and charges',
+ s:'Inheritance tax, electricity tax and the broadcasting fee should be dropped.',
+ e:'The programme wants to abolish several taxes and charges completely. How the income would be replaced is not in the programme.',
+ q:[{t:'The AfD wants to abolish the wealth tax, which is currently suspended, and the inheritance tax.',p:'p. 75'}],
+ c:[{k:'ok',t:'Inheritance tax 2024: 8.5 billion euros, with gift tax 13.3 billion euros (assessed). Electricity tax 2024: about 5.8 billion euros. Broadcasting fee 2024: about 8.74 billion euros.',src:'Destatis (inheritance and electricity tax), Beitragsservice (broadcasting fee office)'}],
+ g:'Not stated: replacement for this income.'},
+
+{p:'g',t:'Migration',h:'Asylum applications only in centres abroad',
+ s:'Protection centres in the region of origin instead of applications in Germany.',
+ e:'People who want asylum should no longer come to Germany, but go to centres in their region of origin, for example in North Africa. The Geneva Refugee Convention should be adapted.',
+ q:[{t:'In the region of origin of refugee movements, such as North Africa, protection and asylum centres will be set up in safe states.',p:'p. 59'}],
+ c:[{k:'open',t:'Germany cannot change the Geneva Refugee Convention alone. The programme names no way to do it. Assessment by the AI reading agent: high legal risk, not yet compared with the sources word for word.'}],
+ g:'Not stated: number of centres, states and costs.'},
+
+{p:'g',t:'Migration',h:'No dual citizenship, stricter naturalisation',
+ s:'Descent principle as before 2000, “step up” the loss of citizenship.',
+ e:'In principle there should be no dual citizenship. The right to naturalisation (being given citizenship) should end. For certain crimes, losing citizenship “within the limits of current law” should be used more.',
+ q:[{t:'The AfD rejects the “dual passport” ...',p:'p. 65'}],
+ c:[{k:'ok',t:'Art. 16 para. 1 of the Basic Law forbids withdrawing citizenship. Loss against a person’s will is allowed only if the person does not become stateless. How far the programme’s word “forcieren” (to push, to step up) reaches remains open.',src:'Art. 16 of the Basic Law (GG)'}],
+ g:''},
+
+{p:'g',t:'Energy and climate',h:'CO2 is “not a pollutant”, end climate policy',
+ s:'Temperatures have not risen since the 1990s, the programme says.',
+ e:'The programme rejects climate protection policy. It says CO2 is not a pollutant and claims that the average temperature has not risen since the end of the 1990s.',
+ q:[{t:'Carbon dioxide (CO2) is not a pollutant, but an indispensable part of all life.',p:'p. 79'}],
+ c:[{k:'bad',t:'The statement about temperature had already been disproved when the programme was adopted in 2016. The World Meteorological Organization confirmed in January 2016 that 2015 was the warmest year in the record. In 2024 the temperature was about 1.55 degrees above the pre-industrial level.',src:'WMO 2016 and WMO 10 January 2025'}],
+ g:''},
+
+{p:'g',t:'Energy and climate',h:'Abolish the Renewable Energy Act without replacement',
+ s:'The programme says the electricity price has doubled.',
+ e:'The EEG (Erneuerbare-Energien-Gesetz, Renewable Energy Act) supports wind, solar and other plants. The AfD wants to abolish it completely. Existing promises should not be untouchable either.',
+ q:[{t:'The AfD therefore calls for the EEG to be abolished without replacement.',p:'p. 81'}],
+ c:[{k:'bad',t:'“Electricity price doubled” is not true for households. From 2007 to 2015 it rose from 20.08 to 29.11 cents per kilowatt hour, that is by about 45%. That is eight years, not ten. The figures come from a paper by the Verband kommunaler Unternehmen (VKU, association of municipal companies), which relies on the Bundesnetzagentur (Federal Network Agency).',src:'VKU, based on the BNetzA monitoring report 2015'},{k:'ok',t:'Contradiction in the programme: p. 27 rejects laws with retroactive effect. P. 81 questions existing support promises.'}],
+ g:''},
+
+{p:'g',t:'Religion',h:'“Islam does not belong to Germany”',
+ s:'And: the programme rejects minarets and the muezzin’s call.',
+ e:'The programme sees the growing number of Muslims as a great danger. At the same time it affirms freedom of belief and says many Muslims abide by the law. It says there should be no headscarf in the public service and in schools.',
+ q:[{t:'Islam does not belong to Germany.',p:'p. 49'},{t:'The AfD rejects the minaret as an Islamic symbol of domination, as it does the muezzin’s call',p:'p. 50'}],
+ c:[{k:'warn',t:'Tension in the text: p. 48 affirms freedom of belief “without limit”, p. 49 and 50 contradict this. The programme does not demand a ban on minarets and the muezzin’s call; it “rejects” them.'},{k:'bad',t:'The programme says a burqa ban is lawful “following a ruling of the EuGH” (the Court of Justice of the EU). The ruling is from the European Court of Human Rights (2014, France), not from the CJEU.',src:'ECHR, S.A.S. v. France, 1 July 2014'},{k:'bad',t:'The programme says Islamic organisations do not meet the conditions for the status of a public-law corporation (Körperschaftsstatus). This legal status gives a religious community certain rights. The Ahmadiyya community received it in Hesse in 2013 and in Hamburg in 2014.',src:'Mediendienst Integration'}],
+ g:''},
+
+{p:'g',t:'Family and social policy',h:'The traditional family as a guiding model',
+ s:'The programme says Germany has the lowest birth rate in Europe.',
+ e:'The programme puts father, mother and children forward as the guiding model. It wants more children “instead of mass immigration”. It also plans support for families and pensions that depend on the number of children.',
+ q:[{t:'Germany commits to the traditional family as its guiding model.',p:'p. 41'}],
+ c:[{k:'bad',t:'“Lowest birth rate in Europe” (p. 37) is not true. In 2015 Germany had 1.50 children per woman. The EU average was 1.58, Portugal had 1.31, Poland and Cyprus 1.32 each.',src:'Destatis, press release 159/2017'},{k:'warn',t:'The statement “more than 1.8 children among migrant women” (p. 42) fits the figures for foreign women: 1.86 (2014) and 1.95 (2015). But Destatis measures citizenship, not migration background.',src:'Destatis, press release 373/2016'}],
+ g:''},
+
+{p:'g',t:'Europe and foreign policy',h:'Allied troops and nuclear weapons should leave',
+ s:'Also: compulsory military service for men and no European army.',
+ e:'The programme wants all foreign troops, and especially their nuclear weapons, to leave Germany. Men aged 18 to 25 should again do service or substitute service. NATO should be a purely defensive alliance.',
+ q:[{t:'The AfD calls for the withdrawal of all allied troops stationed on German soil and in particular their nuclear weapons.',p:'p. 31'}],
+ c:[{k:'open',t:'The legal bases (for example the NATO Status of Forces Agreement) were not checked. The statement that Germany is the third-largest contributor to the UN (p. 30) was also not checked for its core figures.'}],
+ g:'Not stated: costs of a fully ready Bundeswehr, only a “higher share” of the budget.'},
+
+{p:'g',t:'Law and democracy',h:'Lower the age of criminal responsibility to twelve',
+ s:'Also adult criminal law for everyone of full age.',
+ e:'The programme wants children as young as twelve to be open to criminal prosecution, and adult criminal law from 18 without exception.',
+ q:[{t:'and to lower the age of criminal responsibility to twelve years.',p:'p. 25'}],
+ c:[{k:'ok',t:'The UN Committee on the Rights of the Child recommends a minimum age of 14 and expressly advises against lowering it. The recommendation is not binding.',src:'UN Committee on the Rights of the Child, General Comment No. 24, para. 22'}],
+ g:''}
+];
+
+const state={p:'w',t:'All',open:new Set()};
+const $=s=>document.querySelector(s);
+
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+
+function pill(k){return `<span class="pill s-${k}">${ICON[k]}${LABEL[k]}</span>`}
+
+function worst(c){const order=['bad','warn','open','ok'];for(const k of order){if(c.c.some(x=>x.k===k))return k}return 'open'}
+
+function renderChips(){
+  const topics=['All',...TOPICS.filter(t=>CARDS.some(c=>c.p===state.p&&c.t===t))];
+  $('#chips').innerHTML=topics.map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===state.t}">${t}</button>`).join('');
+}
+
+function renderList(){
+  const cards=CARDS.map((c,i)=>({c,i})).filter(({c})=>c.p===state.p&&(state.t==='All'||c.t===state.t));
+  $('#count').textContent=cards.length+(cards.length===1?' card':' cards');
+  $('#list').innerHTML=cards.map(({c,i})=>{
+    const open=state.open.has(i);
+    const checks=c.c.map(x=>`<div class="chk">${pill(x.k)}<div>${esc(x.t)}${x.src?`<div class="src">Source: ${esc(x.src)}</div>`:''}</div></div>`).join('');
+    const quotes=c.q.map(x=>`<blockquote>“${esc(x.t)}”<cite>${PROGS[c.p].name}, ${x.p} (our translation)</cite></blockquote>`).join('');
+    return `<article class="card" data-open="${open}" id="card-${i}">
+      <button type="button" aria-expanded="${open}" aria-controls="body-${i}" data-i="${i}">
+        <div class="row"><div>
+          <div class="topic">${c.t}</div>
+          <div class="title">${esc(c.h)}</div>
+          <div class="sum">${esc(c.s)}</div>
+        </div><div style="display:flex;gap:8px;align-items:center">${pill(worst(c))}<svg class="chev" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 7l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      </button>
+      <div class="body" id="body-${i}" role="region">
+        <h3>What does this mean?</h3><p>${esc(c.e)}</p>
+        <h3>In the programme</h3>${quotes}
+        <h3>Check</h3>${checks}
+        ${c.g?`<h3>What is missing</h3><div class="gap">${esc(c.g)}</div>`:''}
+      </div></article>`;
+  }).join('');
+}
+
+function renderAll(){
+  $('#status').innerHTML=PROGS[state.p].status;
+  $('#meta').textContent=PROGS[state.p].meta;
+  renderChips();renderList();
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.prog===state.p));
+}
+
+document.addEventListener('click',e=>{
+  const sb=e.target.closest('.seg button');
+  if(sb){state.p=sb.dataset.prog;state.t='All';renderAll();return}
+  const cb=e.target.closest('.chips button');
+  if(cb){state.t=cb.dataset.t;renderChips();renderList();return}
+  const hb=e.target.closest('.card>button');
+  if(hb){const i=+hb.dataset.i;state.open.has(i)?state.open.delete(i):state.open.add(i);
+    const card=hb.parentElement;const o=state.open.has(i);card.dataset.open=o;hb.setAttribute('aria-expanded',o)}
+});
+renderAll();
+</script>
+<footer class="fuss"><p><a href="https://geht-die-rechnung-auf.pages.dev/mitmachen">Calculations and sources on GitHub (in German)</a></p></footer></body>
+</html>

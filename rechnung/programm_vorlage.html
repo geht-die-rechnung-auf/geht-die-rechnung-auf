@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AfD-Programme in einfacher Sprache</title>
+<meta name="claude:search" content="Übersicht der wichtigsten Forderungen aus dem Grundsatzprogramm 2016 und dem Bundestagswahlprogramm 2025 der AfD in einfacher Sprache. Jede Karte lässt sich aufklappen und zeigt Seitenzahl, kurzen Originaltext, Faktenprüfung und offene Lücken. Filter nach Programm und Thema. Ähnlich einem Programm-Check oder Wahl-O-Mat mit Quellen.">
+<style>
+:root{color-scheme:light;
+  --bg:#F8F4EC;--b2:#EFE9DC;--ink:#1D1B18;--mu:#5C564E;--li:#D8D0C2;
+  --ok:#2F5A49;--ok-bg:#E0E8DD;--warn:#76500F;--warn-bg:#F1E5C8;--bad:#943521;--bad-bg:#F3DDD4;--open:#4A5D68;--open-bg:#E3E6E4;
+  --f-display:Newsreader,Georgia,serif;--s:"IBM Plex Sans",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--s)}
+.wrap{max-width:860px;margin:0 auto;padding:20px 20px 72px}
+h1{font:500 clamp(35px,5.4vw,50px)/1.08 var(--f-display);letter-spacing:-.015em;margin:26px 0 18px;text-wrap:balance}
+.lead{font:20px/1.5 "Source Serif 4",Georgia,serif;margin:0 0 20px;max-width:65ch}
+.note{background:var(--b2);border-left:2px solid var(--ink);padding:12px 14px;font-size:.95rem;margin:0 0 20px}
+.note b{font-weight:650}
+.seg{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.seg button,.chips button{font:inherit;cursor:pointer;border:1px solid var(--li);background:none;color:var(--ink);border-radius:3px;font-size:15px;padding:8px 16px;min-height:44px}
+.seg button{font-weight:500;border:1.5px solid var(--ink)}
+.seg button[aria-pressed="true"],.chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.chips button{padding:6px 12px;min-height:44px;font-size:.92rem}
+button:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.progmeta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;color:var(--mu);font-size:.92rem;margin:0 0 16px}
+.count{margin-left:auto}
+.card{border-top:1px solid var(--li)}
+.card>button{all:unset;box-sizing:border-box;display:block;width:100%;padding:14px 0;cursor:pointer}
+.card>button:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
+.card .row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.card .topic{font-size:.8rem;color:var(--mu);letter-spacing:.02em;margin-bottom:2px}
+.card .title{font-family:var(--f-display);font-size:22px;font-weight:500;line-height:1.25}
+.card .sum{color:var(--mu);margin-top:3px;font-size:.98rem}
+.chev{flex:none;margin-top:4px;width:18px;height:18px;transition:transform .15s}
+.card[data-open="true"] .chev{transform:rotate(180deg)}
+.body{display:none;padding:2px 0 16px}
+.card[data-open="true"] .body{display:block}
+.body h3{font-size:15px;color:var(--mu);margin:16px 0 6px}
+.body p{margin:0 0 8px}
+blockquote{margin:0 0 8px;background:var(--b2);border-left:2px solid var(--ink);padding:9px 12px;font:18px/1.5 "Source Serif 4",Georgia,serif}
+blockquote cite{display:block;font-family:var(--s);font-style:normal;font-size:.85rem;color:var(--mu);margin-top:4px}
+.chk{display:flex;gap:10px;align-items:flex-start;margin:0 0 10px}
+.chk>div{min-width:0}
+.pill{flex:none;display:inline-flex;align-items:center;gap:5px;font-size:.78rem;font-weight:650;padding:3px 9px;border-radius:3px;white-space:nowrap}
+.pill svg{width:12px;height:12px}
+.s-ok{color:var(--ok);background:var(--ok-bg)} .s-warn{color:var(--warn);background:var(--warn-bg)} .s-bad{color:var(--bad);background:var(--bad-bg)} .s-open{color:var(--open);background:var(--open-bg)}
+.src{font-size:.85rem;color:var(--mu)}
+.gap{background:var(--open-bg);padding:9px 12px;font-size:.95rem}
+abbr{text-decoration:underline dotted;cursor:help}
+footer{margin-top:32px;border-top:1px solid var(--li);padding-top:16px;color:var(--mu);font-size:.9rem}
+footer h2{font-size:1rem;color:var(--ink);margin:0 0 6px}
+footer p{margin:0 0 8px;max-width:70ch}
+.legend{display:flex;gap:8px 12px;flex-wrap:wrap;margin:0 0 16px;font-size:.88rem;color:var(--mu);align-items:center}
+@media (prefers-reduced-motion:reduce){.chev{transition:none}}
+</style>
+</head>
+<body>
+<!--KOPF-->
+<div class="wrap">
+  <h1>AfD-Programme in einfacher Sprache</h1>
+  <p class="lead">Die wichtigsten Forderungen aus zwei Programmen der <abbr title="Alternative für Deutschland, Partei">AfD</abbr>. Jede Karte lässt sich aufklappen. Dort stehen die Fundstelle im Programm, ein kurzer Originaltext und eine Prüfung der Aussagen.</p>
+
+  <div class="note" id="status"></div>
+
+  <div class="seg" role="group" aria-label="Programm wählen">
+    <button type="button" data-prog="w" aria-pressed="true">Wahlprogramm 2025</button>
+    <button type="button" data-prog="g" aria-pressed="false">Grundsatzprogramm 2016</button>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Thema wählen"></div>
+  <div class="progmeta"><span id="meta"></span><span class="count" id="count"></span></div>
+  <div class="legend" aria-label="Was die Marken bedeuten">
+    <span>Ergebnis der Prüfung:</span>
+    <span class="pill s-ok">✓ belegt</span><span class="pill s-warn">◐ teils belegt</span><span class="pill s-bad">✕ falsch</span><span class="pill s-open">? unklar</span>
+  </div>
+
+  <div id="list"></div>
+
+  <footer>
+    <h2>So ist die Seite entstanden</h2>
+    <p>Zwei Computersysteme mit künstlicher Intelligenz (KI) haben beide Programme als PDF gelesen und je einen Bericht geschrieben. Ein drittes hat danach Seitenzahlen, Zahlen und Rechtsaussagen in den Originalquellen nachgelesen: Statistikämter, Gesetze, Urteile. Die Zitate hier wurden noch einmal direkt aus den PDFs übernommen.</p>
+    <p>Seitenzahlen im Wahlprogramm sind die gedruckten Seitenzahlen (PDF-Seite minus 1). Im Grundsatzprogramm sind gedruckte Seite und PDF-Seite gleich.</p>
+    <p>Das ist keine Rechtsberatung. Rechtliche Einordnungen sind Einschätzungen. Wo kein Gesetz und kein Urteil sie stützt, steht „unklar“. Das Grundsatzprogramm von 2016 ist älter als das Wahlprogramm. Das Wahlprogramm geht teils weiter, zum Beispiel bei Minaretten: Es fordert ein Verbot.</p>
+  </footer>
+</div>
+
+<script>
+const ICON={ok:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.5" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
+ warn:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1a5 5 0 100 10V1z" fill="currentColor"/><circle cx="6" cy="6" r="4.5" fill="none" stroke="currentColor"/></svg>',
+ bad:'<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 3l6 6M9 3l-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
+ open:'<span aria-hidden="true">?</span>'};
+const LABEL={ok:'belegt',warn:'teils belegt',bad:'falsch',open:'unklar'};
+
+const PROGS={
+ w:{name:'Wahlprogramm 2025',
+    meta:'„Zeit für Deutschland“, beschlossen in Riesa am 11. und 12. Januar 2025, 177 PDF-Seiten.',
+    status:'<b>Prüfstand:</b> Das Programm wurde vollständig gelesen und der Bericht danach gegengeprüft. Ergebnis: verlässlich, mit Einschränkungen. Zitate und Seitenzahlen stimmen wörtlich mit der PDF überein. Die Einschränkungen stehen in den Karten. Rechtliche Einschätzungen bleiben Einschätzungen. Wo kein Gesetz und kein Urteil sie stützt, steht „unklar“.'},
+ g:{name:'Grundsatzprogramm 2016',
+    meta:'„Programm für Deutschland“, beschlossen in Stuttgart am 30. April und 1. Mai 2016, 96 Seiten (PDF von 2023).',
+    status:'<b>Prüfstand:</b> Das Programm wurde vollständig gelesen und der Bericht danach gegengeprüft. Ergebnis: verlässlich, mit Einschränkungen. Alle Seitenangaben der Stichprobe stimmen. Die Einschränkungen stehen schon in den Karten.'}
+};
+
+const TOPICS=['Migration','Geld und Steuern','Energie und Klima','Europa und Außenpolitik','Familie und Soziales','Recht und Demokratie','Religion'];
+
+const CARDS=[
+/* ============ WAHLPROGRAMM 2025 ============ */
+{p:'w',t:'Migration',h:'Asylverfahren sollen im Ausland stattfinden',
+ s:'Wer Schutz sucht, soll den Antrag außerhalb Deutschlands stellen.',
+ e:'Heute stellt man Asyl in dem Land, in dem man ankommt. Die AfD will das ändern. Anträge sollen nicht mehr in Deutschland gestellt und geprüft werden, sondern in anderen Ländern. Wo genau, sagt das Programm nicht.',
+ q:[{t:'Wir werden uns dafür einsetzen, dass Asylverfahren und Anträge auf subsidiären Schutz zukünftig außerhalb Deutschlands gestellt und bearbeitet werden',p:'S. 103'}],
+ c:[{k:'warn',t:'Das Recht auf Asyl steht im Grundgesetz (Art. 16a). Es zu ändern braucht eine Zweidrittelmehrheit. Das Bundesverfassungsgericht hat 1996 festgehalten, dass Art. 79 Abs. 3 nicht daran hindert, das Asylgrundrecht aufzuheben. Dazu kommen Regeln, die Deutschland bindet: die Genfer Flüchtlingskonvention (Verbot, Menschen in Gefahr zurückzuschicken), die Europäische Menschenrechtskonvention und die EU-Grundrechtecharta. Ob ein Verfahren in Ländern außerhalb der EU damit vereinbar wäre, hängt davon ab, wie es genau aussieht. Das ist offen.',src:'BVerfGE 94, 49 (Rn. 210)'}],
+ g:'Nicht genannt: in welche Länder, für wie viele Menschen und zu welchen Kosten.'},
+
+{p:'w',t:'Migration',h:'Ausstieg aus der gemeinsamen EU-Asylpolitik',
+ s:'Deutschland soll wie Dänemark per „Opt-out“ (Ausnahmeregel) nicht mehr mitmachen.',
+ e:'Die EU hat gemeinsame Regeln zum Asyl, das Gemeinsame Europäische Asylsystem (GEAS). Die AfD nennt sie gescheitert. Deutschland soll bei der gemeinsamen Politik nicht mehr mitmachen, so wie Dänemark.',
+ q:[{t:'Stattdessen werden wir uns – analog zu Dänemark – im Rahmen eines „Opt-Outs“ nicht länger an der gemeinsamen Politik der EU im Bereich Asyl, subsidiärer Schutz und vorübergehender Schutz beteiligen.',p:'S. 102'}],
+ c:[{k:'ok',t:'Dänemarks Sonderstellung steht im EU-Vertragsrecht (Protokoll Nr. 22). Deutschland hat so einen Opt-out nicht. Er bräuchte eine Vertragsänderung, der alle Staaten zustimmen, oder den EU-Austritt. Der Vorrang der „öffentlichen Sicherheit“ vor EU-Asylregeln hilft nicht weiter. Der Europäische Gerichtshof (EuGH) hat 2020 entschieden: Art. 72 des EU-Arbeitsweisevertrags ist eng zu verstehen. Er ist kein allgemeiner Vorbehalt.',src:'EuGH, verbundene Rechtssachen C-715/17, C-718/17, C-719/17'}],
+ g:'Das Programm nennt keinen Weg und keinen Zeitplan, wie der Opt-out erreicht werden soll.'},
+
+{p:'w',t:'Migration',h:'„Remigration“ ist der Name für die Rückführungspolitik',
+ s:'Ausreisepflichtige abschieben, Schutz widerrufen, Straftäter zuerst.',
+ e:'Mit „Remigration“ meint das Programm einen Katalog von Maßnahmen: Menschen ohne Bleiberecht konsequent abschieben, Schutz beenden, wenn der Fluchtgrund wegfällt, und ausländische Straftäter bevorzugt zurückführen. Das Programm behauptet, das gehe mit geltendem Recht oder mit verfassungskonformen Änderungen.',
+ q:[{t:'Unser Maßnahmenkatalog zur Umkehr dieses migrationspolitischen Staatsversagens heißt Remigration und umfasst folgende Maßnahmen, die bereits heute der geltenden Rechtslage entsprechen oder sich jedenfalls mittels verfassungskonformer Gesetzesänderungen umsetzen lassen',p:'S. 101'}],
+ c:[{k:'ok',t:'Der Satz „geltende Rechtslage oder verfassungskonforme Gesetzesänderungen“ steht nur vor den fünf Maßnahmen dieses Katalogs auf S. 101. Opt-out, Reform der Genfer Flüchtlingskonvention und Umbau des Asylgrundrechts stehen in anderen Abschnitten (S. 102 und 103) und brauchen Rechtsänderungen. Man sollte beides nicht vermischen.',src:'Gegenprüfung des Wahlprogramm-Berichts'}],
+ g:'Nicht genannt: Kosten, Haftplätze, Zeitplan, Bereitschaft der Herkunftsländer zur Rücknahme.'},
+
+{p:'w',t:'Migration',h:'Staatsangehörigkeit wie vor 1990',
+ s:'Deutsch durch Geburt nur, wenn mindestens ein Elternteil deutsch ist.',
+ e:'Heute kann ein Kind in Deutschland unter Bedingungen deutsch werden, auch wenn die Eltern es nicht sind. Das soll wieder enden. Der Staat würde dann im Einzelfall entscheiden, ob er jemanden einbürgert.',
+ q:[{t:'zu dem Rechtszustand zurückkehren, wie er bis 1990 bestanden hat, also dem Erwerb der deutschen Staatsangehörigkeit durch Geburt als Kind zumindest eines deutschen Elternteils sowie als Ermessensentscheidung im Interesse des Gemeinwesens',p:'S. 110'}],
+ c:[{k:'open',t:'Der Bundestag kann das Staatsangehörigkeitsrecht mit einem normalen Gesetz ändern. Jemandem die deutsche Staatsangehörigkeit wieder wegzunehmen, ist nach Art. 16 des Grundgesetzes nur in engen Grenzen erlaubt. Ob das Programm bereits Eingebürgerte meint, sagt der Text nicht.'}],
+ g:'Offen: Gilt die Regel auch für Menschen, die schon eingebürgert sind?'},
+
+{p:'w',t:'Geld und Steuern',h:'Deutlich weniger Einkommensteuer',
+ s:'Der steuerfreie Betrag soll auf 15.000 Euro steigen.',
+ e:'Bis zu diesem Betrag zahlt man keine Einkommensteuer. Er heißt Grundfreibetrag. Die AfD will ihn deutlich anheben und mit den Preisen steigen lassen. Dazu kommen niedrigere Unternehmenssteuern und das Ende des Solidaritätszuschlags, einer Zusatzabgabe auf die Einkommensteuer.',
+ q:[{t:'Der einkommensteuerliche Grundfreibetrag soll auf 15.000 Euro erhöht werden, von der bisherigen Anlehnung an sozialhilferechtliche Regelungen wird Abstand genommen.',p:'S. 58'}],
+ c:[{k:'ok',t:'Das Programm nennt keine Gesamtkosten und keine Gegenfinanzierung. Das Institut der deutschen Wirtschaft Köln (IW) rechnet: Die Steuersenkungen im Programm kosten 181 Milliarden Euro im Jahr. Das sind knapp 20 Prozent der Steuereinnahmen. Das Deutsche Institut für Wirtschaftsforschung (DIW) kommt auf 181,2 Milliarden Euro, rechnet die Grundsteuer aber anders. Beide Zahlen zeigen deshalb nur grob, wie groß die Summe ist. Die 97 Milliarden Euro des Zentrums für Europäische Wirtschaftsforschung (ZEW) sind nicht vergleichbar, weil dort zum Beispiel Mehrwertsteuer und CO2-Preis fehlen. Die Zahlen sind Berechnungen Dritter, keine Angaben des Programms.',src:'IW Köln (18.02.2025), DIW (10.02.2025), ZEW'}],
+ g:'Nicht genannt: Steuersätze, Tarifstufen, Höhe des Zuschlags für Kommunen.'},
+
+{p:'w',t:'Geld und Steuern',h:'Schuldenbremse bleibt, ohne Ausnahme',
+ s:'Keine neuen Schulden, auch wenn gleichzeitig Steuern sinken.',
+ e:'Die Schuldenbremse im Grundgesetz begrenzt neue Staatsschulden. Die AfD will sie nicht lockern. Sie sagt, Deutschland habe kein Einnahmeproblem, sondern ein Ausgabenproblem.',
+ q:[{t:'Die AfD lehnt jedwede Aufweichung der Schuldenbremse entschieden ab.',p:'S. 54'}],
+ c:[{k:'open',t:'Gleichzeitig verspricht das Programm große Steuersenkungen und viele neue Ausgaben: höhere Renten, Betreuungsgehalt, 20.000 Euro je Neugeborenem, Bundeswehr, Zivilschutz. Eine Rechnung, wie das zusammen aufgeht, steht nicht im Programm.'}],
+ g:'Nicht genannt: Gesamtfinanzierung. Das Programm nennt nur einzelne Sparvorhaben, etwa die EU-Beiträge von knapp 30 Milliarden Euro (2023). Sie sollen „drastisch“ sinken.'},
+
+{p:'w',t:'Geld und Steuern',h:'Erbschaft- und Vermögensteuer abschaffen',
+ s:'Beide Steuern sollen ganz entfallen.',
+ e:'Die Vermögensteuer wird seit Jahren nicht erhoben. Die Erbschaftsteuer bringt dem Staat Geld, wenn Vermögen vererbt wird. Die AfD will beide streichen.',
+ q:[{t:'Die AfD will die derzeit zur Erhebung ausgesetzte Vermögensteuer sowie die Erbschaftssteuer abschaffen.',p:'S. 60'}],
+ c:[{k:'ok',t:'Das Programm nennt den Ertrag „nur marginal“. 2024 wurden laut Statistischem Bundesamt 8,5 Milliarden Euro Erbschaftsteuer festgesetzt, mit Schenkungsteuer zusammen 13,3 Milliarden Euro. Beides sind festgesetzte Beträge, nicht das Geld, das tatsächlich in die Kasse kam.',src:'Destatis, Pressemitteilung 320/2025'}],
+ g:'Nicht genannt: Ersatz für die entfallenden Einnahmen.'},
+
+{p:'w',t:'Geld und Steuern',h:'Raus aus dem Euro',
+ s:'Deutschland soll das Euro-System verlassen und eine eigene Währung bekommen.',
+ e:'Das Programm will die Euro-Währung verlassen. Deutschland bekäme eine eigene Währung, eventuell parallel zum Euro. Das Gold der Bundesbank soll nach Deutschland zurück.',
+ q:[{t:'Deutschland muss aus dem Euro-System austreten',p:'S. 61'}],
+ c:[{k:'open',t:'Das Programm gibt zu, dass die Umstellung Belastungen bringt. Es behauptet, sie seien kleiner als die dauerhaften Kosten des Euro. Eine Rechnung dazu fehlt. Eine ältere Studie (Bertelsmann Stiftung und Prognos, 2013) sieht bei einem Austritt ein geringeres Wachstum als bei einem Verbleib. Sie ist methodisch kritisiert worden und nur ein Hinweis, keine Prognose für dieses Programm.',src:'Bertelsmann Stiftung, Policy Brief 2013/01'}],
+ g:'Nicht genannt: Fahrplan, Kosten der Umstellung, Verhandlungsweg.'},
+
+{p:'w',t:'Energie und Klima',h:'Kein weiterer Ausbau der Windkraft',
+ s:'Windräder: Ausbaustopp. Atomkraft und Kohle: zurück oder länger.',
+ e:'Die AfD will keine neuen Windräder mehr. Kohlekraftwerke sollen länger laufen, Atomkraftwerke wieder in Betrieb gehen und neue gebaut werden. Erneuerbare sollen ohne Vorrang und ohne Förderung bestehen.',
+ q:[{t:'Verhinderung immer höherer Netzentgelte durch Windenergie-Ausbaustopp',p:'S. 13'}],
+ c:[{k:'warn',t:'Das Programm verspricht „Technologieoffenheit“ und schließt zugleich Wind, Agro-Photovoltaik, Wasserstoff und Batteriespeicher aus. Es lehnt Subventionen ab, will aber neue Kernkraftwerke staatlich finanzieren. Kosten dafür nennt es nicht.'}],
+ g:'Nicht genannt: Kosten für Atomkraft-Neubau, Kohle und die Reparatur der Nord-Stream-Leitungen.'},
+
+{p:'w',t:'Energie und Klima',h:'Menschlicher Einfluss auf das Klima „ungeklärt“, Austritt aus Paris',
+ s:'Keine Klimapolitik, Ausstieg aus dem Pariser Abkommen.',
+ e:'Das Programm sagt, es sei nicht klar, wie viel der Mensch zum Klimawandel beiträgt. Deshalb lehnt es jede Politik ab, die mit Klimaschutz begründet wird, und will aus dem Pariser Klimaabkommen aussteigen.',
+ q:[{t:'Die Frage nach dem Anteil des Menschen an diesem ist wissenschaftlich ungeklärt.',p:'S. 77'},{t:'Wir wollen zudem aus dem Pariser Klimaabkommen aussteigen.',p:'S. 79'}],
+ c:[{k:'open',t:'Die Aussage wurde nicht mit den Berichten des Weltklimarats (IPCC) verglichen. Das Bundesverfassungsgericht hat 2021 betont, dass Art. 20a des Grundgesetzes den Staat zum Klimaschutz verpflichtet. Eine Politik, die jede Klimamaßnahme ablehnt, steht dazu in Spannung. Die EU ist selbst Vertragspartei von Paris. Ein deutscher Alleingang wäre ohne EU-Austritt rechtlich offen.'}],
+ g:'Nicht genannt: was Art. 20a des Grundgesetzes für diese Politik bedeutet.'},
+
+{p:'w',t:'Europa und Außenpolitik',h:'Sanktionen gegen Russland sofort aufheben',
+ s:'Handel mit Russland wiederherstellen, Nord Stream reparieren.',
+ e:'Das Programm will die Wirtschaftssanktionen gegen Russland sofort beenden, die Gasleitungen Nord Stream wieder in Stand setzen und die Beziehungen zur Eurasischen Wirtschaftsunion ausbauen.',
+ q:[{t:'Zur Wiederherstellung des ungestörten Handels mit Russland gehören die sofortige Aufhebung der Wirtschaftssanktionen gegen Russland sowie die Instandsetzung der Nord Stream-Leitungen.',p:'S. 92'}],
+ c:[{k:'open',t:'Die Sanktionen beschließt die EU gemeinsam. Deutschland kann sie nicht allein aufheben. Eine Aussage zu Russlands Verantwortung für den Krieg in der Ukraine fehlt in diesem Abschnitt.'}],
+ g:'Fehlt: Haltung zu Russlands Rolle im Krieg gegen die Ukraine.'},
+
+{p:'w',t:'Europa und Außenpolitik',h:'Von der EU zu einem „Bund Europäischer Nationen“',
+ s:'Weniger EU: nur Markt, Grenzschutz und gemeinsame Kultur.',
+ e:'Die AfD will die EU zu einem lockeren Bund von Nationalstaaten umbauen. Er soll nur wenige Aufgaben haben, vor allem den gemeinsamen Markt. Deutschland soll zu Beginn nicht mehr „Zahlmeister“ sein.',
+ q:[{t:'Daher streben wir einen „Bund europäischer Nationen“ an, eine neu zu gründende europäische Wirtschafts- und Interessengemeinschaft, in der die Souveränität der Mitgliedstaaten gewahrt ist',p:'S. 140'}],
+ c:[{k:'open',t:'Ein Umbau der EU braucht eine Vertragsänderung, der alle Mitgliedstaaten zustimmen, oder einen Austritt. Das Programm fordert keinen EU-Austritt wörtlich. Das IW Köln beziffert die Kosten eines EU-Austritts auf etwa 690 Milliarden Euro in fünf Jahren. Ob diese Zahl auf das Programm passt, ist offen.',src:'IW Köln 2024, nicht im Original geprüft'}],
+ g:'Nicht genannt: Zeitplan und Verhandlungsstrategie.'},
+
+{p:'w',t:'Europa und Außenpolitik',h:'Wehrpflicht kommt zurück',
+ s:'Nur für deutsche Staatsbürger, mit Ersatzdienst.',
+ e:'Alle jungen Menschen sollen wieder zur Bundeswehr oder in einen Ersatzdienst. Dienst in den Streitkräften soll deutschen Staatsbürgern vorbehalten bleiben.',
+ q:[{t:'Daher wollen wir die Wehrpflicht wieder einsetzen.',p:'S. 88'}],
+ c:[{k:'open',t:'Das Programm sagt, die Bundeswehr solle „finanziell gut ausgestattet“ sein, nennt aber keinen Betrag. Die genaue Ausgestaltung der Wehrpflicht steht nicht im Text.'}],
+ g:'Nicht genannt: Kosten, Alter, Umgang mit Frauen.'},
+
+{p:'w',t:'Familie und Soziales',h:'Renten deutlich erhöhen',
+ s:'Ziel: so viel Rente wie im westeuropäischen Durchschnitt.',
+ e:'Die Renten sollen steigen, in Schritten bis auf das Niveau westeuropäischer Länder. Das Programm nennt dafür „gut 70 Prozent“ des letzten Nettoeinkommens.',
+ q:[{t:'Unser ferneres Ziel ist es, in mehreren Schritten das durchschnittliche Rentenniveau der westeuropäischen Länder zu erreichen',p:'S. 17'}],
+ c:[{k:'bad',t:'Das Programm beruft sich auf Eurostat für „53 Prozent“ in Deutschland und „gut 70 Prozent“ im Westeuropa-Schnitt. Das steht so bei Eurostat nicht. Dort steht Deutschland bei 49 Prozent, Österreich bei 56 Prozent und der EU-Schnitt bei 59 bis 60 Prozent. Die 53 Prozent passen eher zu einer anderen Zahl der OECD (Organisation der Industrieländer). Diese Zahl konnten wir nicht abrufen.',src:'Eurostat, Datensatz ilc_pnp3 (Abruf 12.12.2026)'},{k:'open',t:'Die Einnahmen sinken durch die Steuersenkungen, die Ausgaben steigen. Eine Gegenfinanzierung fehlt.'}],
+ g:'Nicht genannt: Beitragssatz, Zeitplan, Gesamtkosten.'},
+
+{p:'w',t:'Familie und Soziales',h:'20.000 Euro für jedes Neugeborene und ein Betreuungsgehalt',
+ s:'Geld für Eltern, die Kinder bekommen und zu Hause betreuen.',
+ e:'Eltern sollen für jedes neugeborene Kind 20.000 Euro bekommen, als Prämie oder als Gutschrift auf Rentenbeiträge. Dazu kommt ein Betreuungsgehalt bis zum dritten Geburtstag. Es soll etwa so hoch sein wie der bisherige Nettolohn.',
+ q:[{t:'eine Willkommensprämie von 20.000 € für neugeborene Babys, sofern bereits Rentenbeiträge in derselben Höhe eingezahlt worden sind',p:'S. 20'},{t:'Das Betreuungsgehalt für Eltern bzw. Großeltern soll etwa dem durchschnittlichen Nettolohn vor Geburt des ersten Kindes entsprechen.',p:'S. 148'}],
+ c:[{k:'ok',t:'Die Voraussetzungen sind an beiden Stellen (S. 20 und S. 147) gleich: Es geht um Rentenbeiträge in derselben Höhe, die Leistung wird aus Steuermitteln bezahlt. Die Worte „Prämie“ und „Rückzahlung“ meinen dasselbe Geld. Offen bleibt, wer genau sie bekommt.',src:'Gegenprüfung, Programmtext S. 20 und S. 147'},{k:'open',t:'Die Gesamtkosten nennt das Programm nicht.'}],
+ g:'Nicht genannt: Kosten und der genaue Empfängerkreis.'},
+
+{p:'w',t:'Recht und Demokratie',h:'Strafmündigkeit ab 12 Jahren',
+ s:'Schon Zwölfjährige sollen strafrechtlich verantwortlich sein.',
+ e:'Heute sind Kinder unter 14 Jahren nicht strafmündig. Die AfD will die Grenze auf 12 Jahre senken.',
+ q:[{t:'Herabsetzung der Strafmündigkeit auf 12 Jahre',p:'S. 118'}],
+ c:[{k:'ok',t:'Der UN-Kinderrechtsausschuss empfiehlt ein Mindestalter von 14 Jahren und rät ausdrücklich davon ab, es zu senken. Die Empfehlung ist nicht verbindlich.',src:'UN-Kinderrechtsausschuss, General Comment Nr. 24, Ziff. 22'}],
+ g:''},
+
+{p:'w',t:'Recht und Demokratie',h:'Volksentscheide wie in der Schweiz',
+ s:'Das Volk soll auch über Verfassungsänderungen abstimmen.',
+ e:'Die Bürger sollen auf Bundesebene über Gesetze abstimmen dürfen. Ohne Zustimmung des Volkes soll das Grundgesetz nicht mehr geändert werden können.',
+ q:[{t:'Wir fordern Volksentscheide nach Schweizer Vorbild auch für Deutschland.',p:'S. 130'}],
+ c:[{k:'ok',t:'Auf Bundesebene sind Volksentscheide im Grundgesetz nur für Sonderfälle vorgesehen. Sie einzuführen braucht eine Grundgesetzänderung mit Zweidrittelmehrheit. Eine Grenze bleibt Art. 79 Abs. 3 (Menschenwürde, Demokratie, Rechtsstaat). Das Programm nennt diese Grenze selbst.',src:'Art. 79 GG'}],
+ g:'Nicht genannt: wie Minderheiten bei Abstimmungen geschützt werden.'},
+
+{p:'w',t:'Religion',h:'Bau von Minaretten und Muezzinruf untersagen',
+ s:'Das Wahlprogramm geht hier weiter als das von 2016.',
+ e:'Das Programm will den Bau von Minaretten und den Gebetsruf per Verbot untersagen. Dazu kommen Verbote für Burka und Niqab sowie ein Kopftuchverbot in öffentlichen Einrichtungen, vor allem Schulen. Zugleich bekennt es sich zur Religionsfreiheit.',
+ q:[{t:'Der Bau von Minaretten und der Muezzinruf sind zu untersagen.',p:'S. 124'}],
+ c:[{k:'ok',t:'Ein Verbot von Minaretten greift in die Religionsfreiheit ein (Art. 4 Grundgesetz). Der Staat darf sie nicht einfach per Gesetz einschränken. Das geht nur, wenn andere Rechte aus der Verfassung es verlangen. Ob ein Verbot vor Gericht hält, ist offen. Unser KI-Prüfer hält es für sehr zweifelhaft.',src:'Art. 4 GG'},{k:'ok',t:'Vergleich mit 2016: Das Grundsatzprogramm schreibt nur, die AfD „lehnt ab“. Das Wahlprogramm fordert ein Verbot. Beide Formulierungen stehen wörtlich in den PDFs.'}],
+ g:''},
+
+/* ============ GRUNDSATZPROGRAMM 2016 ============ */
+{p:'g',t:'Recht und Demokratie',h:'Volksabstimmungen nach Schweizer Vorbild',
+ s:'Das Volk soll über Gesetze entscheiden können, auch über Geld.',
+ e:'Die AfD will, dass die Bürger über Gesetze des Parlaments abstimmen und selbst Gesetze vorschlagen können. Für die Partei ist das nicht verhandelbar, auch nicht in einer Koalition.',
+ q:[{t:'Abstimmungsfragen finanzieller Natur sind ausdrücklich erlaubt.',p:'S. 9'}],
+ c:[{k:'ok',t:'Im Grundgesetz sind Volksentscheide auf Bundesebene nur für Sonderfälle vorgesehen. Sie einzuführen braucht eine Zweidrittelmehrheit. Die Grenze Art. 79 Abs. 3 (Menschenwürde, Demokratie, Rechtsstaat) bleibt.',src:'Art. 79 GG'}],
+ g:'Nicht genannt: wie Grundrechte von Minderheiten bei Abstimmungen geschützt werden.'},
+
+{p:'g',t:'Recht und Demokratie',h:'Staatsanwälte sollen keine Weisungen mehr bekommen',
+ s:'Ein EU-Urteil von 2019 spricht für diese Forderung.',
+ e:'Heute können Justizminister Staatsanwälten Weisungen geben. Die AfD will, dass Staatsanwälte unabhängig arbeiten, und Richter sollen weniger von Parteien abhängen.',
+ q:[{t:'Weisungsfreie Staatsanwälte, unabhängige Richter und parteiferne Rechnungshöfe',p:'S. 25'}],
+ c:[{k:'ok',t:'Der Europäische Gerichtshof hat 2019 entschieden, dass deutsche Staatsanwaltschaften wegen des Weisungsrechts keinen Europäischen Haftbefehl ausstellen dürfen. Das stützt die Forderung eher.',src:'EuGH, Urteile C-508/18 und C-82/19 PPU'}],
+ g:''},
+
+{p:'g',t:'Geld und Steuern',h:'Das „Experiment Euro“ beenden',
+ s:'Euro geordnet beenden oder Volksabstimmung über den Verbleib.',
+ e:'Das Programm will den Euro beenden. Wenn der Bundestag nicht mitmacht, soll das Volk über den Verbleib abstimmen. Dazu will es die Rettungsschirme für Euroländer abwickeln.',
+ q:[{t:'Wir fordern, das Experiment EURO geordnet zu beenden.',p:'S. 18'}],
+ c:[{k:'open',t:'Das Programm behauptet, die Euro-Rettung verletze die EU-Verträge (Art. 123 und 125). Das wurde nicht geprüft. Zu den Kosten eines Austritts ist die ältere Bertelsmann/Prognos-Studie (2013) bekannt. Sie ist methodisch kritisiert worden.',src:'Bertelsmann Stiftung, Policy Brief 2013/01'}],
+ g:'Nicht genannt: Kosten des Austritts.'},
+
+{p:'g',t:'Geld und Steuern',h:'Steuern und Abgaben streichen',
+ s:'Erbschaftsteuer, Stromsteuer und Rundfunkbeitrag sollen wegfallen.',
+ e:'Das Programm will mehrere Steuern und Abgaben ganz abschaffen. Wie die Einnahmen ersetzt werden, steht nicht im Programm.',
+ q:[{t:'Die AfD will die derzeit zur Erhebung ausgesetzte Vermögensteuer und die Erbschaftsteuer abschaffen.',p:'S. 75'}],
+ c:[{k:'ok',t:'Erbschaftsteuer 2024: 8,5 Milliarden Euro, mit Schenkungsteuer 13,3 Milliarden Euro (festgesetzt). Stromsteuer 2024: rund 5,8 Milliarden Euro. Rundfunkbeitrag 2024: rund 8,74 Milliarden Euro.',src:'Destatis (Erbschaft und Stromsteuer), Beitragsservice (Rundfunk)'}],
+ g:'Nicht genannt: Ersatz für diese Einnahmen.'},
+
+{p:'g',t:'Migration',h:'Asylanträge nur in Zentren im Ausland',
+ s:'Schutzzentren in der Herkunftsregion statt Anträge in Deutschland.',
+ e:'Wer Asyl will, soll nicht mehr nach Deutschland kommen, sondern in Zentren in der Herkunftsregion, zum Beispiel in Nordafrika. Die Genfer Flüchtlingskonvention soll angepasst werden.',
+ q:[{t:'In der Herkunftsregion von Flüchtlingsbewegungen, wie z.B. Nordafrika, werden Schutz- und Asylzentren in sicheren Staaten eingerichtet.',p:'S. 59'}],
+ c:[{k:'open',t:'Die Genfer Flüchtlingskonvention kann Deutschland nicht allein ändern. Das Programm nennt keinen Weg dafür. Einordnung des Lese-Agenten: rechtlich hohes Risiko, noch ohne Quellenabgleich im Wortlaut.'}],
+ g:'Nicht genannt: Zahl der Zentren, Staaten und Kosten.'},
+
+{p:'g',t:'Migration',h:'Kein Doppelpass, strengere Einbürgerung',
+ s:'Abstammungsprinzip wie vor 2000, Verlust der Staatsbürgerschaft „forcieren“.',
+ e:'Doppelte Staatsangehörigkeit soll es grundsätzlich nicht geben. Der Anspruch auf Einbürgerung soll entfallen. Bei bestimmten Straftaten soll der Verlust der Staatsbürgerschaft „im Rahmen geltenden Rechts“ stärker genutzt werden.',
+ q:[{t:'Die AfD lehnt den „Doppelpass“ ...',p:'S. 65'}],
+ c:[{k:'ok',t:'Art. 16 Abs. 1 Grundgesetz verbietet die Entziehung der Staatsangehörigkeit. Ein Verlust gegen den Willen ist nur zulässig, wenn der Mensch nicht staatenlos wird. Die Reichweite von „forcieren“ im Programm bleibt offen.',src:'Art. 16 GG'}],
+ g:''},
+
+{p:'g',t:'Energie und Klima',h:'CO2 sei „kein Schadstoff“, Klimapolitik beenden',
+ s:'Die Temperatur steige seit den 1990ern nicht mehr, sagt das Programm.',
+ e:'Das Programm lehnt Klimaschutzpolitik ab. Es nennt CO2 keinen Schadstoff und behauptet, die Mitteltemperatur steige seit Ende der 1990er Jahre nicht mehr.',
+ q:[{t:'Kohlendioxid (CO2) ist kein Schadstoff, sondern ein unverzichtbarer Bestandteil allen Lebens.',p:'S. 79'}],
+ c:[{k:'bad',t:'Die Aussage zur Temperatur war schon beim Beschluss 2016 widerlegt. Die Weltorganisation für Meteorologie bestätigte im Januar 2016, dass 2015 das wärmste Jahr der Messreihe war. 2024 lag die Temperatur rund 1,55 Grad über dem vorindustriellen Niveau.',src:'WMO 2016 und WMO 10.01.2025'}],
+ g:''},
+
+{p:'g',t:'Energie und Klima',h:'Erneuerbare-Energien-Gesetz ersatzlos abschaffen',
+ s:'Das Programm sagt, der Strompreis habe sich verdoppelt.',
+ e:'Das EEG fördert Wind-, Solar- und andere Anlagen. Die AfD will es ganz abschaffen. Auch bestehende Zusagen sollen nicht tabu sein.',
+ q:[{t:'Die AfD tritt daher dafür ein, das EEG ersatzlos abzuschaffen.',p:'S. 81'}],
+ c:[{k:'bad',t:'„Strompreis verdoppelt“ stimmt für Haushalte nicht. Von 2007 bis 2015 stieg er von 20,08 auf 29,11 Cent pro Kilowattstunde, also um rund 45 Prozent. Das sind acht Jahre, nicht zehn. Die Zahlen stammen aus einem Papier des Verbands kommunaler Unternehmen, das sich auf die Bundesnetzagentur beruft.',src:'VKU nach BNetzA-Monitoringbericht 2015'},{k:'ok',t:'Widerspruch im Programm: S. 27 lehnt rückwirkende Gesetze ab. S. 81 stellt bestehende Förderzusagen infrage.'}],
+ g:''},
+
+{p:'g',t:'Religion',h:'„Der Islam gehört nicht zu Deutschland“',
+ s:'Und: Minarett und Muezzinruf lehnt das Programm ab.',
+ e:'Das Programm sieht in der wachsenden Zahl der Muslime eine große Gefahr. Zugleich bekennt es sich zur Glaubensfreiheit und sagt, viele Muslime seien rechtstreu. Kopftuch im öffentlichen Dienst und in Schulen soll es nicht geben.',
+ q:[{t:'Der Islam gehört nicht zu Deutschland.',p:'S. 49'},{t:'Das Minarett lehnt die AfD als islamisches Herrschaftssymbol ebenso ab wie den Muezzinruf',p:'S. 50'}],
+ c:[{k:'warn',t:'Spannung im Text: S. 48 bekennt sich „uneingeschränkt“ zur Glaubensfreiheit, S. 49 und 50 widersprechen dem. Ein Verbot fordert das Programm bei Minarett und Muezzin nicht, es „lehnt ab“.'},{k:'bad',t:'Das Programm sagt, ein Burka-Verbot sei „nach einem Urteil des EuGH“ rechtmäßig. Das Urteil ist vom Europäischen Gerichtshof für Menschenrechte (2014, Frankreich), nicht vom EuGH.',src:'EGMR, S.A.S. gegen Frankreich, 01.07.2014'},{k:'bad',t:'Das Programm sagt, islamische Organisationen erfüllten die Voraussetzungen für den Körperschaftsstatus nicht. Die Ahmadiyya-Gemeinde bekam ihn schon 2013 in Hessen und 2014 in Hamburg.',src:'Mediendienst Integration'}],
+ g:''},
+
+{p:'g',t:'Familie und Soziales',h:'Die traditionelle Familie als Leitbild',
+ s:'Das Programm sagt, Deutschland habe die niedrigste Geburtenrate Europas.',
+ e:'Das Programm stellt Vater, Mutter und Kinder als Leitbild heraus. Es will mehr Kinder „statt Masseneinwanderung“. Dazu kommen Förderung für Familien und Rente nach Kinderzahl.',
+ q:[{t:'Deutschland bekennt sich zur traditionellen Familie als Leitbild.',p:'S. 41'}],
+ c:[{k:'bad',t:'„Niedrigste Geburtenrate Europas“ (S. 37) stimmt nicht. 2015 lag Deutschland bei 1,50 Kindern je Frau. Der EU-Durchschnitt war 1,58, Portugal hatte 1,31, Polen und Zypern je 1,32.',src:'Destatis, Pressemitteilung 159/2017'},{k:'warn',t:'Die Aussage „mehr als 1,8 Kinder bei Migrantinnen“ (S. 42) passt zu den Zahlen für ausländische Frauen: 1,86 (2014) und 1,95 (2015). Destatis misst aber die Staatsangehörigkeit, nicht den Migrationshintergrund.',src:'Destatis, Pressemitteilung 373/2016'}],
+ g:''},
+
+{p:'g',t:'Europa und Außenpolitik',h:'Alliierte Truppen und Atomwaffen sollen abziehen',
+ s:'Außerdem: Wehrpflicht für Männer und keine europäische Armee.',
+ e:'Das Programm will, dass alle fremden Truppen und besonders ihre Atomwaffen Deutschland verlassen. Männer von 18 bis 25 sollen wieder zum Dienst oder Ersatzdienst. Die NATO soll ein reines Verteidigungsbündnis sein.',
+ q:[{t:'Die AfD setzt sich für den Abzug aller auf deutschem Boden stationierten alliierten Truppen und insbesondere ihrer Atomwaffen ein.',p:'S. 31'}],
+ c:[{k:'open',t:'Die Rechtsgrundlagen (zum Beispiel das NATO-Truppenstatut) wurden nicht nachgeprüft. Die Aussage, Deutschland sei drittgrößter Beitragszahler der UN (S. 30), wurde ebenfalls nicht auf ihren Zahlenkern geprüft.'}],
+ g:'Nicht genannt: Kosten für eine voll einsatzfähige Bundeswehr, nur ein „höherer Anteil“ am Haushalt.'},
+
+{p:'g',t:'Recht und Demokratie',h:'Strafmündigkeit auf zwölf Jahre senken',
+ s:'Außerdem Erwachsenenstrafrecht für alle Volljährigen.',
+ e:'Das Programm will, dass schon Zwölfjährige strafrechtlich belangt werden können, und das Erwachsenenstrafrecht ab 18 ohne Ausnahme.',
+ q:[{t:'und das Strafmündigkeitsalter auf zwölf Jahre zu senken.',p:'S. 25'}],
+ c:[{k:'ok',t:'Der UN-Kinderrechtsausschuss empfiehlt ein Mindestalter von 14 Jahren und rät ausdrücklich davon ab, es zu senken. Die Empfehlung ist nicht verbindlich.',src:'UN-Kinderrechtsausschuss, General Comment Nr. 24, Ziff. 22'}],
+ g:''}
+];
+
+const state={p:'w',t:'Alle',open:new Set()};
+const $=s=>document.querySelector(s);
+
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+
+function pill(k){return `<span class="pill s-${k}">${ICON[k]}${LABEL[k]}</span>`}
+
+function worst(c){const order=['bad','warn','open','ok'];for(const k of order){if(c.c.some(x=>x.k===k))return k}return 'open'}
+
+function renderChips(){
+  const topics=['Alle',...TOPICS.filter(t=>CARDS.some(c=>c.p===state.p&&c.t===t))];
+  $('#chips').innerHTML=topics.map(t=>`<button type="button" data-t="${t}" aria-pressed="${t===state.t}">${t}</button>`).join('');
+}
+
+function renderList(){
+  const cards=CARDS.map((c,i)=>({c,i})).filter(({c})=>c.p===state.p&&(state.t==='Alle'||c.t===state.t));
+  $('#count').textContent=cards.length+(cards.length===1?' Karte':' Karten');
+  $('#list').innerHTML=cards.map(({c,i})=>{
+    const open=state.open.has(i);
+    const checks=c.c.map(x=>`<div class="chk">${pill(x.k)}<div>${esc(x.t)}${x.src?`<div class="src">Quelle: ${esc(x.src)}</div>`:''}</div></div>`).join('');
+    const quotes=c.q.map(x=>`<blockquote>„${esc(x.t)}“<cite>${PROGS[c.p].name}, ${x.p}</cite></blockquote>`).join('');
+    return `<article class="card" data-open="${open}" id="card-${i}">
+      <button type="button" aria-expanded="${open}" aria-controls="body-${i}" data-i="${i}">
+        <div class="row"><div>
+          <div class="topic">${c.t}</div>
+          <div class="title">${esc(c.h)}</div>
+          <div class="sum">${esc(c.s)}</div>
+        </div><div style="display:flex;gap:8px;align-items:center">${pill(worst(c))}<svg class="chev" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 7l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></div></div>
+      </button>
+      <div class="body" id="body-${i}" role="region">
+        <h3>Was heißt das?</h3><p>${esc(c.e)}</p>
+        <h3>Im Programm</h3>${quotes}
+        <h3>Prüfung</h3>${checks}
+        ${c.g?`<h3>Das fehlt</h3><div class="gap">${esc(c.g)}</div>`:''}
+      </div></article>`;
+  }).join('');
+}
+
+function renderAll(){
+  $('#status').innerHTML=PROGS[state.p].status;
+  $('#meta').textContent=PROGS[state.p].meta;
+  renderChips();renderList();
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.prog===state.p));
+}
+
+document.addEventListener('click',e=>{
+  const sb=e.target.closest('.seg button');
+  if(sb){state.p=sb.dataset.prog;state.t='Alle';renderAll();return}
+  const cb=e.target.closest('.chips button');
+  if(cb){state.t=cb.dataset.t;renderChips();renderList();return}
+  const hb=e.target.closest('.card>button');
+  if(hb){const i=+hb.dataset.i;state.open.has(i)?state.open.delete(i):state.open.add(i);
+    const card=hb.parentElement;const o=state.open.has(i);card.dataset.open=o;hb.setAttribute('aria-expanded',o)}
+});
+renderAll();
+</script>
+</body>
+</html>

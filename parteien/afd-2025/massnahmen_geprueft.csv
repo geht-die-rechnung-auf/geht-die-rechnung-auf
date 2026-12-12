@@ -1,0 +1,41 @@
+id,posten,bereich,guenstig,mittel,unguenstig,anlauf_jahre,grund,art,thema,rolle,aufschlag_je_jahr,aufschlag_bis
+S01,Solidaritätszuschlag abschaffen,Steuerpaket DIW,-12.5,-12.5,-12.5,2.0,unverändert,steuer,Steuern,,0.0,0
+S02,Grundfreibetrag 15.000 Euro,Steuerpaket DIW,-17.0,-18.0,-19.0,2.0,"Grundlinie enthält Grundfreibetrag 12.900 Euro ab 2028 (Drs. 21/8235, 21/9010)",steuer,Steuern,,0.0,0
+S03,Tarif an die Inflation binden (Wirkung eines Jahres),Steuerpaket DIW,0.0,0.0,0.0,2.0,Üblicher Ausgleich käme auch ohne Programm. Die Grundlinie enthält ihn 2029 und 2030 nicht und ist deshalb etwas zu günstig,steuer,Steuern,,0.0,0
+S04,Familiensplitting ohne Obergrenze,Steuerpaket DIW,-21.021,-21.021,-21.021,2.0,unverändert,steuer,Steuern,,0.0,0
+S05,"Unternehmensteuern senken (DIW: Körperschaftsteuer, Gesamtsatz 24 %)",Steuerpaket DIW,0.0,-1.3,-3.4,4.0,"Prüfung Fund 1, Wert ab 2032, vorher Verlauf",steuer,Steuern,,4.06,2032
+S06,"Sparerpauschbetrag, Teil 1.000 auf 2.000 Euro",Steuerpaket DIW,-1.5,-1.5,-1.5,2.0,unverändert,steuer,Steuern,,0.0,0
+S07,Steuerrecht vereinfachen,Steuerpaket DIW,0.0,-10.0,-10.0,2.0,unverändert,steuer,Steuern,,0.0,0
+S08,Grunderwerbsteuer für Selbstnutzer abschaffen,Steuerpaket DIW,-6.5,-6.5,-6.5,2.0,unverändert,steuer,Steuern,,0.0,0
+S09,Grundsteuer abschaffen,Steuerpaket DIW,-16.196,-16.196,-16.196,2.0,unverändert,steuer,Steuern,,0.0,0
+S10,Kommunaler Zuschlag auf Einkommen- und Körperschaftsteuer als Ersatz,Steuerpaket DIW,16.196,16.196,16.196,2.0,unverändert,steuer,Steuern,,0.0,0
+S11,Erbschaft- und Schenkungsteuer abschaffen,Steuerpaket DIW,-10.1,-12.2,-15.4,2.0,Höheres Aufkommen 2026,steuer,Steuern,,0.0,0
+S12,Rundfunkbeitrag abschaffen (Einnahmeseite),Steuerpaket DIW,-8.72,-9.0,-9.0,2.0,unverändert,steuer,Steuern,,0.0,0
+S13,Umsatzsteuer Gastronomie 7 %,Steuerpaket DIW,0.0,-1.8,-2.5,1.0,Speisen 7 % sind Gesetz,steuer,Steuern,,0.0,0
+S14,CO2-Bepreisung beenden (EU und national),Steuerpaket DIW,-21.4,-23.4,-25.2,2.0,Finanzplan statt 2025,steuer,Steuern,,0.0,0
+S15,Energie- und Stromsteuer auf EU-Minimum,Steuerpaket DIW,-20.469,-20.469,-20.469,2.0,unverändert,steuer,Steuern,,0.0,0
+S16,Willkommensprämie 20.000 Euro je Kind,Steuerpaket DIW,-10.233,-12.6,-13.086,2.0,unverändert,ausgabe,Familie,geburt,0.0,0
+T01,Freibetrag 12.000 Euro für Rentner,Steuern außerhalb DIW,0.0,-1.0,-28.0,1.0,Aktivrente ist Gesetz,steuer,Steuern,,0.0,0
+T02,"Sparerpauschbetrag, Teil 2.000 auf 6.672 Euro",Steuern außerhalb DIW,-2.037,-3.874,-7.01,1.0,unverändert,steuer,Steuern,,0.0,0
+T03,Umsatzsteuer 7 % für Kinderbedarf,Steuern außerhalb DIW,-0.127,-0.657,-1.314,1.0,unverändert,steuer,Steuern,,0.0,0
+T04,Luftverkehrsteuer abschaffen,Steuern außerhalb DIW,-1.75,-1.75,-1.75,1.0,Steuer wurde 2026 schon gesenkt,steuer,Steuern,,0.0,0
+R01,Rentenniveau gut 70 % des letzten Nettoeinkommens,Rente,-60.0,-105.0,-150.0,15.0,"Prüfung Fund 2, Rentenniveau sinkt nach 2031",ausgabe,Rente,rente,0.0,0
+R02,Abschlagsfreie Rente nach 45 Beitragsjahren ohne Altersgrenze,Rente,-5.7,-13.0,-25.0,15.0,Wechselwirkung mit R01,ausgabe,Rente,rente,0.0,0
+R06,Junior-Spardepot 100 Euro im Monat bis 18,Rente,-10.0,-11.1,-11.5,18.0,Frühstart-Rente abgezogen,ausgabe,Rente,,0.0,0
+F01,Betreuungsgehalt bis zum 3. Geburtstag,Familie,-8.0,-20.0,-55.0,3.0,Prüfung Fund 5,ausgabe,Familie,geburt,0.0,0
+F04,Wohngeld ausweiten statt sozialer Wohnungsbau,Familie und Wohnen,0.782,0.0,-2.962,3.0,unverändert,ausgabe,Familie und Wohnen,,0.0,0
+A01,"Arbeitslosengeld erst nach 3 Jahren, 6 Monate",Arbeit,4.632,1.985,0.265,40.0,unverändert,ausgabe,Arbeit,,0.0,0
+W01,Wehrpflicht mit Ersatzdienst,Verteidigung,-1.416,-8.024,-14.027,5.0,unverändert,ausgabe,Verteidigung,,0.0,0
+K01,Förderung erneuerbarer Energien (EEG) für Neuanlagen beenden,Klima und Energie,16.5,7.114,3.486,20.0,unverändert,ausgabe,Klima und Energie,,0.0,0
+K02,Klimaförderung im Klima- und Transformationsfonds beenden,Klima und Energie,31.0,24.0,15.0,3.0,"Gegenprüfung 12.12.2026, auf die Wirtschaft von 2025 umgerechnet",ausgabe,Klima und Energie,,0.0,0
+E01,EU-Beitrag drastisch senken,EU und Entwicklung,30.0,12.0,3.7,4.0,Prüfung Fund 6,ausgabe,EU und Entwicklung,,0.0,0
+D01,Entwicklungsausgaben deutlich senken,EU und Entwicklung,7.0,4.0,1.3,3.0,EU-Anteil und Kredite abgezogen,ausgabe,EU und Entwicklung,,0.0,0
+N01,Wegfallende Ausgaben der Rundfunkanstalten bei kleinem Grundfunk,Staat und Medien,8.72,7.987,4.5,4.0,unverändert,ausgabe,Staat und Medien,,0.0,0
+N02,Parteinahe Stiftungen nicht mehr fördern,Staat und Medien,0.659,0.659,0.659,2.0,unverändert,ausgabe,Staat und Medien,,0.0,0
+ASY1,Ausreisepflichtige verlassen das Land,Zuwanderung,2.5,0.95,0.1,4.0,Prüfung Abschnitt 6,ausgabe,Zuwanderung,,0.0,0
+ASY2,Keine neuen Asylverfahren im Inland,Zuwanderung,6.0,3.5,0.5,4.0,Künftige Anträge ergänzt,ausgabe,Zuwanderung,,0.0,0
+ASY3,Schutzstatus syrischer Staatsangehöriger widerrufen,Zuwanderung,3.5,1.25,-0.4,5.0,Prüfung Abschnitt 6,ausgabe,Zuwanderung,,0.0,0
+BG1,"Bürgergeld für Ausländer erst nach 10 Arbeitsjahren, höchstens 1 Jahr (ohne Ukraine)",Bürgergeld,8.2,4.1,-0.3,2.0,Prüfung Abschnitt 6,ausgabe,Bürgergeld,,0.0,0
+BG2,Geflüchtete aus der Ukraine wie Asylbewerber stellen,Bürgergeld,0.9,0.3,-0.3,2.0,Prüfung Abschnitt 6,ausgabe,Bürgergeld,,0.0,0
+T05,Tarifeckwerte mit dem Grundfreibetrag verschieben,Steuern außerhalb DIW,-9.5,-19.0,-24.0,2.0,"Gegenprüfung 12.12.2026, zwei eigene Tarifrechnungen, siehe recherche/tarif_verschiebung.py",steuer,Steuern,,0.0,0
+K03,Höhere Förderung alter Ökostromanlagen ohne CO2-Preis,Klima und Energie,-2.0,-4.0,-7.0,2.0,"Prüfung Fund 4, reine Annahme",ausgabe,Klima und Energie,,0.0,0

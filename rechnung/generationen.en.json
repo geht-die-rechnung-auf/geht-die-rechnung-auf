@@ -1,0 +1,278 @@
+[
+ [
+  "<html lang=\"de\">",
+  "<html lang=\"en\">"
+ ],
+ [
+  "AfD-Programm: Rechnung bis 2070</title>",
+  "AfD programme: calculation up to 2070</title>"
+ ],
+ [
+  "Langfristrechnung für Deutschland bis 2070 zum AfD-Wahlprogramm 2025: Alterung, Rentenniveau von 70 Prozent, Staatsbilanz eines Kindes, nötiger Geburtenanstieg und Zuwanderung je nach Beteiligung am Arbeitsmarkt. Einfache Sprache, Diagramme, Spannen und Quellen. Zweiter Teil der Staatsrechnung.",
+  "Long-term calculation for Germany up to 2070 for the AfD 2025 election programme: ageing, a pension of 70% of final take-home pay, the public balance of one child, the rise in births that would be needed, and immigration depending on how many people work. Plain language, charts, ranges and sources. Second part of our calculation for public finances."
+ ],
+ [
+  "Ein Kind kostet den Staat zuerst. Nach rund 40 Jahren ist das ausgeglichen.",
+  "A child costs the state money at first. After about 40 years it evens out."
+ ],
+ [
+  "Das Programm der Alternative für Deutschland (AfD) setzt auf höhere Renten, mehr Geburten und weniger Zuwanderung. Diese Seite zeigt, was das bis 2070 für den Staat bedeutet. Die Kosten der ersten Jahre stehen in der <a href=\"staatsrechnung.html\">Rechnung bis 2036</a>.",
+  "The programme of the Alternative für Deutschland (AfD, Alternative for Germany) relies on higher pensions, more births and less immigration. This page shows what that means for the state up to 2070. The costs up to 2036 are in the <a href=\"staatsrechnung.html\">calculation up to 2036</a>."
+ ],
+ [
+  "aria-label=\"Aufsummierte Staatsbilanz eines Durchschnittskindes über das Leben. Die Werte stehen im Text darunter.\"",
+  "aria-label=\"Running total of the public balance of an average child over a lifetime. The figures are in the text below.\""
+ ],
+ [
+  "Was ein Durchschnittskind den Staat kostet und bringt, über das Leben aufsummiert. Euro in Preisen von 2025. Durchgezogen: nur Zahlungen, die sich dem Kind zuordnen lassen. Gestrichelt: zusätzlich ein Anteil an Straßen, Polizei und Verwaltung. Quelle: ",
+  "What an average child costs the state and brings in, added up over a lifetime. Euros in 2025 prices. Solid line: only payments that can be linked to the child. Dashed line: also a share of roads, police and administration. Source: "
+ ],
+ [
+  "Institut der deutschen Wirtschaft (IW), Report 43/2026</a>, ein arbeitgebernahes Institut. Die Verteilung auf die einzelnen Jahre ist eine Annahme.",
+  "German Economic Institute (IW), Report 43/2026</a>, an institute close to employers. How the amounts are spread over the single years is an assumption."
+ ],
+ [
+  "Bis 2070 holt der Staat die Kosten der Familienförderung in keinem gerechneten Fall wieder herein",
+  "Up to 2070, the state does not get back the cost of family support in any calculated case"
+ ],
+ [
+  "Das Betreuungsgehalt (Geld für Eltern, die ihr Kind unter 3 selbst betreuen) und 20.000 Euro je Geburt kosten in der mittleren Rechnung rund <b id=\"ko\"></b> Mrd. Euro im Jahr. Diese Ausgaben beginnen sofort. Die zusätzlichen Kinder zahlen erst als Erwachsene ein.",
+  "The childcare salary is money for parents who look after their own child under 3. Together with 20,000 euros per birth, it costs about <b id=\"ko\"></b> billion euros a year in the medium cost calculation. This spending starts at once. The extra children only pay in as adults."
+ ],
+ [
+  "So viel mehr Geburten bräuchte es dauerhaft, damit die Kinder die Kosten über ihr ganzes Leben decken",
+  "How many more births there would have to be, year after year, for the children to cover the costs over their whole lives"
+ ],
+ [
+  "'niedrige Kosten'",
+  "'low costs'"
+ ],
+ [
+  "'mittlere Kosten'",
+  "'medium costs'"
+ ],
+ [
+  "'hohe Kosten'",
+  "'high costs'"
+ ],
+ [
+  "<b>+${n(D.schwelle[k][0])} %</b>",
+  "<b>+${n(D.schwelle[k][0])}%</b>"
+ ],
+ [
+  "Niedrige Kosten heißt hier: Die Leistungen kosten den Staat weniger. Rechnet man Straßen, Polizei und Verwaltung mit, bräuchte es weit mehr: <span id=\"sa\"></span>. Bei hohen Kosten reicht dann kein Anstieg. Zum Vergleich: In der höchsten Annahme des Statistischen Bundesamts liegt die Zahl der Kinder je Frau etwa 12 % über der mittleren.",
+  "Low costs here means: the benefits cost the state less. If you also count roads, police and administration, far more would be needed: <span id=\"sa\"></span>. With high costs, no rise would be enough. For comparison: the Federal Statistical Office (Statistisches Bundesamt) assumes at most about 12% more children per woman than in its medium case."
+ ],
+ [
+  "`${n(D.schwelle.guenstig[1])} % (niedrige Kosten) oder ${n(D.schwelle.mittel[1])} % (mittlere Kosten)`",
+  "`${n(D.schwelle.guenstig[1])}% (low costs) or ${n(D.schwelle.mittel[1])}% (medium costs)`"
+ ],
+ [
+  "Ob Geld allein so viel bewirkt, ist offen. Nicht erfasst ist alles, was sich nicht in Euro messen lässt.",
+  "Whether money alone can achieve this is an open question. Everything that cannot be measured in euros is left out."
+ ],
+ [
+  "Deutschland altert, auch ohne das Programm",
+  "Germany is ageing, even without the programme"
+ ],
+ [
+  "Immer weniger Menschen zwischen 20 und 66 Jahren kommen auf einen Menschen ab 67. Deshalb steigen die Ausgaben.",
+  "There are fewer and fewer people aged 20 to 66 for each person aged 67 or over. That is why spending rises."
+ ],
+ [
+  "So viele Menschen von 20 bis 66 kommen auf eine Person ab 67",
+  "How many people aged 20 to 66 there are for each person aged 67 or over"
+ ],
+ [
+  "Ausgaben für Rente, Gesundheit, Pflege, Soziales, Bildung und Familie",
+  "Spending on pensions, health, long-term care, social benefits, education and family"
+ ],
+ [
+  "aria-label=\"Amtliche Vorausberechnung der altersabhängigen Staatsausgaben in Prozent der Wirtschaftsleistung, 2025 bis 2070. Bei hohen Kosten von 27,3 auf 36,1, bei niedrigen Kosten auf 30,8.\"",
+  "aria-label=\"Official projection of age-related state spending as a percentage of economic output, 2025 to 2070. With high costs it rises from 27.3 to 36.1, with low costs to 30.8.\""
+ ],
+ [
+  "In Prozent der Wirtschaftsleistung, also von allem, was das Land in einem Jahr erwirtschaftet. Obere Linie: hohe Kosten, untere Linie: niedrige Kosten. Quelle: ",
+  "As a percentage of economic output, that is, of everything the country produces in a year. Upper line: high costs. Lower line: low costs. Source: "
+ ],
+ [
+  "Tragfähigkeitsbericht der Bundesregierung 2024</a>. Er untersucht, ob die Staatskasse die Kosten der Alterung auf lange Sicht verkraftet. Bevölkerung: ",
+  "Sustainability Report (Tragfähigkeitsbericht) of the federal government 2024</a>. It checks whether public finances can bear the costs of ageing in the long run. Population: "
+ ],
+ [
+  "Statistisches Bundesamt</a>, mittlere Variante.",
+  "Federal Statistical Office</a>, medium variant."
+ ],
+ [
+  "Eine Rente von 70 % des Nettoeinkommens wird mit der Zeit teurer",
+  "A pension of 70% of take-home pay becomes more expensive over time"
+ ],
+ [
+  "Das Programm will, dass die Rente rund 70 % des letzten Nettoeinkommens beträgt. Nach 45 Beitragsjahren soll man sie ohne Abzüge bekommen. Weil immer weniger Menschen für einen Rentner einzahlen, wachsen die Mehrkosten.",
+  "The programme wants the pension to be about 70% of final take-home pay. After 45 years of paying in, people should get it without deductions. Because fewer and fewer people pay in for each pensioner, the extra costs grow."
+ ],
+ [
+  "Mehrkosten im Jahr in Prozent der Wirtschaftsleistung, zusätzlich zu dem, was die Alterung ohnehin kostet. Balken: Rechnung mit mittleren Kosten. In Klammern: von niedrigen bis zu hohen Kosten. Höhere Rentenbeiträge könnten das decken. Dann zahlen Beschäftigte und Arbeitgeber.",
+  "Extra costs per year as a percentage of economic output, on top of what ageing costs anyway. Bar: medium cost calculation. In brackets: from low to high costs. Higher pension contributions could cover this. Then workers and employers would pay."
+ ],
+ [
+  "Weniger Zuwanderung: Die Wirkung hängt davon ab, wie viele arbeiten",
+  "Less immigration: the effect depends on how many people work"
+ ],
+ [
+  "Das Programm will deutlich weniger Zuwanderung, nennt aber keine Zahl. Gerechnet ist ein Beispiel: Jedes Jahr ziehen 150.000 statt 250.000 Menschen mehr zu als weg. Was bedeutet das 2070 für die Staatskasse, in Prozent der Wirtschaftsleistung?",
+  "The programme wants much less immigration but gives no figure. We calculated an example: each year 150,000 instead of 250,000 more people move in than move out. What does this mean for public finances in 2070, as a percentage of economic output?"
+ ],
+ [
+  "Zuwanderer arbeiten und verdienen ${t}",
+  "Immigrants work and earn ${t}"
+ ],
+ [
+  "${vz(a)} bis ${vz(b)}<br>",
+  "${vz(a)} to ${vz(b)}<br>"
+ ],
+ [
+  "(${vz(D.zu50[t][0])} bis ${vz(D.zu50[t][1])})",
+  "(${vz(D.zu50[t][0])} to ${vz(D.zu50[t][1])})"
+ ],
+ [
+  "Plus, rechts vom Strich: Weniger Zuwanderung belastet den Haushalt. Minus, links vom Strich: Weniger Zuwanderung entlastet ihn. In Klammern steht der Wert für 2050. Die Spanne entsteht aus drei offenen Fragen. Bleibt der heutige Abstand bei Arbeit und Lohn, oder halbiert er sich? Wie hoch ist der Lohn genau? Wachsen die Kosten für Straßen und Verwaltung mit der Zahl der Menschen? Der erste Fall ist ein Rechenbeispiel, deshalb ist seine Spanne so schmal.",
+  "Plus, right of the line: less immigration burdens the budget. Minus, left of the line: less immigration relieves it. The figure for 2050 is in brackets. The range comes from three open questions. Does today’s gap in work and pay stay, or does it halve? How high exactly is pay? Do the costs for roads and administration grow with the number of people? The first case is a worked example, so its range is narrow."
+ ],
+ [
+  "<b>Ein wichtiger Teil liegt nach 2070.</b> Die meisten dieser Zugewanderten sind 2070 noch im Erwerbsalter. Ein großer Teil ihrer Renten wird erst später fällig und fehlt hier. Dadurch wirkt Zuwanderung hier besser für die Staatskasse, als sie ist. Umgekehrt zählen die Quoten nur Menschen ohne deutschen Pass, und Eingebürgerte arbeiten häufiger. Dadurch wirkt Zuwanderung hier schlechter für die Staatskasse, als sie ist.",
+  "<b>An important part comes after 2070.</b> Most of these immigrants are still of working age in 2070. A large part of their pensions only falls due later and is missing here. So immigration looks better for public finances here than it is. On the other hand, the rates count only people without a German passport, and naturalised citizens work more often. So immigration looks worse for public finances here than it is."
+ ],
+ [
+  "<b>Das sind Wenn-dann-Rechnungen, keine Vorhersagen.</b> Im dritten Fall ist nicht einmal die Richtung sicher. Das Programm will zugleich Fachkräfte über ein Punktesystem holen. Kämen vor allem weniger Geflüchtete, passt eher der dritte Fall.",
+  "<b>These are if-then calculations, not forecasts.</b> In the third case even the direction is not certain. The programme also wants to bring in skilled workers through a points system. If mainly fewer refugees came, the third case would fit better."
+ ],
+ [
+  "Auch Fachleute sind uneins. ",
+  "Experts disagree too. "
+ ],
+ [
+  "Der Ökonom Martin Werding</a> sieht in mehr Zuwanderung eine Entlastung, ",
+  "The economist Martin Werding</a> sees more immigration as a relief, "
+ ],
+ [
+  "der Ökonom Bernd Raffelhüschen</a> eine Belastung.",
+  "the economist Bernd Raffelhüschen</a> as a burden."
+ ],
+ [
+  "Wann Geflüchtete mehr einzahlen, als sie bekommen",
+  "When refugees pay in more than they receive"
+ ],
+ [
+  "bis die Abgaben eines Jahres die Leistungen decken",
+  "until the taxes and contributions of one year cover the benefits"
+ ],
+ [
+  "bis auch die Kosten der ersten Jahre ausgeglichen sind",
+  "until the costs of the first years are also made up"
+ ],
+ [
+  "Wenn sie so schnell Arbeit finden wie die Geflüchteten von 2015 (",
+  "If they find work as fast as the refugees of 2015 ("
+ ],
+ [
+  "Institut für Arbeitsmarkt- und Berufsforschung (IAB), Kurzbericht 17/2025</a>). Die Spanne gilt, wenn Löhne und Leistungen um bis zu 20 % abweichen. Das ist eine Annahme. Nur Sozialleistungen gegen Abgaben aus Arbeit. Kinder, Schule, Integrationskurse und spätere Renten fehlen.",
+  "Institute for Employment Research (IAB), short report 17/2025</a>). The range applies if pay and benefits differ by up to 20%. This is an assumption. Only social benefits are set against taxes and contributions from work. Children, school, integration courses and later pensions are missing."
+ ],
+ [
+  "${D.asyl[k][0]} bis ${D.asyl[k][1]} Jahre",
+  "${D.asyl[k][0]} to ${D.asyl[k][1]} years"
+ ],
+ [
+  "Wie gerechnet wurde",
+  "How we calculated"
+ ],
+ [
+  "<summary>Grundannahmen</summary>",
+  "<summary>Basic assumptions</summary>"
+ ],
+ [
+  "Das Rechenmodell ist auf die Rechnung mit den höheren Kosten im Tragfähigkeitsbericht abgestimmt. 2070 weicht es höchstens 1 Prozentpunkt davon ab. Um 2035 liegt es bis zu 2 Prozentpunkte zu hoch. Für die Alterung zeigt die Seite deshalb die amtlichen Zahlen.",
+  "The model is matched to the calculation with the higher costs in the Sustainability Report. In 2070 it differs from it by at most 1 percentage point. Around 2035 it is up to 2 percentage points too high. That is why the page shows the official figures for ageing."
+ ],
+ [
+  "Künftiges Geld zählt so viel wie heutiges, wie im Report des IW. Zählt man späteres Geld weniger, schneiden Investitionen in Kinder schlechter ab.",
+  "Future money counts as much as money today, as in the IW report. If later money counts for less, investments in children look worse."
+ ],
+ [
+  "Die Rentenkosten wachsen mit der Zahl der Rentner je Beitragszahler (Alterungsbericht der Europäischen Kommission 2024).",
+  "Pension costs grow with the number of pensioners per contributor (Ageing Report of the European Commission 2024)."
+ ],
+ [
+  "Wie viele Zuwanderer arbeiten und Sozialleistungen bekommen, entspricht dem Stand von 2026 (IAB-Zuwanderungsmonitor). Entweder bleibt das bis 2070 so, auch für ihre hier geborenen Kinder, oder der Abstand halbiert sich. Beides sind Annahmen. Dass Ausländer im Schnitt 15 % weniger verdienen, ist auch eine Annahme. Gerechnet ist deshalb zusätzlich mit 10 Prozentpunkten mehr und weniger Lohn.",
+  "How many immigrants work and receive social benefits matches the situation in 2026 (IAB immigration monitor). Either this stays the same up to 2070, also for their children born here, or the gap halves. Both are assumptions. That foreigners earn 15% less on average is also an assumption. So we also calculated with pay 10 percentage points higher and lower."
+ ],
+ [
+  "<summary>Was fehlt</summary>",
+  "<summary>What is missing</summary>"
+ ],
+ [
+  "Renten der Zugewanderten nach 2070, Grundsicherung im Alter, Sprachkurse und höhere Gesundheitskosten je Kopf. Wer wenig verdient, zahlt auch anteilig weniger Steuern. Das alles macht Zuwanderung teurer als hier gezeigt.",
+  "Pensions of immigrants after 2070, basic security benefit in old age (Grundsicherung), language courses and higher health costs per person. People who earn little also pay less tax. All of this makes immigration more expensive than shown here."
+ ],
+ [
+  "Kinder der Zugewanderten, die später so viel arbeiten und verdienen wie der Durchschnitt. Das macht Zuwanderung günstiger als hier gezeigt.",
+  "Children of immigrants who later work and earn as much as the average. This makes immigration less costly than shown here."
+ ],
+ [
+  "Wirkung der Zuwanderung auf Wohnungen, Löhne oder Sicherheit.",
+  "The effect of immigration on housing, pay or security."
+ ],
+ [
+  "Wie stark Geld die Geburtenzahl wirklich erhöht.",
+  "How much money really raises the number of births."
+ ],
+ [
+  "Steuern, Klima, EU und Euro. Sie stehen, soweit bezifferbar, in der Rechnung bis 2036.",
+  "Taxes, climate, the EU and the euro. Where they can be put in figures, they are in the calculation up to 2036."
+ ],
+ [
+  "Stand 12. Dezember 2026. Grundlage: Wahlprogramm der AfD zur Bundestagswahl 2025, S. 17 bis 20, 101 bis 113 und 147 bis 148.",
+  "As of 12 December 2026. Basis: the AfD’s election programme for the 2025 election to the Bundestag, Germany’s parliament, pp. 17 to 20, 101 to 113 and 147 to 148."
+ ],
+ [
+  "'de-DE'",
+  "'en-GB'"
+ ],
+ [
+  "${a?a:'Geburt'}${a===80?' Jahre':''}",
+  "${a?a:'Birth'}${a===80?' years':''}"
+ ],
+ [
+  "n(v)+' Tsd. €'",
+  "n(v)+'k €'"
+ ],
+ [
+  "'mit 21: −505.000':'mit 21 Jahren 505.000 Euro im Minus'",
+  "'at 21: −505,000':'at 21: 505,000 euros below zero'"
+ ],
+ [
+  "'40: ausgeglichen':'mit rund 40 ausgeglichen'",
+  "'at 40: evens out':'evens out at about 40'"
+ ],
+ [
+  "'65: +716.000':'mit 65: 716.000 im Plus'",
+  "'at 65: +716,000':'at 65: 716,000 above zero'"
+ ],
+ [
+  ">302.000 €</text>",
+  ">302,000 €</text>"
+ ],
+ [
+  ">83.000 €</text>",
+  ">83,000 €</text>"
+ ],
+ [
+  "[[u,'hoch'],[g,'niedrig']]",
+  "[[u,'high'],[g,'low']]"
+ ],
+ [
+  "${n(v,1)} %</text>",
+  "${n(v,1)}%</text>"
+ ]
+]

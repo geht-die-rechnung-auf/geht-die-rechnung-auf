@@ -1,0 +1,41 @@
+id,art,thema,gruppe,rolle,name,seite,erklaerung,aufschlag_je_jahr,aufschlag_bis,status
+S01,steuer,Steuern,Steuersenkungen,,Solidaritätszuschlag abschaffen,"14, 57",,,,altbestand
+S02,steuer,Steuern,Steuersenkungen,,Steuerfreier Betrag 15.000 Euro (Grundfreibetrag),58,"Gerechnet gegen die 12.900 Euro, die ab 2028 ohnehin geplant sind.",,,altbestand
+S03,steuer,Steuern,Steuersenkungen,,Steuerstufen an die Inflation koppeln,58,"Null, weil der Staat die Inflation bisher meist auch ohne das Programm ausgeglichen hat. Die amtliche Vorausschau rechnet das ab 2029 nicht ein. Deshalb sieht die Rechnung ohne Programm etwas zu gut aus.",,,altbestand
+S04,steuer,Steuern,Steuersenkungen,,Familiensplitting ohne Obergrenze,59,,,,belegt
+S05,steuer,Steuern,Steuersenkungen,,Steuern auf Unternehmensgewinne senken,"14, 58","Das Programm nennt keinen Satz, gerechnet ist mit 24 %. Die Senkung bis 2032 ist schon Gesetz. Vorher kostet das Programm mehr, danach kaum noch etwas.",4.06,2032,altbestand
+S06,steuer,Steuern,Steuersenkungen,,Steuerfreie Kapitalerträge: von 1.000 auf 2.000 Euro,60,,,,altbestand
+S07,steuer,Steuern,Steuersenkungen,,Steuerrecht vereinfachen,"56, 58",Niedrige Kosten: Weniger Ausnahmen im Steuerrecht gleichen die Kosten aus.,,,altbestand
+S08,steuer,Steuern,Steuersenkungen,,Grunderwerbsteuer für Selbstnutzer abschaffen,36,,,,altbestand
+S09,steuer,Steuern,Steuersenkungen,,Grundsteuer abschaffen,"36, 58",,,,altbestand
+S10,steuer,Steuern,Steuersenkungen,,Kommunaler Zuschlag auf Einkommen- und Körperschaftsteuer als Ersatz,58,,,,altbestand
+S11,steuer,Steuern,Steuersenkungen,,Erbschaft- und Schenkungsteuer abschaffen,60,Die Einnahmen aus dieser Steuer fallen ganz weg.,,,altbestand
+S12,steuer,Steuern,Steuersenkungen,,Rundfunkbeitrag abschaffen (Einnahmen fallen weg),"36, 173",Der Beitrag fällt weg. Die gesparten Ausgaben stehen unter Rundfunk und Stiftungen.,,,altbestand
+S13,steuer,Steuern,Steuersenkungen,,Umsatzsteuer Gastronomie 7 %,"14, 57","Für Speisen gilt der niedrige Satz schon. Offen ist, ob auch Getränke gemeint sind.",,,altbestand
+S14,steuer,Steuern,Steuersenkungen,,CO2-Bepreisung beenden (EU und national),"36, 57",Wegfallende Einnahmen aus dem CO2-Preis.,,,belegt
+S15,steuer,Steuern,Steuersenkungen,,Energie- und Stromsteuer auf EU-Minimum,57,,,,altbestand
+S16,ausgabe,Familie,Familie,geburt,Willkommensprämie 20.000 Euro je Kind,"20, 147",Einmalig 20.000 Euro je Kind. Niedrige Kosten: nur deutsche Kinder. Hohe Kosten: alle Geburten.,,,altbestand
+T01,steuer,Steuern,Steuersenkungen,,Freibetrag 12.000 Euro für Rentner,20,Für Arbeitslohn von Rentnern gibt es schon einen höheren Freibetrag. Hohe Kosten: Der steuerfreie Betrag gilt für alle Einkünfte.,,,altbestand
+T02,steuer,Steuern,Steuersenkungen,,Steuerfreie Kapitalerträge: weiter von 2.000 auf 6.672 Euro,60,"Höhere Beträge nutzen weniger Menschen. Wie stark die Kosten dadurch abnehmen, ist eine Annahme.",,,altbestand
+T03,steuer,Steuern,Steuersenkungen,,Umsatzsteuer 7 % für Kinderbedarf,147,Umsatz mit Kinderbedarf mal Unterschied zwischen 19 und 7 % Umsatzsteuer.,,,altbestand
+T04,steuer,Steuern,Steuersenkungen,,Luftverkehrsteuer abschaffen,46,Einnahmen aus der Steuer nach der Senkung von 2026.,,,altbestand
+R01,ausgabe,Rente,Rente,rente,Rente von gut 70 % des letzten Nettoeinkommens,"17, 18","Gerechnet ist ein Sprung der Rente von 53 auf 70 % des letzten Nettoeinkommens, abzüglich Abgaben und Steuern der Rentner. Voll wirksam wird das erst nach 15 Jahren. Wie schnell die Rente steigt, ist eine Annahme. Die Kosten wachsen mit, weil weniger Beitragszahler auf einen Rentner kommen.",,,altbestand
+R02,ausgabe,Rente,Rente,rente,Rente nach 45 Beitragsjahren ohne Abzüge und ohne Altersgrenze,18,"Wie viel früher die Menschen in Rente gehen, ist eine Annahme.",,,altbestand
+R06,ausgabe,Rente,Rente,,Junior-Spardepot 100 Euro im Monat bis 18,19,100 Euro im Monat je Kind bis 18. Jedes Jahr kommt ein Jahrgang dazu.,,,altbestand
+F01,ausgabe,Familie,Familie,geburt,Betreuungsgehalt bis zum 3. Geburtstag,"20, 147, 148","Kinder unter 3 mal Nettolohn, abzüglich Elterngeld und gesparter Kitaplätze. Wie viele Eltern es nutzen, ist eine Annahme.",,,altbestand
+F04,ausgabe,Familie und Wohnen,Familie,,Wohngeld ausweiten statt sozialer Wohnungsbau,37,Wohngeld statt Sozialwohnungen. Mittlere Kosten: Das Geld wird nur verschoben.,,,altbestand
+A01,ausgabe,Arbeit,Arbeitslosengeld,,"Arbeitslosengeld erst nach 3 Beitragsjahren, zunächst 6 Monate lang",21,"Gilt nur für neu Beschäftigte, wirkt daher sehr langsam. Höhe der Kürzung ist eine Annahme.",,,altbestand
+W01,ausgabe,Verteidigung,Wehrpflicht,,Wehrpflicht mit Ersatzdienst,88,"Nur die Steuern und Abgaben, die während des Dienstes fehlen. Sold und Sachkosten sind nicht enthalten.",,,altbestand
+K01,ausgabe,Klima und Energie,Klima und Energie,,Förderung neuer Ökostromanlagen beenden,"40, 41",Alte Anlagen behalten laut Programm ihre Förderung. Die Ersparnis wächst deshalb langsam.,,,altbestand
+K02,ausgabe,Klima und Energie,Klima und Energie,,Klimaförderung im Klima- und Transformationsfonds beenden,"43, 54",Ausgaben des Klimafonds laut Finanzplan. Hohe Kosten: Es entfällt nur die Förderung für Gebäude und Verkehr.,,,belegt
+E01,ausgabe,EU und Entwicklung,EU und Entwicklungshilfe,,EU-Beitrag drastisch senken,"54, 140","Das Programm sagt nur, der Beitrag solle drastisch sinken. Die Höhe ist eine Annahme.",,,altbestand
+D01,ausgabe,EU und Entwicklung,EU und Entwicklungshilfe,,Entwicklungsausgaben deutlich senken,"95, 96","Das Programm sagt nur, die Ausgaben sollen deutlich sinken. Die Höhe ist eine Annahme.",,,altbestand
+N01,ausgabe,Staat und Medien,Rundfunk und Stiftungen,,Weniger Ausgaben der Rundfunkanstalten bei einem kleinen Grundfunk,"173, 174",Es bleibt ein kleiner Grundfunk mit einem Zehntel des heutigen Geldes.,,,altbestand
+N02,ausgabe,Staat und Medien,Rundfunk und Stiftungen,,Parteinahe Stiftungen nicht mehr fördern,136,"Betrag von 2024, wie ihn das Programm nennt.",,,altbestand
+ASY1,ausgabe,Zuwanderung,Zuwanderung,,Ausreisepflichtige verlassen das Land,"101, 104, 107","Gesparte Leistungen minus verlorene Steuern und Abgaben. Wie viele arbeiten, ist nicht gemessen. Annahme: 25 %.",,,altbestand
+ASY2,ausgabe,Zuwanderung,Zuwanderung,,Keine neuen Asylverfahren im Inland,"102, 103, 105",Heutige und künftige Verfahren. Kosten für Zentren im Ausland sind unbekannt und fehlen.,,,altbestand
+ASY3,ausgabe,Zuwanderung,Zuwanderung,,Schutzstatus syrischer Staatsangehöriger widerrufen,107,"Wer Bürgergeld bekommt, spart dem Staat Geld, wenn er geht. Wer arbeitet, fehlt als Beitragszahler.",,,altbestand
+BG1,ausgabe,Bürgergeld,Bürgergeld,,"Bürgergeld für Ausländer erst nach 10 Arbeitsjahren, höchstens 1 Jahr (ohne Ukraine)",25,"Mittlere Kosten: Betroffene bekommen nur noch Leistungen wie Asylbewerber. Hohe Kosten: Der Wechsel kostet mehr, als er spart.",,,altbestand
+BG2,ausgabe,Bürgergeld,Bürgergeld,,Geflüchtete aus der Ukraine wie Asylbewerber stellen,25,Abgeleitet aus den Berechnungen der Bundesregierung zum selben Wechsel.,,,altbestand
+T05,steuer,Steuern,Steuersenkungen,,Steuerstufen zusammen mit dem Grundfreibetrag nach oben verschieben,58,"Höhere Steuersätze würden erst bei höherem Einkommen gelten. Das Programm nennt keinen Betrag. Gerechnet mit einer eigenen, vereinfachten Tarifrechnung. Mit der geplanten Steuerreform 2027 überschneidet sich das nur um weniger als eine Milliarde.",,,belegt
+K03,ausgabe,Klima und Energie,Klima und Energie,,Höhere Förderung alter Ökostromanlagen ohne CO2-Preis,,Ohne CO2-Preis sinkt der Strompreis. Dann steigt die Förderung für alte Anlagen. Reine Annahme.,,,altbestand

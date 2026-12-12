@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AfD programme: calculation up to 2070</title>
+<style>
+:root{color-scheme:light;--bg:#F8F4EC;--pl:#EFE9DC;--ink:#1D1B18;--mu:#5C564E;--li:#D8D0C2;--a:#3D6B59;--b:#A8422D;--s:"IBM Plex Sans",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+main{max-width:860px;margin:auto;padding:20px 20px 72px}
+h1{font:500 clamp(35px,5.4vw,50px)/1.08 Newsreader,Georgia,serif;margin:26px 0 18px;text-wrap:balance;letter-spacing:-.015em}
+h2{font:500 clamp(25px,3.2vw,29px)/1.2 Newsreader,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h3{font:600 16px/1.5 var(--s);margin:18px 0 4px}
+.m,.k,.r,.z,.o,.box,details,table,#les,svg text{font-family:var(--s)}
+p{margin:0 0 12px;max-width:68ch}.m{color:var(--mu);font-size:15px}
+section{border-top:1.5px solid var(--ink);padding:20px 0 14px;margin-top:40px}
+a{color:inherit;text-underline-offset:3px;overflow-wrap:anywhere}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 8px}
+.seg button{font:500 15px/1 var(--s);min-height:44px;padding:0 16px;border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:3px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 24px;margin:12px 0 18px}
+.k div{font-size:15px;color:var(--mu)}.k b{display:block;font:500 32px/1.15 Newsreader,Georgia,serif;color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 36px}
+.box{background:var(--pl);padding:16px 18px;border-left:2px solid var(--ink)}.box p:last-child{margin:0}
+.r{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr) 58px;gap:12px;align-items:center;min-height:30px;font-size:15px}
+.r i{display:block;height:16px;background:var(--a)}.r b{text-align:right;font-variant-numeric:tabular-nums}
+.ko i{background:var(--b)}
+details{border-bottom:1px solid var(--li)}summary{cursor:pointer;min-height:44px;list-style-position:outside}
+summary.r{list-style:none}summary.r::-webkit-details-marker{display:none}summary.r span::before{content:"+";display:inline-block;width:18px;font-weight:800}details[open]>summary.r span::before{content:"–"}
+details.t>summary{padding:10px 0;font-weight:600}
+.po{padding:8px 0 10px 18px;border-top:1px solid var(--li);font-size:15px}.po b{float:right;margin-left:12px}.po small{display:block;font-size:14px;color:var(--mu)}
+#svg{display:block;width:100%;height:380px;touch-action:pan-y}#svg text{fill:var(--ink);font-size:14px}
+#les{min-height:48px;font-size:15px}
+.o{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px 32px}.o ul{margin:6px 0 12px;padding-left:18px;font-size:15px}.o li{margin-bottom:5px}.o small{color:var(--mu);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:right;padding:6px 4px;border-bottom:1px solid var(--li);font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:left}
+@media(max-width:600px){.r{grid-template-columns:minmax(0,132px) minmax(0,1fr) 48px;gap:8px;font-size:14px;padding:4px 0}#svg{height:320px}}
+</style>
+<style>svg.g{display:block;width:100%;height:340px}svg.g text{fill:var(--ink);font-size:14px}
+.z{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 110px;gap:14px;align-items:center;min-height:40px;font-size:15px}.z div{position:relative;height:18px;background:linear-gradient(var(--ink),var(--ink)) var(--n) 0/2px 100% no-repeat}.z i{position:absolute;top:1px;height:16px;background:var(--b)}.z b{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:600px){.z{grid-template-columns:minmax(0,1fr) 100px;padding:6px 0}.z div{grid-column:1/-1;order:3}svg.g{height:300px}}</style>
+</head>
+<body><style>
+html{scroll-padding-top:76px}
+.kopf{position:sticky;top:0;z-index:9;background:var(--bg);font:500 15px "IBM Plex Sans",Arial,sans-serif;border-bottom:1px solid var(--li)}.kopf>div{max-width:860px;margin:auto;padding:6px 20px;display:flex;justify-content:space-between}
+.kopf nav{display:flex;margin-left:-10px}.kopf nav+nav{margin:0 -10px 0 0}.kopf nav>*{padding:0 10px;min-height:44px;display:flex;align-items:center;white-space:nowrap;color:var(--mu);text-decoration:none}
+.kopf i{font-style:normal}.kopf u{display:none;text-decoration:none}.kopf a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}.kopf nav>b{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px var(--ink)}.kopf .mit{color:#A8422D;font-weight:600}.kopf a:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
+@media(max-width:840px){html{scroll-padding-top:100px}.kopf>div{flex-direction:column-reverse;padding:0 20px}.kopf nav+nav{margin:0 -10px}.kopf .mit{margin-right:auto}.kopf nav:first-child{justify-content:space-between;margin-right:-10px}.kopf i{display:none}.kopf u{display:inline}}
+.fuss{font:500 15px "IBM Plex Sans",Arial,sans-serif;border-top:1px solid var(--li)}.fuss p{max-width:860px;margin:auto;padding:14px 20px 28px}.fuss a{display:inline-flex;align-items:center;min-height:44px;color:var(--mu);text-underline-offset:4px}.fuss a:hover{color:var(--ink)}
+</style><header class="kopf"><div><nav aria-label="Pages"><a href="index.html">Article</a><a href="staatsrechnung.html"><i>Calculation to 2036</i><u>To 2036</u></a><b aria-current="page"><i>Calculation to 2070</i><u>To 2070</u></b><a href="programm.html">Statements</a></nav><nav aria-label="Take part and language"><a class="mit" href="index.html#mitmachen">Take part</a><a href="../generationen.html" lang="de" hreflang="de">Deutsch</a><b aria-current="true">English</b></nav></div></header><main>
+<h1>A child costs the state money at first. After about 40 years it evens out.</h1>
+<p>The programme of the Alternative für Deutschland (AfD, Alternative for Germany) relies on higher pensions, more births and less immigration. This page shows what that means for the state up to 2070. The costs up to 2036 are in the <a href="staatsrechnung.html">calculation up to 2036</a>.</p>
+<svg id="kind" class="g" role="img" aria-label="Running total of the public balance of an average child over a lifetime. The figures are in the text below."></svg>
+<p class="m">What an average child costs the state and brings in, added up over a lifetime. Euros in 2025 prices. Solid line: only payments that can be linked to the child. Dashed line: also a share of roads, police and administration. Source: <a href="https://www.iwkoeln.de/fileadmin/user_upload/Studien/Report/PDF/2026/IW-Report_2026-Fiskalische-Effekte-von-Kindern.pdf">German Economic Institute (IW), Report 43/2026</a>, an institute close to employers. How the amounts are spread over the single years is an assumption.</p>
+
+<section><h2>Up to 2070, the state does not get back the cost of family support in any calculated case</h2>
+<p>The childcare salary is money for parents who look after their own child under 3. Together with 20,000 euros per birth, it costs about <b id="ko"></b> billion euros a year in the medium cost calculation. This spending starts at once. The extra children only pay in as adults.</p>
+<h3>How many more births there would have to be, year after year, for the children to cover the costs over their whole lives</h3>
+<div class="k" id="sw"></div>
+<p class="m">Low costs here means: the benefits cost the state less. If you also count roads, police and administration, far more would be needed: <span id="sa"></span>. With high costs, no rise would be enough. For comparison: the Federal Statistical Office (Statistisches Bundesamt) assumes at most about 12% more children per woman than in its medium case.</p>
+<p>Whether money alone can achieve this is an open question. Everything that cannot be measured in euros is left out.</p></section>
+
+<section><h2>Germany is ageing, even without the programme</h2>
+<p>There are fewer and fewer people aged 20 to 66 for each person aged 67 or over. That is why spending rises.</p><h3>How many people aged 20 to 66 there are for each person aged 67 or over</h3><div class="k" id="ve"></div>
+<h3>Spending on pensions, health, long-term care, social benefits, education and family</h3>
+<svg id="amt" class="g" role="img" aria-label="Official projection of age-related state spending as a percentage of economic output, 2025 to 2070. With high costs it rises from 27.3 to 36.1, with low costs to 30.8."></svg>
+<p class="m">As a percentage of economic output, that is, of everything the country produces in a year. Upper line: high costs. Lower line: low costs. Source: <a href="https://dserver.bundestag.de/btd/20/112/2011235.pdf">Sustainability Report (Tragfähigkeitsbericht) of the federal government 2024</a>. It checks whether public finances can bear the costs of ageing in the long run. Population: <a href="https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsvorausberechnung/_inhalt.html">Federal Statistical Office</a>, medium variant.</p></section>
+
+<section><h2>A pension of 70% of take-home pay becomes more expensive over time</h2>
+<p>The programme wants the pension to be about 70% of final take-home pay. After 45 years of paying in, people should get it without deductions. Because fewer and fewer people pay in for each pensioner, the extra costs grow.</p>
+<div id="re"></div>
+<p class="m">Extra costs per year as a percentage of economic output, on top of what ageing costs anyway. Bar: medium cost calculation. In brackets: from low to high costs. Higher pension contributions could cover this. Then workers and employers would pay.</p></section>
+
+<section><h2>Less immigration: the effect depends on how many people work</h2>
+<p>The programme wants much less immigration but gives no figure. We calculated an example: each year 150,000 instead of 250,000 more people move in than move out. What does this mean for public finances in 2070, as a percentage of economic output?</p>
+<div id="zu"></div>
+<p class="m">Plus, right of the line: less immigration burdens the budget. Minus, left of the line: less immigration relieves it. The figure for 2050 is in brackets. The range comes from three open questions. Does today’s gap in work and pay stay, or does it halve? How high exactly is pay? Do the costs for roads and administration grow with the number of people? The first case is a worked example, so its range is narrow.</p>
+<p><b>An important part comes after 2070.</b> Most of these immigrants are still of working age in 2070. A large part of their pensions only falls due later and is missing here. So immigration looks better for public finances here than it is. On the other hand, the rates count only people without a German passport, and naturalised citizens work more often. So immigration looks worse for public finances here than it is.</p>
+<p><b>These are if-then calculations, not forecasts.</b> In the third case even the direction is not certain. The programme also wants to bring in skilled workers through a points system. If mainly fewer refugees came, the third case would fit better.</p>
+<p>Experts disagree too. <a href="https://www.bosch-stiftung.de/sites/default/files/publications/pdf/2025-06/Expertise_Werding_Kosten_Einnahmen_Migration_Beitrag_Staatshaushalt_Mediendienst.pdf">The economist Martin Werding</a> sees more immigration as a relief, <a href="https://stiftung-marktwirtschaft.de/wp-content/uploads/2024/08/Argument_173_Ehrbarer_Staat_2024_WEB_neu.pdf">the economist Bernd Raffelhüschen</a> as a burden.</p>
+<h3>When refugees pay in more than they receive</h3>
+<div class="k"><div><b id="a1"></b>until the taxes and contributions of one year cover the benefits</div><div><b id="a2"></b>until the costs of the first years are also made up</div></div>
+<p class="m">If they find work as fast as the refugees of 2015 (<a href="https://doku.iab.de/kurzber/2025/kb2025-17.pdf">Institute for Employment Research (IAB), short report 17/2025</a>). The range applies if pay and benefits differ by up to 20%. This is an assumption. Only social benefits are set against taxes and contributions from work. Children, school, integration courses and later pensions are missing.</p></section>
+
+<section><h2>How we calculated</h2>
+<details class="t" open><summary>Basic assumptions</summary><ul>
+<li>The model is matched to the calculation with the higher costs in the Sustainability Report. In 2070 it differs from it by at most 1 percentage point. Around 2035 it is up to 2 percentage points too high. That is why the page shows the official figures for ageing.</li>
+<li>Future money counts as much as money today, as in the IW report. If later money counts for less, investments in children look worse.</li>
+<li>Pension costs grow with the number of pensioners per contributor (Ageing Report of the European Commission 2024).</li>
+<li>How many immigrants work and receive social benefits matches the situation in 2026 (IAB immigration monitor). Either this stays the same up to 2070, also for their children born here, or the gap halves. Both are assumptions. That foreigners earn 15% less on average is also an assumption. So we also calculated with pay 10 percentage points higher and lower.</li></ul></details>
+<details class="t"><summary>What is missing</summary><ul><li>Pensions of immigrants after 2070, basic security benefit in old age (Grundsicherung), language courses and higher health costs per person. People who earn little also pay less tax. All of this makes immigration more expensive than shown here.</li><li>Children of immigrants who later work and earn as much as the average. This makes immigration less costly than shown here.</li><li>The effect of immigration on housing, pay or security.</li><li>How much money really raises the number of births.</li><li>Taxes, climate, the EU and the euro. Where they can be put in figures, they are in the calculation up to 2036.</li></ul></details>
+<p class="m" style="margin-top:14px">As of 12 December 2026. Basis: the AfD’s election programme for the 2025 election to the Bundestag, Germany’s parliament, pp. 17 to 20, 101 to 113 and 147 to 148.</p></section>
+</main>
+<script>{
+const D={"amtlich": {"T-": [[2025, 27.3], [2030, 29.0], [2035, 30.3], [2040, 31.2], [2045, 32.0], [2050, 32.9], [2055, 33.9], [2060, 34.7], [2065, 35.5], [2070, 36.1]], "T+": [[2025, 27.3], [2030, 28.4], [2035, 29.1], [2040, 29.3], [2045, 29.6], [2050, 29.8], [2055, 30.0], [2060, 30.2], [2065, 30.5], [2070, 30.8]]}, "verhaeltnis": {"2025": 3.0050917877243126, "2035": 2.3184718690790573, "2050": 2.2110206271029407, "2070": 1.9598130441191153}, "rente": [[2030, 0.4155186491765074, 0.7462892024783542, 0.7930336343425187, 1.1761092034740745], [2036, 1.1236604922889666, 2.018142132269377, 2.288246070497333, 3.393585274042655], [2041, 1.7897339407301371, 3.2144384323615856, 3.47860153972958, 5.158942961463361], [2050, 1.8568489635075172, 3.3349798735751452, 3.5406052981773057, 5.250897687974818], [2060, 1.9375815271382788, 3.479978998513195, 3.798311196453864, 5.633088638808696], [2070, 1.9718750054947085, 3.541571547159446, 3.9944378216028356, 5.923954396444882]], "kind": {"bilanz": 301900, "bilanz_allgemein": 83100, "alter": 40, "alter_allgemein": 44, "pfad": [-43711.61616161616, -67423.23232323233, -91134.84848484848, -114846.46464646465, -138558.08080808082, -162269.69696969696, -185981.31313131313, -209692.9292929293, -233404.54545454547, -257116.16161616164, -280827.7777777778, -304539.3939393939, -328251.0101010101, -351962.62626262626, -375674.24242424243, -399385.8585858586, -423097.4747474748, -446809.09090909094, -461381.8181818182, -475954.54545454547, -490527.27272727276, -505100.0, -477338.63636363635, -449577.27272727276, -421815.9090909091, -394054.54545454547, -366293.1818181818, -338531.8181818182, -310770.4545454546, -283009.09090909094, -255247.7272727273, -227486.36363636365, -199725.00000000003, -171963.63636363638, -144202.27272727274, -116440.90909090912, -88679.54545454547, -60918.18181818184, -33156.818181818206, -5395.454545454566, 22365.90909090907, 50127.272727272706, 77888.63636363634, 105649.99999999997, 133411.36363636362, 161172.72727272724, 188934.09090909088, 216695.45454545453, 244456.81818181815, 272218.18181818177, 299979.5454545454, 327740.90909090906, 355502.2727272727, 383263.63636363635, 411025.0, 438786.3636363636, 466547.72727272724, 494309.0909090909, 522070.45454545453, 549831.8181818181, 577593.1818181818, 605354.5454545454, 633115.9090909091, 660877.2727272727, 688638.6363636364, 716400.0, 694584.2105263157, 672768.4210526316, 650952.6315789473, 629136.8421052631, 607321.0526315789, 585505.2631578947, 563689.4736842104, 541873.6842105263, 520057.8947368421, 498242.10526315786, 476426.31578947365, 454610.52631578944, 432794.7368421052, 410978.947368421, 389163.1578947368, 367347.3684210526, 345531.5789473684, 323715.7894736842, 301900.0]}, "schwelle": {"guenstig": [10.419869358737706, 52.16731996223284], "mittel": [20.296857100164367, 158.37543723280217], "unguenstig": [54.41221130024774, null]}, "kosten": 32.6, "asyl": [[5, 8], [9, 36]], "zu50": {"as much as everyone here, on average": [0.726781474609087, 0.777282374926771], "as much as foreigners do today, on average": [0.24515855039897144, 0.6136372163569271], "as much as people from countries such as Syria and Afghanistan do today": [-0.1240230949652775, 0.4158415938740029]}, "zu": {"G2L2W1": {"as much as everyone here, on average": [1.3516389306156356, 1.461785122272934], "as much as foreigners do today, on average": [0.27369912639411137, 1.0972618492232156], "as much as people from countries such as Syria and Afghanistan do today": [-0.5093195151744998, 0.6703446425515726]}, "G2L2W0": {"as much as everyone here, on average": [3.9478330408472857, 4.277873060307487], "as much as foreigners do today, on average": [0.6881401208600696, 3.13959320000636], "as much as people from countries such as Syria and Afghanistan do today": [-1.5218081319775545, 1.8556753704679219]}}},$=i=>document.getElementById(i),n=(v,d=0)=>(v<0&&+v.toFixed(d)?'−':'')+Math.abs(v).toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d}),vz=v=>(+v.toFixed(1)>0?'+':'')+n(v,1);
+$('ko').textContent=n(D.kosten);
+$('sw').innerHTML=[['guenstig','low costs'],['mittel','medium costs'],['unguenstig','high costs']].map(([k,t])=>`<div><b>+${n(D.schwelle[k][0])}%</b>${t}</div>`).join('');
+$('ve').innerHTML=Object.entries(D.verhaeltnis).map(([j,v])=>`<div><b>${n(v,1)}</b>${j}</div>`).join('');
+$('re').innerHTML=D.rente.map(([j,lo,m,mh,hi])=>`<div class="z ko"><span>${j}</span><div style="--n:0%"><i style="left:0;width:${m/4*100}%"></i></div><b>${n(m,1)} (${n(lo,1)}–${n(hi,1)})</b></div>`).join('');
+const pos=v=>(v+.6)/2.2*100;
+$('zu').innerHTML=Object.entries(D.zu.G2L2W1).map(([t,[a,b]])=>`<div class="z"><span>Immigrants work and earn ${t}</span><div style="--n:${pos(0)}%"><i style="left:${pos(a)}%;width:${Math.max(1.5,pos(b)-pos(a))}%"></i></div><b>${vz(a)} to ${vz(b)}<br><small style="font-weight:400">(${vz(D.zu50[t][0])} to ${vz(D.zu50[t][1])})</small></b></div>`).join('');
+['a1','a2'].forEach((i,k)=>$(i).textContent=`${D.asyl[k][0]} to ${D.asyl[k][1]} years`);
+$('sa').textContent=`${n(D.schwelle.guenstig[1])}% (low costs) or ${n(D.schwelle.mittel[1])}% (medium costs)`;
+function achse(s,o){const w=s.clientWidth,h=s.clientHeight,[l,r,t,b]=o.rand;return{w,h,x:v=>l+(v-o.x[0])/(o.x[1]-o.x[0])*(w-l-r),y:v=>h-b-(v-o.y[0])/(o.y[1]-o.y[0])*(h-t-b),l,r}}
+const pf=(p,X,Y)=>p.map(([a,b],i)=>(i?'L':'M')+X(a)+' '+Y(b)).join('');
+function kind(){const s=$('kind');if(!s.clientWidth)return;const k=D.kind.pfad.map((v,i)=>[i,v/1000]),al=k.map(([a,v])=>[a,v-218.8*(a+1)/85]),A=achse(s,{x:[0,84],y:[-620,800],rand:[84,s.clientWidth<560?92:130,14,28]}),{x,y,w,h,l,r}=A;
+const pu=(a,t,dx,dy,an)=>`<circle cx="${x(a)}" cy="${y(k[a][1])}" r="5" fill="var(--a)" stroke="var(--bg)" stroke-width="2"/><text x="${x(a)+dx}" y="${y(k[a][1])+dy}" text-anchor="${an}">${t}</text>`,kl=w<560;
+s.innerHTML=[-500,0,500].map(v=>`<line x1="${l}" x2="${w-r}" y1="${y(v)}" y2="${y(v)}" stroke="var(${v?'--li':'--ink'})"/><text x="${l-6}" y="${y(v)+5}" text-anchor="end">${v?n(v)+'k €':'0'}</text>`).join('')+[0,20,40,60,80].map(a=>`<text x="${x(a)}" y="${h-6}" text-anchor="${a===80?'start':'middle'}" dx="${a===80?-9:0}">${a?a:'Birth'}${a===80?' years':''}</text>`).join('')
++`<path d="${pf(al,x,y)}" fill="none" stroke="var(--a)" stroke-width="2" stroke-dasharray="7 5"/><path d="${pf(k,x,y)}" fill="none" stroke="var(--a)" stroke-width="3.5" stroke-linejoin="round"/>`
++pu(21,kl?'at 21: −505,000':'at 21: 505,000 euros below zero',-4,24,kl?'middle':'middle')+pu(40,kl?'at 40: evens out':'evens out at about 40',-10,-10,'end')+pu(65,kl?'at 65: +716,000':'at 65: 716,000 above zero',-10,0,'end')
++`<text x="${w-r+8}" y="${y(k[84][1])+2}" font-weight="800">302,000 €</text><text x="${w-r+8}" y="${y(al[84][1])+8}">83,000 €</text>`}
+function amt(){const s=$('amt');if(!s.clientWidth)return;const p=D.amtlich,A=achse(s,{x:[2025,2070],y:[24,38],rand:[40,s.clientWidth<560?82:150,14,28]}),{x,y,w,h,l,r}=A,u=p['T-'],g=p['T+'];
+s.innerHTML=[25,30,35].map(v=>`<line x1="${l}" x2="${w-r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--li)"/><text x="${l-6}" y="${y(v)+5}" text-anchor="end">${v}</text>`).join('')+[2025,2040,2055,2070].map(a=>`<text x="${x(a)}" y="${h-6}" text-anchor="middle">${a}</text>`).join('')
++`<path d="${pf(u,x,y)+g.slice().reverse().map(([a,b])=>'L'+x(a)+' '+y(b)).join('')}Z" fill="var(--a)" opacity=".18"/><path d="${pf(u,x,y)}" fill="none" stroke="var(--a)" stroke-width="3"/><path d="${pf(g,x,y)}" fill="none" stroke="var(--a)" stroke-width="3" stroke-dasharray="9 4"/>`
++[[u,'high'],[g,'low']].map(([q,t])=>{const v=q.at(-1)[1];return`<text x="${w-r+8}" y="${y(v)}" font-weight="800">${n(v,1)}%</text><text x="${w-r+8}" y="${y(v)+17}">${t}</text>`}).join('')}
+const ro=new ResizeObserver(()=>{kind();amt()});ro.observe($('kind'));kind();amt()
+}</script><footer class="fuss"><p><a href="https://geht-die-rechnung-auf.pages.dev/mitmachen">Calculations and sources on GitHub (in German)</a></p></footer></body></html>

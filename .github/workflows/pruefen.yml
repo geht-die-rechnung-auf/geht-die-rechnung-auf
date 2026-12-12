@@ -1,0 +1,24 @@
+name: Prüfen
+on:
+  pull_request:
+  schedule:
+    - cron: "0 5 * * 1"
+permissions:
+  contents: read
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0, persist-credentials: false }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get install -y poppler-utils
+      # Der Prüfer kommt aus dem Hauptzweig. Ein Beitrag kann ihn so nicht für sich entschärfen.
+      - run: git checkout "origin/${BASIS:-main}" -- pruefen.py test_pruefen.py
+        env: { BASIS: "${{ github.base_ref }}" }
+      - run: python3 test_pruefen.py
+      - run: python3 pruefen.py --quellen --basis "origin/${BASIS:-main}"
+        env: { BASIS: "${{ github.base_ref }}" }
+      - if: always()
+        run: cat pruefbericht.md >> "$GITHUB_STEP_SUMMARY"

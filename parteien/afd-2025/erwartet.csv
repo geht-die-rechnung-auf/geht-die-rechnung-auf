@@ -1,0 +1,23 @@
+name,im_text,toleranz
+Läufe,10000,0
+Lücke,214,2
+Euro je Einwohner,2600,60
+Einsparung je 100 Euro Kosten,22,0.5
+Lücke 10 %,190,3
+Lücke 90 %,260,3
+gekoppelt 10 %,140,3
+gekoppelt 90 %,310,3
+ohne über 100 %,35,0.5
+mit über 100 %,99,0.5
+Schulden je Einwohner,22000,300
+Zinsen je Einwohner,1100,50
+günstig,79,1
+ungünstig,379,1
+"Lücke, wenn Beiträge die Rente zahlen",123,3
+"Rente, die Beiträge zahlen könnten",91,1
+günstig über 100 %,71,1
+Punkte ohne,35,0
+Punkte mit,99,0
+offen kostet,18,0
+offen spart,9,0
+offen unklar,10,0
