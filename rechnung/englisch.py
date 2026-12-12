@@ -17,7 +17,17 @@ SEITEN = {"de": [("index.html", "Artikel"), ("staatsrechnung.html", "<i>Rechnung
                  ("generationen.html", "<i>Rechnung bis 2070</i><u>Bis 2070</u>"), ("programm.html", "Aussagen")],
           "en": [("index.html", "Article"), ("staatsrechnung.html", "<i>Calculation to 2036</i><u>To 2036</u>"),
                  ("generationen.html", "<i>Calculation to 2070</i><u>To 2070</u>"), ("programm.html", "Statements")]}
-PROJEKT = "https://geht-die-rechnung-auf.pages.dev/mitmachen"  # Umleitung auf das Repository, Ziel steht in docs/_redirects
+ADRESSE = "https://geht-die-rechnung-auf.pages.dev/"
+PROJEKT = ADRESSE + "mitmachen"  # Umleitung auf das Repository, Ziel steht in docs/_redirects
+BESCHREIBUNG = {  # steht unter dem Titel, wenn jemand den Link teilt
+    "de": {"index.html": "Die deutsche Staatskasse bis 2036, durchgerechnet mit offenem Rechenweg. Fehler gefunden? Rechne mit.",
+           "staatsrechnung.html": "Alle 40 Vorhaben mit Rechnung und Quelle: was sie 2036 kosten und was sie sparen.",
+           "generationen.html": "Kinder, Renten, Zuwanderung: Was das Programm bis 2070 für den Staat bedeutet.",
+           "programm.html": "Die wichtigsten Forderungen im Original, in einfacher Sprache erklärt und geprüft."},
+    "en": {"index.html": "Germany’s public finances up to 2036, with every calculation open to check. Found a mistake? Take part.",
+           "staatsrechnung.html": "All 40 plans with calculation and source: what they cost and what they save in 2036.",
+           "generationen.html": "Children, pensions, immigration: what the programme means for the state up to 2070.",
+           "programm.html": "The main demands in plain language, with quotes and checks."}}
 STIL = """<style>
 html{scroll-padding-top:76px}
 .kopf{position:sticky;top:0;z-index:9;background:var(--bg);font:500 15px "IBM Plex Sans",Arial,sans-serif;border-bottom:1px solid var(--li)}.kopf>div{max-width:860px;margin:auto;padding:6px 20px;display:flex;justify-content:space-between}
@@ -43,7 +53,7 @@ def schreibe(seite, vorlage, inhalt=None):
 
 
 def kopf(html, seite, sprache):
-    """Setzt oben die Leiste mit allen Seiten und dem Umschalter ein, unten den Link zum Rechenweg. Auf jeder Seite gleich."""
+    """Setzt oben die Leiste mit allen Seiten und dem Umschalter ein, unten den Link zum Rechenweg, im Kopf die Angaben für die Vorschau beim Teilen."""
     if html.count("<!--KOPF-->") != 1:
         sys.exit(f"{seite}: <!--KOPF--> muss genau einmal vorkommen.")
     links = "".join(f'<b aria-current="page">{n}</b>' if s == seite else f'<a href="{s}">{n}</a>' for s, n in SEITEN[sprache])
@@ -54,6 +64,14 @@ def kopf(html, seite, sprache):
     if html.count("</body>") != 1:
         sys.exit(f"{seite}: </body> muss genau einmal vorkommen.")
     rechenweg = "Rechenweg und Quellen auf GitHub" if sprache == "de" else "Calculations and sources on GitHub (in German)"
+    titel, kopfende = re.search(r"<title>(.*?)</title>", html)[1].replace('"', "&quot;"), html.count("</head>")
+    if kopfende != 1:
+        sys.exit(f"{seite}: </head> muss genau einmal vorkommen.")
+    ort, text_dazu = ADRESSE + ("en/" if sprache == "en" else ""), BESCHREIBUNG[sprache][seite]
+    angaben = {"og:type": "article", "og:title": titel, "og:description": text_dazu, "og:url": ort + ("" if seite == "index.html" else seite[:-5]),
+               "og:image": ort + "vorschau.png", "og:image:width": "1200", "og:image:height": "630", "og:locale": "de_DE" if sprache == "de" else "en_GB"}
+    html = html.replace("</head>", f'<meta name="description" content="{text_dazu}">' + "".join(f'<meta property="{k}" content="{w}">' for k, w in angaben.items())
+                        + '<meta name="twitter:card" content="summary_large_image"></head>')
     html = html.replace("</body>", f'<footer class="fuss"><p><a href="{PROJEKT}">{rechenweg}</a></p></footer></body>')
     return html.replace("<!--KOPF-->", f'{STIL}<header class="kopf"><div><nav aria-label="{seiten}">{links}</nav><nav aria-label="{wahl}</nav></div></header>')
 

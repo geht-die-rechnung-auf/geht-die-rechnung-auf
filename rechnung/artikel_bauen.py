@@ -79,6 +79,7 @@ def main():
         "Lücke": luecke,
         "Euro je Einwohner": luecke / einwohner * 1000,
         "Einsparung je 100 Euro Kosten": 100 * spart / kostet,
+        "Vorschaubild: Kosten": kostet, "Vorschaubild: Einsparungen": spart,
         "Lücke 10 %": v["luecke_2036"]["thema"]["0.1"],
         "Lücke 90 %": v["luecke_2036"]["thema"]["0.9"],
         "gekoppelt 10 %": v["luecke_2036"]["alle"]["0.1"],
