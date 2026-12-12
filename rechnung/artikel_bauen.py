@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baut artikel.html aus ergebnis_a.json. Aufruf: python3 -I artikel_bauen.py (nach modell_a.py)
+"""Baut Artikel und Klartext aus ergebnis_a.json. Aufruf: python3 -I artikel_bauen.py (nach modell_a.py)
 
 Prüft vor dem Schreiben, ob die festen Zahlen im Text noch zur Rechnung passen."""
 import csv
@@ -12,6 +12,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lohn  # noqa: E402
 import modell_a as m  # noqa: E402
 from englisch import kopf  # noqa: E402
 from pfade import CODE, WURZEL, pfad  # noqa: E402
@@ -43,6 +44,32 @@ def englisch(vorlage, daten):
         return woerter[w]
     return mit_daten(html, {**daten, "kostet": [[wort(n), w] for n, w in daten["kostet"]], "spart": [[wort(n), w] for n, w in daten["spart"]],
                             "offen": {k: [[wort(x), s.replace(" bis ", " to ")] for x, s in v] for k, v in daten["offen"].items()}})
+
+
+def klartext(artikel, daten, rundung):
+    """Die Seite in sehr einfacher Sprache. Gestaltung kommt aus dem Artikel, Zahlen aus der Rechnung."""
+    def euro(x):
+        return f"{x:,.0f} €".replace(",", ".")
+
+    def zeile(n, w, art=""):
+        return f'<div{art}><span>{n}</span><b>{w}</b></div>'
+
+    def karte(z):
+        prozent = f"{100 * (1 - z['wert'] / z['heute']):.1f}".replace(".", ",")
+        return (f'<div><h3>{euro(z["brutto"])} brutto</h3><p>Netto heute <b>{euro(z["heute"])}</b></p><p>Steuer sinkt <b>+{euro(z["steuer"])}</b></p>'
+                f'<p>Netto mit mehr Rentenbeitrag <b>{euro(z["danach"])}</b></p><p class="e">Noch so viel wert wie <b>{euro(z["wert"])}</b></p><em>{prozent} % weniger</em></div>')
+    zeilen = lohn.rechne()["zeilen"]
+    if not zeilen[0]["wert"] / zeilen[0]["heute"] < zeilen[1]["wert"] / zeilen[1]["heute"] < 1:
+        sys.exit("Klartext: Der Vergleich der Löhne passt nicht mehr zum Text.")
+    html = (CODE / "klartext_vorlage.html").read_text(encoding="utf-8")
+    teile = {"<!--STIL-->": re.search(r"<style>.*?</style>", artikel, re.S)[0], "{{kostet}}": "".join(zeile(n, w) for n, w in daten["kostet"]),
+             "{{rundung}}": f"{rundung:+d}".replace("-", "−"), "{{spart}}": "".join(zeile(n, f"−{w}", ' class="g"') for n, w in daten["spart"]),
+             "{{lohn}}": "".join(karte(z) for z in zeilen)}
+    for k, w in teile.items():
+        if html.count(k) != 1:
+            sys.exit(f"klartext_vorlage.html: {k} muss genau einmal vorkommen.")
+        html = html.replace(k, w)
+    return html
 
 
 def pruefe(name, wert, soll, toleranz):
@@ -80,6 +107,7 @@ def main():
         "Euro je Einwohner": luecke / einwohner * 1000,
         "Einsparung je 100 Euro Kosten": 100 * spart / kostet,
         "Vorschaubild: Kosten": kostet, "Vorschaubild: Einsparungen": spart,
+        "Klartext: Asyl und Bürgergeld": wirkung["Zuwanderung"] + wirkung["Bürgergeld"],
         "Lücke 10 %": v["luecke_2036"]["thema"]["0.1"],
         "Lücke 90 %": v["luecke_2036"]["thema"]["0.9"],
         "gekoppelt 10 %": v["luecke_2036"]["alle"]["0.1"],
@@ -109,6 +137,8 @@ def main():
     html = mit_daten(vorlage, daten)
     schreibe("artikel.html", kopf(html, "index.html", "de"))
     schreibe("artikel.en.html", kopf(englisch(vorlage, daten), "index.html", "en"))
+    rundung = round(luecke) - sum(w for _, w in daten["kostet"]) + sum(w for _, w in daten["spart"])
+    schreibe("klartext.html", kopf(klartext(vorlage, daten, rundung), "klartext.html", "de"))
     print(daten["kostet"], daten["spart"], round(kostet), round(spart), daten["einzeln"])
 
 

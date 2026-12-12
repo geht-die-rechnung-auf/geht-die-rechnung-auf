@@ -30,11 +30,12 @@ Gilt für alle Seiten und Berichte. Wer ein Wort ändert, ändert es überall.
 Im Code und in den Tabellen bleiben die alten Spaltennamen `guenstig`, `mittel` und `unguenstig`.
 
 ## Englische Fassung
-Jede Seite gibt es auf Deutsch und Englisch, mit denselben Zahlen aus derselben Rechnung.
+Jede Seite außer Klartext gibt es auf Deutsch und Englisch, mit denselben Zahlen aus derselben Rechnung.
 
 | Text | Datei |
 |---|---|
 | Artikel | `rechnung/artikel_text.en.html` |
+| Klartext, sehr einfache Sprache, nur Deutsch | `rechnung/klartext_vorlage.html` |
 | Die anderen drei Seiten | `rechnung/<seite>.en.json`, Paare aus deutschem und englischem Text |
 | Texte aus den Tabellen | `parteien/<partei>/englisch.csv` |
 

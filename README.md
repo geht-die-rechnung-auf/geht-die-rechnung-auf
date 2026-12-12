@@ -10,7 +10,7 @@ Das ist keine Vorhersage und keine Wahlempfehlung. Es ist eine Rechnung mit offe
 ## Was liegt wo
 | Ordner | Inhalt |
 |---|---|
-| `docs/` | Die fertige Website: Artikel, beide Rechnungen, Aussagen des Programms mit Originaltext |
+| `docs/` | Die fertige Website: Artikel, Kosten bis 2036, Zukunft bis 2070, Aussagen des Programms mit Originaltext und Klartext, die Fassung in sehr einfacher Sprache |
 | `parteien/afd-2025/` | Alles zu diesem Programm: Maßnahmen, Korrekturen, Quellen, Belege, offene Vorhaben, Ergebnisse |
 | `gemeinsam/` | Daten, die für jede Partei gleich sind |
 | `rechnung/` | Rechencode, Tests und Seitenvorlagen |
