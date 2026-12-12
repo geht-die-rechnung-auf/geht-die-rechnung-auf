@@ -1,9 +1,10 @@
 name: Prüfen
-# pull_request_target: Diese Datei kommt immer aus dem Hauptzweig.
+# Auslöser ist pull_request, nicht pull_request_target: Den sperrt GitHub bei öffentlichen Projekten. Es gibt nur Leserechte und keine Schlüssel.
 # Fremder Vorschlag (aus einer Kopie des Projekts): Code kommt aus main, beitrag.py liest nur Tabellen. Nie auschecken oder ausführen.
+# Ändert ein fremder Vorschlag diese Datei, zählt sein Ergebnis nicht. Den Lauf dann nicht zulassen.
 # Eigener Vorschlag (Zweig in diesem Projekt): Den kann nur anlegen, wer hier schreiben darf. Deshalb wird er ganz geprüft.
 on:
-  pull_request_target:
+  pull_request:
     branches: [main]
   schedule:
     - cron: "0 5 * * 1"
@@ -20,20 +21,20 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { ref: main, fetch-depth: 0, persist-credentials: false }
-      - if: github.event_name == 'pull_request_target' && github.event.pull_request.head.repo.full_name == github.repository
+      - if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { ref: "${{ github.event.pull_request.head.sha }}", fetch-depth: 0, persist-credentials: false }
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with: { python-version: "3.12" }
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - run: python3 -I test_pruefen.py
-      - if: github.event_name != 'pull_request_target'
+      - if: github.event_name != 'pull_request'
         run: python3 -I pruefen.py --quellen | tee -a "$GITHUB_STEP_SUMMARY"
         shell: bash
-      - if: github.event_name == 'pull_request_target' && github.event.pull_request.head.repo.full_name == github.repository
+      - if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
         run: python3 -I pruefen.py --quellen --basis origin/main | tee -a "$GITHUB_STEP_SUMMARY"
         shell: bash
-      - if: github.event_name == 'pull_request_target' && github.event.pull_request.head.repo.full_name != github.repository
+      - if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository
         run: python3 -I beitrag.py "$NUMMER" --quellen | tee -a "$GITHUB_STEP_SUMMARY"
         shell: bash
         env: { NUMMER: "${{ github.event.pull_request.number }}" }

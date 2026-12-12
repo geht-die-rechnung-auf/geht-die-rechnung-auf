@@ -59,7 +59,7 @@ python3 -I beitrag.py 12
 
 Die 12 steht für die Nummer des Pull Requests. Das Skript übernimmt nur die Tabellen und prüft sie mit dem Code aus dem Hauptzweig. Alles andere listet es auf, das liest du als Text mit `gh pr diff 12`. Bei Änderungen an `.claude/`, `.githooks/`, `.github/`, `AGENTS.md`, `CLAUDE.md`, `.mcp.json` oder Python-Dateien gilt: anhalten, Zeile für Zeile lesen.
 
-Bei einer Kopie heißt ein grüner Prüflauf: nur Tabellen, Form in Ordnung. Ob die Quelle das Richtige sagt, prüft der `belegpruefer`.
+Den Prüflauf für eine Kopie muss der Inhaber auf GitHub erst zulassen. Vorher nachsehen, dass der Vorschlag nichts unter `.github/` ändert, sonst ist das Ergebnis wertlos. Grün heißt dort: nur Tabellen, Form in Ordnung. Ob die Quelle das Richtige sagt, prüft der `belegpruefer`.
 
 ## Freigabe
 Nur der Inhaber übernimmt Vorschläge. Er lässt den Belegprüfer vorher selbst laufen, denn ein mitgeschickter Prüfbericht ist ein Hinweis, kein Beweis.
